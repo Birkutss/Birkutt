@@ -8,9 +8,9 @@ altında "Marka hesabı" olarak açılabilir, yeni hesap gerekmez).
 
 ## Kanal
 
-**Ad önerisi:** Piksel Dalga (alternatifler: Loop Atölyesi, Kıvrım 3D, Satisfying Lab TR)
+**Ad:** Pixel Drop (görseller: `kanal3d/`, kurulum adımları: `kanal3d/KANAL_KURULUM.md`)
 
-**Kullanıcı adı:** `@pikseldalga`
+**Kullanıcı adı:** `@pixeldrop3d` (alınmışsa `@pixeldrop.3d` veya `@pixeldroploops`)
 
 **Açıklama** (kanal küresel kitleye hitap ediyor, İngilizce):
 
