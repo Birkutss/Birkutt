@@ -55,6 +55,27 @@ def vuus(sure=0.9):
     return (0.6 * tasiyici + 0.8 * yumusak) * zarf_ * 0.6
 
 
+def boing(frek, sure=0.7):
+    """Jöle düşüşü: titreşen (vibratolu) ve aşağı kayan yumuşak ton."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    f = frek * (1.6 * np.exp(-t / 0.03) + 1.0) * (1 + 0.08 * np.sin(2 * np.pi * 11 * t) * np.exp(-t / 0.3))
+    faz = 2 * np.pi * np.cumsum(f) / SR
+    return (np.sin(faz) + 0.3 * np.sin(2 * faz)) * zarf(n, 0.003, 0.22)
+
+
+def gicirti(sure=0.75):
+    """Büyük küp sıkışırken: yükselen, sürtünmeli lastik sesi."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    f = 140 + 260 * (t / sure) ** 1.3
+    faz = 2 * np.pi * np.cumsum(f) / SR
+    testere = 2 * ((faz / (2 * np.pi)) % 1) - 1
+    yumusak = np.convolve(testere, np.ones(30) / 30, mode="same")
+    tit = 1 + 0.35 * np.sin(2 * np.pi * 23 * t)
+    return yumusak * tit * np.sin(np.pi * t / sure) * 0.9
+
+
 def ses_uret(darbe_yolu, cikti_wav):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -89,6 +110,10 @@ def ses_uret(darbe_yolu, cikti_wav):
                 ekle(can(o["nota"], 0.6 + o.get("uzunluk", 0.5) * 1.5), o["kare"], 0.38)
                 ekle(can(o["nota"] / 2, 0.8), o["kare"], 0.12)
                 ekle(tok(0.25), o["kare"], 0.18)
+            elif o["tur"] == "jole":
+                ekle(boing(o["nota"]), o["kare"], 0.55)
+            elif o["tur"] == "sikis":
+                ekle(gicirti(), o["kare"], 0.4)
             elif o["tur"] == "firlat":
                 ekle(vuus(), o["kare"], 0.35)
     else:

@@ -107,10 +107,30 @@ Coded in Python, animated in Blender. The music is generated from code, note by 
 
 **Sabitlenecek yorum:** Hint: it's over 200 years old 🎼
 
+## Video 4: Jöle Küpler (`videolar/3d-04-jole-kupler.mp4`)
+
+8 sn. Üç jöle küp tepsiye oturup esner; dördüncüsü gözden açıkça büyük: duvarların üstünde kalır,
+yanlardan sıkışıp yukarı uzayarak içeri kayar ve sallanıp oturur. Bant tepsiyi götürür, döngü başa döner.
+
+**Başlık:** Will the big jelly fit? 😳 #satisfying #shorts
+
+**Açıklama:**
+```
+Three perfect fits... then the big one. 😳 Did you think it would fit?
+
+Coded in Python, animated in Blender. Every squish and sound is generated from code.
+
+#satisfying #oddlysatisfying #3danimation #blender #jelly #asmr #shorts
+```
+
+**Etiketler:** satisfying, oddly satisfying, 3d animation, blender, jelly, squishy, perfect fit, asmr, relaxing
+
+**Sabitlenecek yorum:** Be honest: did you think it would fit? 👇
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
-2. Yumuşak jöle küpler birbirine çarpıp şekil değiştirir
+2. ~~Yumuşak jöle küpler birbirine çarpıp şekil değiştirir~~ (Video 4)
 3. Domino sarmalı, kamera takip eder
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur
 5. Dönen halkaların içinden geçen top (zamanlama bulmacası)
@@ -139,5 +159,6 @@ güncellenecek: en koyu sütundan 1–2 saat önce yükle.
 | 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
 | 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | | Planlandı (16:47 TSİ) |
 | 2026-12-15 | Can you name this song? 🎵 | | Planlandı (16:47 TSİ) |
+| 2026-12-16 | Will the big jelly fit? 😳 | | Render ediliyor |
 
 Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
