@@ -97,3 +97,12 @@ Coded in Python, rendered in Blender Cycles. Sound generated from code.
 
 **Dikkat (YouTube politikası):** Aynı sahneyi sadece renk değiştirip seri basmak "tekrarlayan içerik"
 sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı.
+
+## Yayın günlüğü
+
+| Tarih | Video | Link | Durum |
+|---|---|---|---|
+| 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
+| 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | | Planlandı (16:47 TSİ) |
+
+Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
