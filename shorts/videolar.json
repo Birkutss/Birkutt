@@ -1,0 +1,70 @@
+{
+  "videolar": [
+    {
+      "id": "01-abonelik-avcisi",
+      "baslik": "Telefonun sana para kaybettiriyor olabilir 📱 #shorts #tasarruf",
+      "aciklama": "Unuttuğun uygulama abonelikleri her ay kartından para çekiyor olabilir. Android ve iPhone'da 10 saniyede nasıl kontrol edeceğini gösterdim.\n\nSen kaç tane buldun? Yorumlara yaz 👇\n\n#tasarruf #para #abonelik #android #iphone #paratasarrufu",
+      "sahneler": [
+        {"sure": 3.2, "ogeler": [
+          {"tip": "baslik", "metin": "Unuttuğun abonelikler **her ay** para çekiyor olabilir", "boyut": 100}
+        ]},
+        {"sure": 2.4, "ogeler": [
+          {"tip": "metin", "metin": "**10 saniyede** kontrol et", "boyut": 84, "renk": [255,255,255]},
+          {"tip": "metin", "metin": "Android ve iPhone", "boyut": 56, "gecikme": 0.5}
+        ]},
+        {"sure": 7.5, "ogeler": [
+          {"tip": "etiket", "metin": "ANDROID"},
+          {"tip": "adim", "no": 1, "metin": "**Play Store**'u aç", "gecikme": 0.6},
+          {"tip": "adim", "no": 2, "metin": "Sağ üstte **profil resmine** dokun", "gecikme": 2.0},
+          {"tip": "adim", "no": 3, "metin": "**Ödemeler ve abonelikler**", "gecikme": 3.4},
+          {"tip": "adim", "no": 4, "metin": "**Abonelikler**", "gecikme": 4.8}
+        ]},
+        {"sure": 6.0, "ogeler": [
+          {"tip": "etiket", "metin": "iPHONE"},
+          {"tip": "adim", "no": 1, "metin": "**Ayarlar**'ı aç", "gecikme": 0.6},
+          {"tip": "adim", "no": 2, "metin": "En üstte **adına** dokun", "gecikme": 2.0},
+          {"tip": "adim", "no": 3, "metin": "**Abonelikler**", "gecikme": 3.4}
+        ]},
+        {"sure": 3.2, "ogeler": [
+          {"tip": "baslik", "metin": "Kullanmadığın varsa **hemen iptal et**", "boyut": 92}
+        ]},
+        {"sure": 3.5, "ogeler": [
+          {"tip": "baslik", "metin": "**Kaydet**, ayda bir kontrol et", "boyut": 88},
+          {"tip": "metin", "metin": "Sen kaç tane buldun? Yorumla", "boyut": 54, "gecikme": 0.8}
+        ]}
+      ]
+    },
+    {
+      "id": "02-maas-neden-bitiyor",
+      "baslik": "Maaşın neden ayın ortasında bitiyor? 💸 #shorts #bütçe",
+      "aciklama": "50/30/20 kuralı: Gelirinin yarısı ihtiyaçlara, %30'u isteklere, %20'si birikime. 25.000 TL maaşla örnek hesap.\n\nBunu deneyecek misin? Yorumla 👇\n\n#bütçe #maaş #birikim #para #tasarruf #kişiselfinans",
+      "sahneler": [
+        {"sure": 3.2, "ogeler": [
+          {"tip": "baslik", "metin": "Maaşın ayın **15'inde** mi bitiyor?", "boyut": 104}
+        ]},
+        {"sure": 2.6, "ogeler": [
+          {"tip": "metin", "metin": "Bu kuralı dene:", "boyut": 60},
+          {"tip": "baslik", "metin": "**50 / 30 / 20**", "boyut": 140, "gecikme": 0.4}
+        ]},
+        {"sure": 7.0, "ogeler": [
+          {"tip": "adim", "no": 1, "metin": "**%50** ihtiyaçlar\nkira, fatura, market", "gecikme": 0.2},
+          {"tip": "adim", "no": 2, "metin": "**%30** istekler\ndışarıda yemek, kıyafet", "gecikme": 2.2},
+          {"tip": "adim", "no": 3, "metin": "**%20** birikim\nmaaş yatınca ilk bu ayrılır", "gecikme": 4.2}
+        ]},
+        {"sure": 6.5, "ogeler": [
+          {"tip": "etiket", "metin": "ÖRNEK: 25.000 TL"},
+          {"tip": "adim", "no": 1, "metin": "İhtiyaçlar: **12.500 TL**", "gecikme": 0.6},
+          {"tip": "adim", "no": 2, "metin": "İstekler: **7.500 TL**", "gecikme": 1.8},
+          {"tip": "adim", "no": 3, "metin": "Birikim: **5.000 TL**", "gecikme": 3.0}
+        ]},
+        {"sure": 3.2, "ogeler": [
+          {"tip": "baslik", "metin": "Sır şu: birikimi **ay sonuna** bırakma", "boyut": 88}
+        ]},
+        {"sure": 3.5, "ogeler": [
+          {"tip": "baslik", "metin": "Bunu deneyecek misin?", "boyut": 92},
+          {"tip": "metin", "metin": "**Kaydet**, maaş günü lazım olacak", "boyut": 54, "gecikme": 0.8}
+        ]}
+      ]
+    }
+  ]
+}
