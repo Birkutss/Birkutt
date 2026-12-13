@@ -161,4 +161,10 @@ güncellenecek: en koyu sütundan 1–2 saat önce yükle.
 | 2026-12-15 | Can you name this song? 🎵 | | Planlandı (16:47 TSİ) |
 | 2026-12-16 | Will the big jelly fit? 😳 | | Planlandı (16:47 TSİ) |
 
+### Ölçümler
+
+| Video | Ölçüm anı | İzlenme | Beğeni | Yorum | Beğeni oranı |
+|---|---|---|---|---|---|
+| Will the ball hit the only gap? 🎯 | +5,5 saat (13 Ara 19:20 TSİ) | 2.513 | 12 | 1 | %0,48 (niş ort. ~%0,3) |
+
 Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
