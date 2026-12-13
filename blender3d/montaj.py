@@ -76,7 +76,7 @@ def gicirti(sure=0.75):
     return yumusak * tit * np.sin(np.pi * t / sure) * 0.9
 
 
-def ses_uret(darbe_yolu, cikti_wav):
+def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
     sure = kare / fps
@@ -123,6 +123,7 @@ def ses_uret(darbe_yolu, cikti_wav):
             ekle(tok(), k, 0.5)
 
     out = out / max(1e-9, np.max(np.abs(out))) * 0.85
+    out = np.roll(out, -int(SR * baslangic / fps))  # döngüyü kaydır
     stereo = np.stack([out, np.roll(out, int(SR * 0.012))], axis=1)
     pcm = (stereo * 32767).astype(np.int16)
     with wave.open(cikti_wav, "wb") as w:
@@ -138,17 +139,24 @@ def main():
     p.add_argument("klasor")
     p.add_argument("--video", required=True)
     p.add_argument("--tur", type=int, default=1, help="döngüyü kaç kez tekrarla")
+    p.add_argument("--baslangic", type=int, default=0,
+                   help="döngüye bu kareden (0 tabanlı) başla: ilk karede hareket/merak olsun diye")
     a = p.parse_args()
 
     wav = os.path.join(a.klasor, "ses.wav")
-    fps = ses_uret(os.path.join(a.klasor, "darbeler.json"), wav)
+    fps = ses_uret(os.path.join(a.klasor, "darbeler.json"), wav, a.baslangic)
+    kareler = sorted(f for f in os.listdir(a.klasor) if f.startswith("kare_") and f.endswith(".png"))
+    kareler = kareler[a.baslangic:] + kareler[:a.baslangic]
+    liste = os.path.join(a.klasor, "kareler.txt")
+    with open(liste, "w") as f:
+        for k in kareler:
+            f.write(f"file '{os.path.abspath(os.path.join(a.klasor, k))}'\nduration {1 / fps}\n")
     os.makedirs(os.path.dirname(a.video) or ".", exist_ok=True)
     cmd = [
         "ffmpeg", "-y", "-loglevel", "error",
-        "-stream_loop", str(a.tur - 1), "-framerate", str(fps),
-        "-i", os.path.join(a.klasor, "kare_%04d.png"),
+        "-stream_loop", str(a.tur - 1), "-f", "concat", "-safe", "0", "-i", liste,
         "-stream_loop", str(a.tur - 1), "-i", wav,
-        "-vf", "scale=1080:1920:flags=lanczos,unsharp=5:5:0.6",
+        "-vf", f"fps={fps},scale=1080:1920:flags=lanczos,unsharp=5:5:0.6",
         "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
         a.video,

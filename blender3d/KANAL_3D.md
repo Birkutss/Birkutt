@@ -167,4 +167,11 @@ güncellenecek: en koyu sütundan 1–2 saat önce yükle.
 |---|---|---|---|---|---|
 | Will the ball hit the only gap? 🎯 | +5,5 saat (13 Ara 19:20 TSİ) | 2.513 | 12 | 1 | %0,48 (niş ort. ~%0,3) |
 
+**İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
+Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
+
+**Kural:** İlk karede hareket ve açık bir "ne olacak?" sorusu olmalı. Döngü kesintisiz olduğu için başlangıç
+`montaj.py --baslangic N` ile istenen kareye kaydırılabilir. Jöle Küpler 100. kareden başlatıldı
+(üç küp yerinde, bir göz boş; büyük küp 1,4 sn'de düşer).
+
 Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
