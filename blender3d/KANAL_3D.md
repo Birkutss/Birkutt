@@ -1,0 +1,108 @@
+# 3D Shorts kanalı: Blender ile koddan animasyon
+
+## Neden ayrı kanal?
+
+"Cebe Para Kalır" finans kanalı. 3D "satisfying" döngüler bambaşka bir kitle çeker; aynı kanala koyarsak
+YouTube kimin için önereceğini şaşırır ve iki kanal da büyümez. **Yeni bir kanal aç** (aynı Google hesabının
+altında "Marka hesabı" olarak açılabilir, yeni hesap gerekmez).
+
+## Kanal
+
+**Ad:** Pixel Drop (görseller: `kanal3d/`, kurulum adımları: `kanal3d/KANAL_KURULUM.md`)
+
+**Kullanıcı adı:** `@pixeldrop3d` (alınmışsa `@pixeldrop.3d` veya `@pixeldroploops`)
+
+**Açıklama** (kanal küresel kitleye hitap ediyor, İngilizce):
+
+```
+Coded in Python, animated in Blender: endless satisfying 3D loops. 🌀
+
+Every scene is built from scratch. No templates, no stock footage, no copyrighted music; even the sound is generated from code.
+```
+
+Türkçe karşılığı:
+
+```
+Kodla yazılıp Blender'da canlandırılan, sonsuz döngülü 3D animasyonlar. 🌀
+
+Her video tamamen sıfırdan üretilir: sahne Python ile kurulur, Blender Cycles ile render edilir,
+ses bile koddan sentezlenir. Hazır şablon, stok video, telifli müzik yok.
+
+Rahatla, izle, döngüye gir. Yeni döngüler her gün.
+```
+
+**Neden bu niş tutar:** Yüz ve ses gerekmez, dil bariyeri yok (dünya geneline açılır, Türkçe Shorts'tan
+daha yüksek RPM), döngü videoları tekrar izlenme alır (Shorts algoritmasının en sevdiği sinyal).
+
+## Üretim hattı
+
+```bash
+pip install bpy                                    # Blender 5.3 Python modülü
+python3 blender3d/dalga_topu.py --cikti cikti/x --onizleme --kareler 1,45,95   # hızlı kontrol
+python3 blender3d/dalga_topu.py --cikti cikti/x    # 360 kare, 540x960 Cycles (~55 dk, 4 çekirdek)
+python3 blender3d/montaj.py cikti/x --video videolar/3d-xx.mp4   # 1080x1920 + ses
+```
+
+Kendi bilgisayarında Blender açıp sahneyi görmek için: `--blend cikti/x.blend --render-yok`
+ile `.blend` dosyası kaydet, Blender'da aç, düzenle, oradan render al (GPU ile birkaç dakika sürer).
+
+## Pazar verisi (vidIQ, Aralık 2026)
+
+- Bu türde 50–4.000 aboneli yeni kanallar 100 bin ile 1,4 milyon izlenme alıyor (ör. Oddlume, Deep Layer Loops, Ask Tofu).
+- Tutan videolar **6–9 sn**, pastel renkli, başlıkta **soru veya gerilim** var: "Wait for the last shape...", "Will the white cube ever reach the middle?".
+- Kitle küresel (ABD, Hindistan, Pakistan): başlık ve açıklama **İngilizce**.
+- Beğeni oranı düşük (%0,3), yani izlenme kolay, sadık izleyici zor. Her video yeni bir sahne olmalı.
+
+## Video 1 (yayın sırası): Boşluk Topu (`videolar/3d-02-bosluk-topu.mp4`)
+
+8 sn. Top iki kez boşluğun yanına düşüp ıskalar, üçüncüde tam içine girer, sonra fırlatılır ve başa döner.
+
+**Başlık:** Will the ball hit the only gap? 🎯
+
+**Açıklama:**
+```
+Two near misses... then the perfect drop. 🎯 How many loops did you watch?
+
+Coded in Python, animated and rendered in Blender. Even the sound is generated from code.
+
+#satisfying #oddlysatisfying #3danimation #blender #loop #shorts
+```
+
+**Etiketler:** satisfying, oddly satisfying, 3d animation, blender, perfect loop, satisfying 3d, relaxing, cgi
+
+## Video 2: Dalga Topu (`videolar/3d-01-dalga-topu.mp4`)
+
+12 sn, koyu neon. Formül karşılaştırması için ikinci sırada yayınlanır.
+
+**Başlık:** 646 cubes react to one bouncing ball 🌀
+
+**Açıklama:**
+```
+Every bounce sends a wave through 646 cubes. The end connects to the start; did you spot the loop? 👀
+
+Coded in Python, rendered in Blender Cycles. Sound generated from code.
+
+#satisfying #3danimation #blender #loop #oddlysatisfying #shorts
+```
+
+**Etiketler:** satisfying, oddly satisfying, 3d animation, blender, loop, perfect loop, relaxing, cgi
+
+## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
+
+1. Bilyeler spiral merdivenden iner, her basamak nota çalar
+2. Yumuşak jöle küpler birbirine çarpıp şekil değiştirir
+3. Domino sarmalı, kamera takip eder
+4. Kum gibi dökülen parçacıklar bir logoyu oluşturur
+5. Dönen halkaların içinden geçen top (zamanlama bulmacası)
+
+**Dikkat (YouTube politikası):** Aynı sahneyi sadece renk değiştirip seri basmak "tekrarlayan içerik"
+sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı.
+
+## Yayın günlüğü
+
+| Tarih | Video | Link | Durum |
+|---|---|---|---|
+| 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
+| 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | | Planlandı (16:47 TSİ) |
+
+Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)

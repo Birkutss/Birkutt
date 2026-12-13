@@ -1,0 +1,131 @@
+"""
+Render karelerini 1080x1920 Shorts videosuna çevirir ve telifsiz, koddan üretilmiş ses ekler.
+
+Ses tamamen burada sentezlenir (hazır müzik yok, telif riski yok):
+- Her top darbesinde pentatonik bir çan sesi + alçak "tok" vuruş
+- Arkada döngüye tam oturan yumuşak bir pad (frekanslar 1/SÜRE Hz'in katları)
+
+Kullanım:
+    python3 blender3d/montaj.py cikti/dalga --video videolar/3d-01-dalga-topu.mp4 [--tur 2]
+"""
+import argparse
+import json
+import os
+import subprocess
+import wave
+
+import numpy as np
+
+SR = 48000
+
+
+def zarf(n, atak, sonum):
+    t = np.arange(n) / SR
+    return np.minimum(t / atak, 1.0) * np.exp(-t / sonum)
+
+
+def can(frek, sure=2.5):
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    s = (np.sin(2 * np.pi * frek * t)
+         + 0.45 * np.sin(2 * np.pi * frek * 2.01 * t) * np.exp(-t / 0.4)
+         + 0.2 * np.sin(2 * np.pi * frek * 3.98 * t) * np.exp(-t / 0.15))
+    return s * zarf(n, 0.004, 0.7)
+
+
+def tok(sure=0.5):
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    f = 55 + 90 * np.exp(-t / 0.04)
+    faz = 2 * np.pi * np.cumsum(f) / SR
+    return np.sin(faz) * zarf(n, 0.002, 0.12)
+
+
+def vuus(sure=0.9):
+    """Yükselen, filtrelenmiş gürültü: fırlatma sesi."""
+    n = int(SR * sure)
+    rng = np.random.default_rng(3)
+    g = rng.standard_normal(n)
+    # basit yükselen bant: gürültüyü yükselen frekanslı sinüsle çarp
+    t = np.arange(n) / SR
+    f = 300 + 2500 * (t / sure) ** 1.5
+    tasiyici = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    yumusak = np.convolve(g, np.ones(24) / 24, mode="same")
+    zarf_ = np.sin(np.pi * t / sure) ** 2
+    return (0.6 * tasiyici + 0.8 * yumusak) * zarf_ * 0.6
+
+
+def ses_uret(darbe_yolu, cikti_wav):
+    d = json.load(open(darbe_yolu))
+    fps, kare = d["fps"], d["kare"]
+    sure = kare / fps
+    n = int(SR * sure)
+    out = np.zeros(n)
+
+    # Pad: frekanslar 1/sure'nin tam katı => başı ile sonu kusursuz birleşir
+    t = np.arange(n) / SR
+    taban = 1.0 / sure
+    for hedef, genlik in [(110, 0.05), (164.8, 0.035), (220, 0.03), (329.6, 0.015)]:
+        f = round(hedef / taban) * taban
+        lfo = 0.6 + 0.4 * np.sin(2 * np.pi * taban * t * 2)
+        out += genlik * lfo * np.sin(2 * np.pi * f * t)
+
+    def ekle(parca, kare, kazanc):
+        # döngü: taşan kısım başa sarılır
+        idx = (int(SR * kare / fps) + np.arange(len(parca))) % n
+        np.add.at(out, idx, kazanc * parca)
+
+    if "olaylar" in d:
+        for o in d["olaylar"]:
+            if o["tur"] == "zip":
+                ekle(can(o["nota"], 1.5), o["kare"], 0.3)
+                ekle(tok(), o["kare"], 0.45)
+            elif o["tur"] == "final":
+                for f in (1046.5, 1318.5, 1568.0, 523.25):  # C6 E6 G6 + C5
+                    ekle(can(f, 3.0), o["kare"], 0.22)
+                ekle(tok(0.7), o["kare"], 0.7)
+            elif o["tur"] == "firlat":
+                ekle(vuus(), o["kare"], 0.35)
+    else:
+        notalar = [523.25, 659.25, 783.99, 587.33]  # C5 E5 G5 D5
+        for i, k in enumerate(d["darbeler"]):
+            ekle(can(notalar[i % len(notalar)]), k, 0.32)
+            ekle(tok(), k, 0.5)
+
+    out = out / max(1e-9, np.max(np.abs(out))) * 0.85
+    stereo = np.stack([out, np.roll(out, int(SR * 0.012))], axis=1)
+    pcm = (stereo * 32767).astype(np.int16)
+    with wave.open(cikti_wav, "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(pcm.tobytes())
+    return fps
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("klasor")
+    p.add_argument("--video", required=True)
+    p.add_argument("--tur", type=int, default=1, help="döngüyü kaç kez tekrarla")
+    a = p.parse_args()
+
+    wav = os.path.join(a.klasor, "ses.wav")
+    fps = ses_uret(os.path.join(a.klasor, "darbeler.json"), wav)
+    os.makedirs(os.path.dirname(a.video) or ".", exist_ok=True)
+    cmd = [
+        "ffmpeg", "-y", "-loglevel", "error",
+        "-stream_loop", str(a.tur - 1), "-framerate", str(fps),
+        "-i", os.path.join(a.klasor, "kare_%04d.png"),
+        "-stream_loop", str(a.tur - 1), "-i", wav,
+        "-vf", "scale=1080:1920:flags=lanczos,unsharp=5:5:0.6",
+        "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
+        a.video,
+    ]
+    subprocess.run(cmd, check=True)
+    print("Hazır:", a.video)
+
+
+if __name__ == "__main__":
+    main()
