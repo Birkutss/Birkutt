@@ -87,9 +87,29 @@ Coded in Python, rendered in Blender Cycles. Sound generated from code.
 
 **Etiketler:** satisfying, oddly satisfying, 3d animation, blender, loop, perfect loop, relaxing, cgi
 
+## Video 3: Spiral Merdiven (`videolar/3d-03-spiral-merdiven.mp4`)
+
+8 sn. Bilye sonsuz spiral merdivenden iner, her basamak bir nota: Ode to Joy (Beethoven, kamu malı beste;
+ses koddan sentezlendi, kayıt kullanılmadı). Soru başlığı yorum çeker: izleyici şarkının adını yazar.
+
+**Başlık:** Can you name this song? 🎵 #satisfying #shorts
+
+**Açıklama:**
+```
+Every step plays one note. 🎵 Do you know the song? Answer in the comments 👇
+
+Coded in Python, animated in Blender. The music is generated from code, note by note.
+
+#satisfying #oddlysatisfying #3danimation #blender #loop #music #shorts
+```
+
+**Etiketler:** satisfying, oddly satisfying, 3d animation, blender, perfect loop, satisfying music, marble music, relaxing
+
+**Sabitlenecek yorum:** Hint: it's over 200 years old 🎼
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
-1. Bilyeler spiral merdivenden iner, her basamak nota çalar
+1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
 2. Yumuşak jöle küpler birbirine çarpıp şekil değiştirir
 3. Domino sarmalı, kamera takip eder
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur
@@ -104,5 +124,6 @@ sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı
 |---|---|---|---|
 | 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
 | 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | | Planlandı (16:47 TSİ) |
+| 2026-12-15 | Can you name this song? 🎵 | | Hazırlanıyor |
 
 Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)

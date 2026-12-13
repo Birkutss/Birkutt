@@ -84,6 +84,11 @@ def ses_uret(darbe_yolu, cikti_wav):
                 for f in (1046.5, 1318.5, 1568.0, 523.25):  # C6 E6 G6 + C5
                     ekle(can(f, 3.0), o["kare"], 0.22)
                 ekle(tok(0.7), o["kare"], 0.7)
+            elif o["tur"] == "nota":
+                # marimba benzeri: kısa çan + yumuşak tok, uzun notada daha uzun kuyruk
+                ekle(can(o["nota"], 0.6 + o.get("uzunluk", 0.5) * 1.5), o["kare"], 0.38)
+                ekle(can(o["nota"] / 2, 0.8), o["kare"], 0.12)
+                ekle(tok(0.25), o["kare"], 0.18)
             elif o["tur"] == "firlat":
                 ekle(vuus(), o["kare"], 0.35)
     else:
