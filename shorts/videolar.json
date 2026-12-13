@@ -1,70 +1,781 @@
 {
-  "videolar": [
+ "videolar": [
+  {
+   "id": "01-abonelik-avcisi",
+   "baslik": "Telefonun sana para kaybettiriyor olabilir 📱 #shorts #tasarruf",
+   "aciklama": "Unuttuğun uygulama abonelikleri her ay kartından para çekiyor olabilir. Android ve iPhone'da 10 saniyede nasıl kontrol edeceğini gösterdim.\n\nSen kaç tane buldun? Yorumlara yaz 👇\n\n#tasarruf #para #abonelik #android #iphone #paratasarrufu",
+   "sahneler": [
     {
-      "id": "01-abonelik-avcisi",
-      "baslik": "Telefonun sana para kaybettiriyor olabilir 📱 #shorts #tasarruf",
-      "aciklama": "Unuttuğun uygulama abonelikleri her ay kartından para çekiyor olabilir. Android ve iPhone'da 10 saniyede nasıl kontrol edeceğini gösterdim.\n\nSen kaç tane buldun? Yorumlara yaz 👇\n\n#tasarruf #para #abonelik #android #iphone #paratasarrufu",
-      "sahneler": [
-        {"sure": 3.2, "ogeler": [
-          {"tip": "baslik", "metin": "Unuttuğun abonelikler **her ay** para çekiyor olabilir", "boyut": 100}
-        ]},
-        {"sure": 2.4, "ogeler": [
-          {"tip": "metin", "metin": "**10 saniyede** kontrol et", "boyut": 84, "renk": [255,255,255]},
-          {"tip": "metin", "metin": "Android ve iPhone", "boyut": 56, "gecikme": 0.5}
-        ]},
-        {"sure": 7.5, "ogeler": [
-          {"tip": "etiket", "metin": "ANDROID"},
-          {"tip": "adim", "no": 1, "metin": "**Play Store**'u aç", "gecikme": 0.6},
-          {"tip": "adim", "no": 2, "metin": "Sağ üstte **profil resmine** dokun", "gecikme": 2.0},
-          {"tip": "adim", "no": 3, "metin": "**Ödemeler ve abonelikler**", "gecikme": 3.4},
-          {"tip": "adim", "no": 4, "metin": "**Abonelikler**", "gecikme": 4.8}
-        ]},
-        {"sure": 6.0, "ogeler": [
-          {"tip": "etiket", "metin": "iPHONE"},
-          {"tip": "adim", "no": 1, "metin": "**Ayarlar**'ı aç", "gecikme": 0.6},
-          {"tip": "adim", "no": 2, "metin": "En üstte **adına** dokun", "gecikme": 2.0},
-          {"tip": "adim", "no": 3, "metin": "**Abonelikler**", "gecikme": 3.4}
-        ]},
-        {"sure": 3.2, "ogeler": [
-          {"tip": "baslik", "metin": "Kullanmadığın varsa **hemen iptal et**", "boyut": 92}
-        ]},
-        {"sure": 3.5, "ogeler": [
-          {"tip": "baslik", "metin": "**Kaydet**, ayda bir kontrol et", "boyut": 88},
-          {"tip": "metin", "metin": "Sen kaç tane buldun? Yorumla", "boyut": 54, "gecikme": 0.8}
-        ]}
-      ]
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Unuttuğun abonelikler **her ay** para çekiyor olabilir",
+       "boyut": 100
+      }
+     ]
     },
     {
-      "id": "02-maas-neden-bitiyor",
-      "baslik": "Maaşın neden ayın ortasında bitiyor? 💸 #shorts #bütçe",
-      "aciklama": "50/30/20 kuralı: Gelirinin yarısı ihtiyaçlara, %30'u isteklere, %20'si birikime. 25.000 TL maaşla örnek hesap.\n\nBunu deneyecek misin? Yorumla 👇\n\n#bütçe #maaş #birikim #para #tasarruf #kişiselfinans",
-      "sahneler": [
-        {"sure": 3.2, "ogeler": [
-          {"tip": "baslik", "metin": "Maaşın ayın **15'inde** mi bitiyor?", "boyut": 104}
-        ]},
-        {"sure": 2.6, "ogeler": [
-          {"tip": "metin", "metin": "Bu kuralı dene:", "boyut": 60},
-          {"tip": "baslik", "metin": "**50 / 30 / 20**", "boyut": 140, "gecikme": 0.4}
-        ]},
-        {"sure": 7.0, "ogeler": [
-          {"tip": "adim", "no": 1, "metin": "**%50** ihtiyaçlar\nkira, fatura, market", "gecikme": 0.2},
-          {"tip": "adim", "no": 2, "metin": "**%30** istekler\ndışarıda yemek, kıyafet", "gecikme": 2.2},
-          {"tip": "adim", "no": 3, "metin": "**%20** birikim\nmaaş yatınca ilk bu ayrılır", "gecikme": 4.2}
-        ]},
-        {"sure": 6.5, "ogeler": [
-          {"tip": "etiket", "metin": "ÖRNEK: 25.000 TL"},
-          {"tip": "adim", "no": 1, "metin": "İhtiyaçlar: **12.500 TL**", "gecikme": 0.6},
-          {"tip": "adim", "no": 2, "metin": "İstekler: **7.500 TL**", "gecikme": 1.8},
-          {"tip": "adim", "no": 3, "metin": "Birikim: **5.000 TL**", "gecikme": 3.0}
-        ]},
-        {"sure": 3.2, "ogeler": [
-          {"tip": "baslik", "metin": "Sır şu: birikimi **ay sonuna** bırakma", "boyut": 88}
-        ]},
-        {"sure": 3.5, "ogeler": [
-          {"tip": "baslik", "metin": "Bunu deneyecek misin?", "boyut": 92},
-          {"tip": "metin", "metin": "**Kaydet**, maaş günü lazım olacak", "boyut": 54, "gecikme": 0.8}
-        ]}
-      ]
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "metin",
+       "metin": "**10 saniyede** kontrol et",
+       "boyut": 84,
+       "renk": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "tip": "metin",
+       "metin": "Android ve iPhone",
+       "boyut": 56,
+       "gecikme": 0.5
+      }
+     ]
+    },
+    {
+     "sure": 7.5,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "ANDROID"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**Play Store**'u aç",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Sağ üstte **profil resmine** dokun",
+       "gecikme": 2.0
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "**Ödemeler ve abonelikler**",
+       "gecikme": 3.4
+      },
+      {
+       "tip": "adim",
+       "no": 4,
+       "metin": "**Abonelikler**",
+       "gecikme": 4.8
+      }
+     ]
+    },
+    {
+     "sure": 6.0,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "iPHONE"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**Ayarlar**'ı aç",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "En üstte **adına** dokun",
+       "gecikme": 2.0
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "**Abonelikler**",
+       "gecikme": 3.4
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Kullanmadığın varsa **hemen iptal et**",
+       "boyut": 92
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "**Kaydet**, ayda bir kontrol et",
+       "boyut": 88
+      },
+      {
+       "tip": "metin",
+       "metin": "Sen kaç tane buldun? Yorumla",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
     }
-  ]
+   ],
+   "etiketler": [
+    "tasarruf",
+    "para tasarrufu",
+    "abonelik",
+    "abonelik iptali",
+    "android",
+    "iphone",
+    "bütçe",
+    "shorts"
+   ]
+  },
+  {
+   "id": "02-maas-neden-bitiyor",
+   "baslik": "Maaşın neden ayın ortasında bitiyor? 💸 #shorts #bütçe",
+   "aciklama": "50/30/20 kuralı: Gelirinin yarısı ihtiyaçlara, %30'u isteklere, %20'si birikime. 25.000 TL maaşla örnek hesap.\n\nBunu deneyecek misin? Yorumla 👇\n\n#bütçe #maaş #birikim #para #tasarruf #kişiselfinans",
+   "sahneler": [
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Maaşın ayın **15'inde** mi bitiyor?",
+       "boyut": 104
+      }
+     ]
+    },
+    {
+     "sure": 2.6,
+     "ogeler": [
+      {
+       "tip": "metin",
+       "metin": "Bu kuralı dene:",
+       "boyut": 60
+      },
+      {
+       "tip": "baslik",
+       "metin": "**50 / 30 / 20**",
+       "boyut": 140,
+       "gecikme": 0.4
+      }
+     ]
+    },
+    {
+     "sure": 7.0,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**%50** ihtiyaçlar\nkira, fatura, market",
+       "gecikme": 0.2
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "**%30** istekler\ndışarıda yemek, kıyafet",
+       "gecikme": 2.2
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "**%20** birikim\nmaaş yatınca ilk bu ayrılır",
+       "gecikme": 4.2
+      }
+     ]
+    },
+    {
+     "sure": 6.5,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "ÖRNEK: 25.000 TL"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "İhtiyaçlar: **12.500 TL**",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "İstekler: **7.500 TL**",
+       "gecikme": 1.8
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Birikim: **5.000 TL**",
+       "gecikme": 3.0
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Sır şu: birikimi **ay sonuna** bırakma",
+       "boyut": 88
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Bunu deneyecek misin?",
+       "boyut": 92
+      },
+      {
+       "tip": "metin",
+       "metin": "**Kaydet**, maaş günü lazım olacak",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ],
+   "etiketler": [
+    "bütçe",
+    "maaş",
+    "birikim",
+    "50 30 20 kuralı",
+    "kişisel finans",
+    "tasarruf",
+    "para yönetimi",
+    "shorts"
+   ]
+  },
+  {
+   "id": "03-kahve-hesabi",
+   "baslik": "Günde bir kahve yılda ne kadar ediyor? ☕ #shorts #tasarruf",
+   "aciklama": "Günlük küçük harcamalar fark edilmiyor ama yılın sonunda büyük bir rakama dönüşüyor. Günde 100 TL'lik kahvenin yıllık hesabı.\n\nSenin günlük küçük harcaman ne? Yorumla 👇\n\n#tasarruf #kahve #bütçe #para #birikim",
+   "etiketler": [
+    "tasarruf",
+    "kahve",
+    "bütçe",
+    "küçük harcamalar",
+    "birikim",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Günde **bir kahve** sana yılda kaça patlıyor?",
+       "boyut": 96
+      }
+     ]
+    },
+    {
+     "sure": 2.6,
+     "ogeler": [
+      {
+       "tip": "metin",
+       "metin": "Diyelim ki günde",
+       "boyut": 60
+      },
+      {
+       "tip": "baslik",
+       "metin": "**100 TL**",
+       "boyut": 150,
+       "gecikme": 0.4
+      }
+     ]
+    },
+    {
+     "sure": 6.5,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Haftada: **700 TL**",
+       "gecikme": 0.3
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Ayda: **3.000 TL**",
+       "gecikme": 1.8
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Yılda: **36.500 TL**",
+       "gecikme": 3.3
+      }
+     ]
+    },
+    {
+     "sure": 3.6,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Kahveyi bırakma, **sayısını azalt**",
+       "boyut": 92
+      },
+      {
+       "tip": "metin",
+       "metin": "Haftada 2 gün evde yapsan yılda **10.000 TL'den fazla** cebinde kalır",
+       "boyut": 54,
+       "gecikme": 0.9
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Senin günlük küçük harcaman ne?",
+       "boyut": 88
+      },
+      {
+       "tip": "metin",
+       "metin": "**Yorumla**, birlikte hesaplayalım",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "04-24-saat-kurali",
+   "baslik": "Gereksiz alışverişi bitiren 24 saat kuralı 🛒 #shorts #alışveriş",
+   "aciklama": "Anlık alışveriş isteğini durdurmanın en basit yolu: 24 saat kuralı. Sepete at, bekle, sonra karar ver.\n\nSepetinde bekleyen bir şey var mı? Yorumla 👇\n\n#alışveriş #tasarruf #para #bütçe #indirim",
+   "etiketler": [
+    "alışveriş",
+    "tasarruf",
+    "24 saat kuralı",
+    "bütçe",
+    "indirim",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Aldığın şeylerin yarısına **gerçekten ihtiyacın** var mıydı?",
+       "boyut": 90
+      }
+     ]
+    },
+    {
+     "sure": 2.6,
+     "ogeler": [
+      {
+       "tip": "metin",
+       "metin": "Bu kuralı dene:",
+       "boyut": 60
+      },
+      {
+       "tip": "baslik",
+       "metin": "**24 SAAT**",
+       "boyut": 150,
+       "gecikme": 0.4
+      }
+     ]
+    },
+    {
+     "sure": 7.0,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Bir şey mi istedin? **Sepete at**",
+       "gecikme": 0.3
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "**Hemen ödeme**, sayfayı kapat",
+       "gecikme": 1.9
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "24 saat sonra tekrar bak",
+       "gecikme": 3.5
+      },
+      {
+       "tip": "adim",
+       "no": 4,
+       "metin": "Hâlâ istiyorsan **o zaman al**",
+       "gecikme": 5.0
+      }
+     ]
+    },
+    {
+     "sure": 3.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Çoğu zaman istek **ertesi gün geçer**",
+       "boyut": 92
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Sepetinde bekleyen ne var?",
+       "boyut": 92
+      },
+      {
+       "tip": "metin",
+       "metin": "**Yorumla** ve 24 saat bekle",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "05-bekleme-modu",
+   "baslik": "Kapalı cihazlar bile elektrik yakıyor 🔌 #shorts #fatura",
+   "aciklama": "Televizyon, modem, şarj aleti... Prizde takılı kalan cihazlar bekleme modunda da elektrik çeker. Faturanı düşürmenin en kolay yolu.\n\nEvinde prizde unutulan ne var? Yorumla 👇\n\n#elektrik #fatura #tasarruf #enerjitasarrufu #para",
+   "etiketler": [
+    "elektrik faturası",
+    "bekleme modu",
+    "enerji tasarrufu",
+    "fatura",
+    "tasarruf",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Kapattığın cihazlar **hâlâ elektrik** yakıyor",
+       "boyut": 96
+      }
+     ]
+    },
+    {
+     "sure": 3.0,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Buna **bekleme modu** denir",
+       "boyut": 92
+      },
+      {
+       "tip": "metin",
+       "metin": "Kırmızı ışığı yanan her cihaz elektrik çeker",
+       "boyut": 54,
+       "gecikme": 0.7
+      }
+     ]
+    },
+    {
+     "sure": 6.5,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "EN ÇOK ÇEKENLER"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**Televizyon** ve uydu alıcısı",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Oyun konsolu, bilgisayar",
+       "gecikme": 2.0
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Prizde unutulan **şarj aletleri**",
+       "gecikme": 3.4
+      }
+     ]
+    },
+    {
+     "sure": 6.0,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "ÇÖZÜM"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**Anahtarlı uzatma** kullan",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Yatmadan önce **tek tuşla** kapat",
+       "gecikme": 2.0
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Şarj bitince **fişi çek**",
+       "gecikme": 3.4
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Evinde prizde unutulan ne var?",
+       "boyut": 88
+      },
+      {
+       "tip": "metin",
+       "metin": "**Kaydet**, fatura gelince hatırla",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "06-market-alisverisi",
+   "baslik": "Markette fazla harcatan 3 hata 🛒 #shorts #market",
+   "aciklama": "Markete 3 şey almaya gidip poşetlerle çıkıyorsan sebebi bu 3 hata olabilir.\n\nSen hangisini yapıyorsun? Yorumla 👇\n\n#market #tasarruf #alışveriş #mutfak #bütçe",
+   "etiketler": [
+    "market",
+    "market alışverişi",
+    "tasarruf",
+    "alışveriş",
+    "bütçe",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "3 şey almaya gidip **poşetlerle** mi çıkıyorsun?",
+       "boyut": 94
+      }
+     ]
+    },
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Markette fazla harcatan **3 hata**",
+       "boyut": 96
+      }
+     ]
+    },
+    {
+     "sure": 4.2,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "HATA 1"
+      },
+      {
+       "tip": "baslik",
+       "metin": "**Aç karnına** alışveriş",
+       "boyut": 92,
+       "gecikme": 0.4
+      },
+      {
+       "tip": "metin",
+       "metin": "Aç olunca sepete daha çok şey girer. Yemekten sonra git.",
+       "boyut": 54,
+       "gecikme": 1.2
+      }
+     ]
+    },
+    {
+     "sure": 4.2,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "HATA 2"
+      },
+      {
+       "tip": "baslik",
+       "metin": "**Listesiz** gitmek",
+       "boyut": 92,
+       "gecikme": 0.4
+      },
+      {
+       "tip": "metin",
+       "metin": "Evden çıkmadan telefona liste yaz, dışına çıkma.",
+       "boyut": 54,
+       "gecikme": 1.2
+      }
+     ]
+    },
+    {
+     "sure": 4.4,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "HATA 3"
+      },
+      {
+       "tip": "baslik",
+       "metin": "Sadece **paket fiyatına** bakmak",
+       "boyut": 88,
+       "gecikme": 0.4
+      },
+      {
+       "tip": "metin",
+       "metin": "Raf etiketindeki **kilo/litre fiyatını** karşılaştır. Büyük paket her zaman ucuz değil.",
+       "boyut": 52,
+       "gecikme": 1.2
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Sen hangisini yapıyorsun?",
+       "boyut": 92
+      },
+      {
+       "tip": "metin",
+       "metin": "**Yorumla**, bir arkadaşına gönder",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "07-acil-durum-fonu",
+   "baslik": "Herkesin olması gereken para: acil durum fonu 🛟 #shorts #birikim",
+   "aciklama": "Beklenmedik bir masraf geldiğinde borca girmemek için ilk birikim hedefin: acil durum fonu. Nasıl başlanır, ne kadar olmalı?\n\nSenin acil durum fonun var mı? Yorumla 👇\n\n#birikim #acildurumfonu #para #bütçe #kişiselfinans",
+   "etiketler": [
+    "acil durum fonu",
+    "birikim",
+    "kişisel finans",
+    "bütçe",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Yarın **beklenmedik bir masraf** çıksa ne yaparsın?",
+       "boyut": 92
+      }
+     ]
+    },
+    {
+     "sure": 3.0,
+     "ogeler": [
+      {
+       "tip": "metin",
+       "metin": "Cevabın \"kredi kartı\" ise",
+       "boyut": 60
+      },
+      {
+       "tip": "baslik",
+       "metin": "Sana **acil durum fonu** lazım",
+       "boyut": 96,
+       "gecikme": 0.5
+      }
+     ]
+    },
+    {
+     "sure": 4.0,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "NE KADAR?"
+      },
+      {
+       "tip": "baslik",
+       "metin": "**3 – 6 aylık** zorunlu giderin",
+       "boyut": 92,
+       "gecikme": 0.4
+      },
+      {
+       "tip": "metin",
+       "metin": "Kira, fatura, market, ulaşım",
+       "boyut": 54,
+       "gecikme": 1.2
+      }
+     ]
+    },
+    {
+     "sure": 6.5,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "NASIL BAŞLANIR?"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Önce **tek bir aylık** gideri hedefle",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Maaş günü **otomatik** ayır",
+       "gecikme": 2.1
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Ayrı hesapta tut, **dokunma**",
+       "gecikme": 3.6
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Senin acil durum fonun var mı?",
+       "boyut": 90
+      },
+      {
+       "tip": "metin",
+       "metin": "**Kaydet**, bu ay başla",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
