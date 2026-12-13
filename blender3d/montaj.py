@@ -41,6 +41,20 @@ def tok(sure=0.5):
     return np.sin(faz) * zarf(n, 0.002, 0.12)
 
 
+def vuus(sure=0.9):
+    """Yükselen, filtrelenmiş gürültü: fırlatma sesi."""
+    n = int(SR * sure)
+    rng = np.random.default_rng(3)
+    g = rng.standard_normal(n)
+    # basit yükselen bant: gürültüyü yükselen frekanslı sinüsle çarp
+    t = np.arange(n) / SR
+    f = 300 + 2500 * (t / sure) ** 1.5
+    tasiyici = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    yumusak = np.convolve(g, np.ones(24) / 24, mode="same")
+    zarf_ = np.sin(np.pi * t / sure) ** 2
+    return (0.6 * tasiyici + 0.8 * yumusak) * zarf_ * 0.6
+
+
 def ses_uret(darbe_yolu, cikti_wav):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -56,13 +70,27 @@ def ses_uret(darbe_yolu, cikti_wav):
         lfo = 0.6 + 0.4 * np.sin(2 * np.pi * taban * t * 2)
         out += genlik * lfo * np.sin(2 * np.pi * f * t)
 
-    notalar = [523.25, 659.25, 783.99, 587.33]  # C5 E5 G5 D5
-    for i, k in enumerate(d["darbeler"]):
-        bas = int(SR * k / fps)
-        for parca, kazanc in [(can(notalar[i % len(notalar)]), 0.32), (tok(), 0.5)]:
-            # döngü: taşan kısım başa sarılır
-            idx = (bas + np.arange(len(parca))) % n
-            np.add.at(out, idx, kazanc * parca)
+    def ekle(parca, kare, kazanc):
+        # döngü: taşan kısım başa sarılır
+        idx = (int(SR * kare / fps) + np.arange(len(parca))) % n
+        np.add.at(out, idx, kazanc * parca)
+
+    if "olaylar" in d:
+        for o in d["olaylar"]:
+            if o["tur"] == "zip":
+                ekle(can(o["nota"], 1.5), o["kare"], 0.3)
+                ekle(tok(), o["kare"], 0.45)
+            elif o["tur"] == "final":
+                for f in (1046.5, 1318.5, 1568.0, 523.25):  # C6 E6 G6 + C5
+                    ekle(can(f, 3.0), o["kare"], 0.22)
+                ekle(tok(0.7), o["kare"], 0.7)
+            elif o["tur"] == "firlat":
+                ekle(vuus(), o["kare"], 0.35)
+    else:
+        notalar = [523.25, 659.25, 783.99, 587.33]  # C5 E5 G5 D5
+        for i, k in enumerate(d["darbeler"]):
+            ekle(can(notalar[i % len(notalar)]), k, 0.32)
+            ekle(tok(), k, 0.5)
 
     out = out / max(1e-9, np.max(np.abs(out))) * 0.85
     stereo = np.stack([out, np.roll(out, int(SR * 0.012))], axis=1)

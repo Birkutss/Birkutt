@@ -12,7 +12,15 @@ altında "Marka hesabı" olarak açılabilir, yeni hesap gerekmez).
 
 **Kullanıcı adı:** `@pikseldalga`
 
-**Açıklama:**
+**Açıklama** (kanal küresel kitleye hitap ediyor, İngilizce):
+
+```
+Coded in Python, animated in Blender: endless satisfying 3D loops. 🌀
+
+Every scene is built from scratch. No templates, no stock footage, no copyrighted music; even the sound is generated from code.
+```
+
+Türkçe karşılığı:
 
 ```
 Kodla yazılıp Blender'da canlandırılan, sonsuz döngülü 3D animasyonlar. 🌀
@@ -38,15 +46,41 @@ python3 blender3d/montaj.py cikti/x --video videolar/3d-xx.mp4   # 1080x1920 + s
 Kendi bilgisayarında Blender açıp sahneyi görmek için: `--blend cikti/x.blend --render-yok`
 ile `.blend` dosyası kaydet, Blender'da aç, düzenle, oradan render al (GPU ile birkaç dakika sürer).
 
-## Video 1: Dalga Topu (`videolar/3d-01-dalga-topu.mp4`)
+## Pazar verisi (vidIQ, Aralık 2026)
 
-**Başlık:** Bu döngü hiç bitmiyor 🌀 #satisfying #3d
+- Bu türde 50–4.000 aboneli yeni kanallar 100 bin ile 1,4 milyon izlenme alıyor (ör. Oddlume, Deep Layer Loops, Ask Tofu).
+- Tutan videolar **6–9 sn**, pastel renkli, başlıkta **soru veya gerilim** var: "Wait for the last shape...", "Will the white cube ever reach the middle?".
+- Kitle küresel (ABD, Hindistan, Pakistan): başlık ve açıklama **İngilizce**.
+- Beğeni oranı düşük (%0,3), yani izlenme kolay, sadık izleyici zor. Her video yeni bir sahne olmalı.
+
+## Video 1 (yayın sırası): Boşluk Topu (`videolar/3d-02-bosluk-topu.mp4`)
+
+8 sn. Top iki kez boşluğun yanına düşüp ıskalar, üçüncüde tam içine girer, sonra fırlatılır ve başa döner.
+
+**Başlık:** Will the ball hit the only gap? 🎯
 
 **Açıklama:**
 ```
-Parlayan top her düştüğünde 646 küp dalgalanıyor. Sonu başına bağlanıyor; kaç tur izledin? 👀
+Two near misses... then the perfect drop. 🎯 How many loops did you watch?
 
-Python ile kodlandı, Blender Cycles ile render edildi. Ses de koddan üretildi.
+Coded in Python, animated and rendered in Blender. Even the sound is generated from code.
+
+#satisfying #oddlysatisfying #3danimation #blender #loop #shorts
+```
+
+**Etiketler:** satisfying, oddly satisfying, 3d animation, blender, perfect loop, satisfying 3d, relaxing, cgi
+
+## Video 2: Dalga Topu (`videolar/3d-01-dalga-topu.mp4`)
+
+12 sn, koyu neon. Formül karşılaştırması için ikinci sırada yayınlanır.
+
+**Başlık:** 646 cubes react to one bouncing ball 🌀
+
+**Açıklama:**
+```
+Every bounce sends a wave through 646 cubes. The end connects to the start; did you spot the loop? 👀
+
+Coded in Python, rendered in Blender Cycles. Sound generated from code.
 
 #satisfying #3danimation #blender #loop #oddlysatisfying #shorts
 ```
