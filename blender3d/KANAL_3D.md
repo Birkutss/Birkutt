@@ -118,12 +118,26 @@ Coded in Python, animated in Blender. The music is generated from code, note by 
 **Dikkat (YouTube politikası):** Aynı sahneyi sadece renk değiştirip seri basmak "tekrarlayan içerik"
 sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı.
 
+## Paylaşım saati
+
+**Her gün 16:45 TSİ (13:45 UTC).** Kanal verisi oluşana kadar kitle dağılımına göre seçildi:
+
+| Bölge (aramaların payı) | Yerel saat | Not |
+|---|---|---|
+| Hindistan (%11) | 19:15 | Akşam yoğunluğu başlıyor |
+| Pakistan (%9) | 18:45 | Akşam yoğunluğu başlıyor |
+| ABD Doğu (%18) | 08:45 | Shorts 24–48 saat dağıtılır; ABD akşamına (02:00–05:00 TSİ) aynı dalgada ulaşır |
+
+İlk tepki Güney Asya'nın akşamından gelir, video gün içinde ABD'ye yayılır. Kanal birkaç bin izlenmeye
+ulaşınca YouTube Studio > Analiz > Kitle > "İzleyicilerinizin YouTube'da olduğu zamanlar" grafiğine göre
+güncellenecek: en koyu sütundan 1–2 saat önce yükle.
+
 ## Yayın günlüğü
 
 | Tarih | Video | Link | Durum |
 |---|---|---|---|
 | 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
 | 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | | Planlandı (16:47 TSİ) |
-| 2026-12-15 | Can you name this song? 🎵 | | Hazırlanıyor |
+| 2026-12-15 | Can you name this song? 🎵 | | Planlandı (16:47 TSİ) |
 
 Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
