@@ -159,6 +159,6 @@ güncellenecek: en koyu sütundan 1–2 saat önce yükle.
 | 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
 | 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | | Planlandı (16:47 TSİ) |
 | 2026-12-15 | Can you name this song? 🎵 | | Planlandı (16:47 TSİ) |
-| 2026-12-16 | Will the big jelly fit? 😳 | | Render ediliyor |
+| 2026-12-16 | Will the big jelly fit? 😳 | | Hazır, onay bekliyor |
 
 Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
