@@ -190,7 +190,7 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 |---|---|---|---|
 | 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
 | 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | https://www.youtube.com/shorts/8k0h_EPCcUc | Herkese açık |
-| 2026-12-15 02:47 TSİ | Can you name this song? 🎵 | | Kuyrukta (otomatik) |
+| 2026-12-15 02:48 TSİ | Can you name this song? 🎵 | https://www.youtube.com/shorts/co_s7MfHgMY | Herkese açık |
 | 2026-12-15 16:47 TSİ | Will the big jelly fit? 😳 | | Kuyrukta (otomatik) |
 | 2026-12-16 02:47 TSİ | Which marble wins? 🏁 | | Kuyrukta (otomatik) |
 
@@ -200,6 +200,8 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 |---|---|---|---|---|---|
 | Will the ball hit the only gap? 🎯 | +5,5 saat (13 Ara 19:20 TSİ) | 2.513 | 12 | 1 | %0,48 (niş ort. ~%0,3) |
 | Will the ball hit the only gap? 🎯 | +26,5 saat (14 Ara 16:25 TSİ) | 40.709 | 140 | 4 | %0,34 |
+| Will the ball hit the only gap? 🎯 | +35 saat (15 Ara 02:48 TSİ) | 40.552 | 141 | 4 | %0,35 |
+| 646 cubes react to one bouncing ball 🌀 | +11 saat (15 Ara 02:48 TSİ) | 1.087 | 4 | 3 | %0,37 |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
