@@ -166,6 +166,7 @@ güncellenecek: en koyu sütundan 1–2 saat önce yükle.
 | Video | Ölçüm anı | İzlenme | Beğeni | Yorum | Beğeni oranı |
 |---|---|---|---|---|---|
 | Will the ball hit the only gap? 🎯 | +5,5 saat (13 Ara 19:20 TSİ) | 2.513 | 12 | 1 | %0,48 (niş ort. ~%0,3) |
+| Will the ball hit the only gap? 🎯 | +26,5 saat (14 Ara 16:25 TSİ) | 40.709 | 140 | 4 | %0,34 |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
