@@ -162,6 +162,18 @@ vermediği yorumlar bulunur ve Pixel Drop hesabından cevaplanır.
 - Şarkı videosunda doğru tahmin tebrik edilir, cevap ilk 48 saat söylenmez.
 - Her turdan sonra rapor: cevaplananlar, atlananlar, dikkat gerektirenler.
 
+### Kanal yorumları (sabitlenecek)
+
+Her yüklemeden hemen sonra kanal kendi yorumunu yazar (otomatik). **Sabitleme API'de yok:** YouTube
+uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
+
+| Video | Kanal yorumu |
+|---|---|
+| Will the ball hit the only gap? 🎯 | How many loops did you watch? |
+| 646 cubes react to one bouncing ball 🌀 | Did you spot where the loop starts? 👀 Tell me the second ⏱️ |
+| Can you name this song? 🎵 | Hint: it's over 200 years old 🎼 Name the song 👇 |
+| Will the big jelly fit? 😳 | Be honest: did you think it would fit? 👇 Yes or No |
+
 ## Yayın günlüğü
 
 | Tarih | Video | Link | Durum |
