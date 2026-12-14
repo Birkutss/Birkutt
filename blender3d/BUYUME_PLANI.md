@@ -82,3 +82,14 @@ para kazanma başvurusunu reddettirebilir. 2 slotun performansını 1 hafta kar�
 
 Her yeni sahne: tasarım + önizleme ~1 saat, render 20–40 dk (bu sunucuda, CPU). Günde 2 video için
 stokta her zaman 3–4 hazır video tutulur. Şu an stok: 2 (Spiral Merdiven, Jöle Küpler).
+
+## 6. Uygulama durumu (14 Ara 2026, 18:00 TSİ)
+
+- [x] Yayın kuyruğu (`kuyruk.json`) + otomatik yükleme 16:47 / 02:47 TSİ
+- [x] 4 oynatma listesi açıldı, mevcut videolar eklendi
+- [x] "Which one wins?" serisinin ilk videosu: Bilye Yarışı (`bilye_yarisi.py`)
+- [x] Günlük üretim turu 12:07 TSİ (stok < 4 ise yeni sahne)
+- [x] Yorum cevapları 11:37 / 22:37 TSİ
+- [ ] Instagram / TikTok: vidIQ'da bağlı hesap yok. Hesaplar açılıp vidIQ'ya bağlanınca otomatik çapraz paylaşım eklenecek.
+- [ ] Elle (API desteklemiyor): kanal yorumunu sabitleme, Shorts "İlgili video" alanı
+- [ ] 10 Short sonrası yatay derleme videosu

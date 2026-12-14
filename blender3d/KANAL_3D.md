@@ -127,6 +127,16 @@ Coded in Python, animated in Blender. Every squish and sound is generated from c
 
 **Sabitlenecek yorum:** Be honest: did you think it would fit? 👇
 
+## Video 5: Bilye Yarışı (`videolar/3d-05-bilye-yarisi.mp4`)
+
+Kod: `blender3d/bilye_yarisi.py`. 4 şerit, yokuş aşağı yarış, kamera paketi takip eder, final sonrası
+kapıya hızla döner (kesintisiz döngü). Lider değişir: Mavi → Sarı → Mavi → Pembe son anda kılpayı kazanır.
+Format: hangisi_kazanir ("Which one wins?" listesi).
+
+**Başlık:** Which marble wins? Pick one before it starts 🏁 #satisfying #shorts
+**Kanal yorumu:** Pick your color BEFORE the gate opens 👇 🔵 🩷 💚 💛
+(Kazananı ilk 48 saat yorumlarda söyleme.)
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
@@ -180,8 +190,9 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 |---|---|---|---|
 | 2026-12-13 | Will the ball hit the only gap? 🎯 | https://www.youtube.com/shorts/lyolUHxaI78 | Herkese açık |
 | 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | https://www.youtube.com/shorts/8k0h_EPCcUc | Herkese açık |
-| 2026-12-15 | Can you name this song? 🎵 | | Planlandı (16:47 TSİ) |
-| 2026-12-16 | Will the big jelly fit? 😳 | | Planlandı (16:47 TSİ) |
+| 2026-12-15 02:47 TSİ | Can you name this song? 🎵 | | Kuyrukta (otomatik) |
+| 2026-12-15 16:47 TSİ | Will the big jelly fit? 😳 | | Kuyrukta (otomatik) |
+| 2026-12-16 02:47 TSİ | Which marble wins? 🏁 | | Kuyrukta (otomatik) |
 
 ### Ölçümler
 
@@ -196,5 +207,15 @@ Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yokt
 **Kural:** İlk karede hareket ve açık bir "ne olacak?" sorusu olmalı. Döngü kesintisiz olduğu için başlangıç
 `montaj.py --baslangic N` ile istenen kareye kaydırılabilir. Jöle Küpler 100. kareden başlatıldı
 (üç küp yerinde, bir göz boş; büyük küp 1,4 sn'de düşer).
+
+## Otomasyon (14 Ara 2026'dan itibaren)
+
+- **Yayın kuyruğu:** `blender3d/kuyruk.json`. Görev "Pixel Drop: kuyruktan yükle" her gün 16:47 ve 02:47 TSİ'de
+  ilk `bekliyor` kaydını yükler, kanal yorumunu yazar, oynatma listesine ekler, günlüğü günceller.
+- **Oynatma listeleri:** Will it fit? 🎯 (PLM8ekR8PVlI0), Name the song 🎵 (PLeGMi6tflt-w),
+  Which one wins? 🏁 (PLW1syWCI7XXA), Endless loops 🌀 (PLTqwfbEhckPQ).
+- **Yorum cevapları:** her gün 11:37 ve 22:37 TSİ.
+- **Üretim turu:** her gün; stok 4'ün altındaysa yeni sahne yazılır, render edilir, kuyruğa eklenir.
+- API ile yapılamayanlar (elle): yorum sabitleme, Shorts "İlgili video" alanı.
 
 Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
