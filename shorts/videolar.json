@@ -351,6 +351,111 @@
    ]
   },
   {
+   "id": "07-acil-durum-fonu",
+   "baslik": "Herkesin olması gereken para: acil durum fonu 🛟 #shorts #birikim",
+   "aciklama": "Beklenmedik bir masraf geldiğinde borca girmemek için ilk birikim hedefin: acil durum fonu. Nasıl başlanır, ne kadar olmalı?\n\nSenin acil durum fonun var mı? Yorumla 👇\n\n#birikim #acildurumfonu #para #bütçe #kişiselfinans",
+   "etiketler": [
+    "acil durum fonu",
+    "birikim",
+    "kişisel finans",
+    "bütçe",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Yarın **beklenmedik bir masraf** çıksa ne yaparsın?",
+       "boyut": 92
+      }
+     ]
+    },
+    {
+     "sure": 3.0,
+     "ogeler": [
+      {
+       "tip": "metin",
+       "metin": "Cevabın \"kredi kartı\" ise",
+       "boyut": 60
+      },
+      {
+       "tip": "baslik",
+       "metin": "Sana **acil durum fonu** lazım",
+       "boyut": 96,
+       "gecikme": 0.5
+      }
+     ]
+    },
+    {
+     "sure": 4.0,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "NE KADAR?"
+      },
+      {
+       "tip": "baslik",
+       "metin": "**3 – 6 aylık** zorunlu giderin",
+       "boyut": 92,
+       "gecikme": 0.4
+      },
+      {
+       "tip": "metin",
+       "metin": "Kira, fatura, market, ulaşım",
+       "boyut": 54,
+       "gecikme": 1.2
+      }
+     ]
+    },
+    {
+     "sure": 6.5,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "NASIL BAŞLANIR?"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Önce **tek bir aylık** gideri hedefle",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Maaş günü **otomatik** ayır",
+       "gecikme": 2.1
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Ayrı hesapta tut, **dokunma**",
+       "gecikme": 3.6
+      }
+     ]
+    },
+    {
+     "sure": 3.5,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Senin acil durum fonun var mı?",
+       "boyut": 90
+      },
+      {
+       "tip": "metin",
+       "metin": "**Kaydet**, bu ay başla",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "04-24-saat-kurali",
    "baslik": "Gereksiz alışverişi bitiren 24 saat kuralı 🛒 #shorts #alışveriş",
    "aciklama": "Anlık alışveriş isteğini durdurmanın en basit yolu: 24 saat kuralı. Sepete at, bekle, sonra karar ver.\n\nSepetinde bekleyen bir şey var mı? Yorumla 👇\n\n#alışveriş #tasarruf #para #bütçe #indirim",
@@ -440,117 +545,6 @@
       {
        "tip": "metin",
        "metin": "**Yorumla** ve 24 saat bekle",
-       "boyut": 54,
-       "gecikme": 0.8
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "05-bekleme-modu",
-   "baslik": "Kapalı cihazlar bile elektrik yakıyor 🔌 #shorts #fatura",
-   "aciklama": "Televizyon, modem, şarj aleti... Prizde takılı kalan cihazlar bekleme modunda da elektrik çeker. Faturanı düşürmenin en kolay yolu.\n\nEvinde prizde unutulan ne var? Yorumla 👇\n\n#elektrik #fatura #tasarruf #enerjitasarrufu #para",
-   "etiketler": [
-    "elektrik faturası",
-    "bekleme modu",
-    "enerji tasarrufu",
-    "fatura",
-    "tasarruf",
-    "shorts"
-   ],
-   "sahneler": [
-    {
-     "sure": 3.2,
-     "ogeler": [
-      {
-       "tip": "baslik",
-       "metin": "Kapattığın cihazlar **hâlâ elektrik** yakıyor",
-       "boyut": 96
-      }
-     ]
-    },
-    {
-     "sure": 3.0,
-     "ogeler": [
-      {
-       "tip": "baslik",
-       "metin": "Buna **bekleme modu** denir",
-       "boyut": 92
-      },
-      {
-       "tip": "metin",
-       "metin": "Kırmızı ışığı yanan her cihaz elektrik çeker",
-       "boyut": 54,
-       "gecikme": 0.7
-      }
-     ]
-    },
-    {
-     "sure": 6.5,
-     "ogeler": [
-      {
-       "tip": "etiket",
-       "metin": "EN ÇOK ÇEKENLER"
-      },
-      {
-       "tip": "adim",
-       "no": 1,
-       "metin": "**Televizyon** ve uydu alıcısı",
-       "gecikme": 0.6
-      },
-      {
-       "tip": "adim",
-       "no": 2,
-       "metin": "Oyun konsolu, bilgisayar",
-       "gecikme": 2.0
-      },
-      {
-       "tip": "adim",
-       "no": 3,
-       "metin": "Prizde unutulan **şarj aletleri**",
-       "gecikme": 3.4
-      }
-     ]
-    },
-    {
-     "sure": 6.0,
-     "ogeler": [
-      {
-       "tip": "etiket",
-       "metin": "ÇÖZÜM"
-      },
-      {
-       "tip": "adim",
-       "no": 1,
-       "metin": "**Anahtarlı uzatma** kullan",
-       "gecikme": 0.6
-      },
-      {
-       "tip": "adim",
-       "no": 2,
-       "metin": "Yatmadan önce **tek tuşla** kapat",
-       "gecikme": 2.0
-      },
-      {
-       "tip": "adim",
-       "no": 3,
-       "metin": "Şarj bitince **fişi çek**",
-       "gecikme": 3.4
-      }
-     ]
-    },
-    {
-     "sure": 3.5,
-     "ogeler": [
-      {
-       "tip": "baslik",
-       "metin": "Evinde prizde unutulan ne var?",
-       "boyut": 88
-      },
-      {
-       "tip": "metin",
-       "metin": "**Kaydet**, fatura gelince hatırla",
        "boyut": 54,
        "gecikme": 0.8
       }
@@ -673,15 +667,15 @@
    ]
   },
   {
-   "id": "07-acil-durum-fonu",
-   "baslik": "Herkesin olması gereken para: acil durum fonu 🛟 #shorts #birikim",
-   "aciklama": "Beklenmedik bir masraf geldiğinde borca girmemek için ilk birikim hedefin: acil durum fonu. Nasıl başlanır, ne kadar olmalı?\n\nSenin acil durum fonun var mı? Yorumla 👇\n\n#birikim #acildurumfonu #para #bütçe #kişiselfinans",
+   "id": "05-bekleme-modu",
+   "baslik": "Kapalı cihazlar bile elektrik yakıyor 🔌 #shorts #fatura",
+   "aciklama": "Televizyon, modem, şarj aleti... Prizde takılı kalan cihazlar bekleme modunda da elektrik çeker. Faturanı düşürmenin en kolay yolu.\n\nEvinde prizde unutulan ne var? Yorumla 👇\n\n#elektrik #fatura #tasarruf #enerjitasarrufu #para",
    "etiketler": [
-    "acil durum fonu",
-    "birikim",
-    "kişisel finans",
-    "bütçe",
-    "para",
+    "elektrik faturası",
+    "bekleme modu",
+    "enerji tasarrufu",
+    "fatura",
+    "tasarruf",
     "shorts"
    ],
    "sahneler": [
@@ -690,8 +684,8 @@
      "ogeler": [
       {
        "tip": "baslik",
-       "metin": "Yarın **beklenmedik bir masraf** çıksa ne yaparsın?",
-       "boyut": 92
+       "metin": "Kapattığın cihazlar **hâlâ elektrik** yakıyor",
+       "boyut": 96
       }
      ]
     },
@@ -699,36 +693,15 @@
      "sure": 3.0,
      "ogeler": [
       {
-       "tip": "metin",
-       "metin": "Cevabın \"kredi kartı\" ise",
-       "boyut": 60
-      },
-      {
        "tip": "baslik",
-       "metin": "Sana **acil durum fonu** lazım",
-       "boyut": 96,
-       "gecikme": 0.5
-      }
-     ]
-    },
-    {
-     "sure": 4.0,
-     "ogeler": [
-      {
-       "tip": "etiket",
-       "metin": "NE KADAR?"
-      },
-      {
-       "tip": "baslik",
-       "metin": "**3 – 6 aylık** zorunlu giderin",
-       "boyut": 92,
-       "gecikme": 0.4
+       "metin": "Buna **bekleme modu** denir",
+       "boyut": 92
       },
       {
        "tip": "metin",
-       "metin": "Kira, fatura, market, ulaşım",
+       "metin": "Kırmızı ışığı yanan her cihaz elektrik çeker",
        "boyut": 54,
-       "gecikme": 1.2
+       "gecikme": 0.7
       }
      ]
     },
@@ -737,25 +710,52 @@
      "ogeler": [
       {
        "tip": "etiket",
-       "metin": "NASIL BAŞLANIR?"
+       "metin": "EN ÇOK ÇEKENLER"
       },
       {
        "tip": "adim",
        "no": 1,
-       "metin": "Önce **tek bir aylık** gideri hedefle",
+       "metin": "**Televizyon** ve uydu alıcısı",
        "gecikme": 0.6
       },
       {
        "tip": "adim",
        "no": 2,
-       "metin": "Maaş günü **otomatik** ayır",
-       "gecikme": 2.1
+       "metin": "Oyun konsolu, bilgisayar",
+       "gecikme": 2.0
       },
       {
        "tip": "adim",
        "no": 3,
-       "metin": "Ayrı hesapta tut, **dokunma**",
-       "gecikme": 3.6
+       "metin": "Prizde unutulan **şarj aletleri**",
+       "gecikme": 3.4
+      }
+     ]
+    },
+    {
+     "sure": 6.0,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "ÇÖZÜM"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**Anahtarlı uzatma** kullan",
+       "gecikme": 0.6
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Yatmadan önce **tek tuşla** kapat",
+       "gecikme": 2.0
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Şarj bitince **fişi çek**",
+       "gecikme": 3.4
       }
      ]
     },
@@ -764,12 +764,12 @@
      "ogeler": [
       {
        "tip": "baslik",
-       "metin": "Senin acil durum fonun var mı?",
-       "boyut": 90
+       "metin": "Evinde prizde unutulan ne var?",
+       "boyut": 88
       },
       {
        "tip": "metin",
-       "metin": "**Kaydet**, bu ay başla",
+       "metin": "**Kaydet**, fatura gelince hatırla",
        "boyut": 54,
        "gecikme": 0.8
       }
