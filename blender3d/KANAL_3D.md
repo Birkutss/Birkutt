@@ -152,6 +152,16 @@ sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı
 ulaşınca YouTube Studio > Analiz > Kitle > "İzleyicilerinizin YouTube'da olduğu zamanlar" grafiğine göre
 güncellenecek: en koyu sütundan 1–2 saat önce yükle.
 
+## Yorum yönetimi
+
+Her gün **11:37 ve 22:37 TSİ** otomatik yorum turu (Claude zamanlanmış görevi): tüm videolarda kanalın cevap
+vermediği yorumlar bulunur ve Pixel Drop hesabından cevaplanır.
+
+- Yorumun dilinde, 1–2 kısa cümle, yoruma özgü (şablon tekrarı yok), soru sorarak sohbeti sürdürür veya sıradaki videoya merak uyandırır.
+- Link, söz, kişisel bilgi yok. Spam, promosyon, hakaret ve cinsel içerik atlanır.
+- Şarkı videosunda doğru tahmin tebrik edilir, cevap ilk 48 saat söylenmez.
+- Her turdan sonra rapor: cevaplananlar, atlananlar, dikkat gerektirenler.
+
 ## Yayın günlüğü
 
 | Tarih | Video | Link | Durum |
