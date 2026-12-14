@@ -1,0 +1,67 @@
+{
+  "aciklama": "Pixel Drop yayın kuyruğu. Yükleme görevi her slotta durum=bekliyor olan İLK kaydı yükler, durum=yayinda + video_id + tarih yazar.",
+  "kanal_id": "UC-lkG_GdAat1o-_ZIFX3loA",
+  "zapier_baglanti": "024c2bda-e391-8dc0-8ba4-e466d19d505d",
+  "video_url_kok": "https://raw.githubusercontent.com/Birkutss/birkutt/claude/determined-cray-a7t9pl/",
+  "oynatma_listeleri": {
+    "sigacak_mi": "PLM8ekR8PVlI0",
+    "sarkiyi_bil": "PLeGMi6tflt-w",
+    "hangisi_kazanir": "PLW1syWCI7XXA",
+    "hipnotik": "PLTqwfbEhckPQ"
+  },
+  "kayitlar": [
+    {
+      "dosya": "videolar/3d-02-bosluk-topu.mp4",
+      "format": "sigacak_mi",
+      "baslik": "Will the ball hit the only gap? 🎯 #satisfying #shorts",
+      "durum": "yayinda",
+      "video_id": "lyolUHxaI78",
+      "tarih": "2026-12-13T13:47:20Z"
+    },
+    {
+      "dosya": "videolar/3d-01-dalga-topu.mp4",
+      "format": "hipnotik",
+      "baslik": "646 cubes react to one bouncing ball 🌀 #satisfying #shorts",
+      "durum": "yayinda",
+      "video_id": "8k0h_EPCcUc",
+      "tarih": "2026-12-14T13:47:59Z"
+    },
+    {
+      "dosya": "videolar/3d-03-spiral-merdiven.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name this song? 🎵 #satisfying #shorts",
+      "aciklama": "Every step plays one note. 🎵 Do you know the song? Answer in the comments 👇\n\nCoded in Python, animated in Blender. The music is generated from code, note by note.\n\n#satisfying #oddlysatisfying #3danimation #blender #loop #music #shorts",
+      "etiketler": [
+        "satisfying",
+        "oddly satisfying",
+        "3d animation",
+        "blender",
+        "perfect loop",
+        "satisfying music",
+        "marble music",
+        "relaxing"
+      ],
+      "kanal_yorumu": "Hint: it's over 200 years old 🎼 Name the song 👇",
+      "durum": "bekliyor"
+    },
+    {
+      "dosya": "videolar/3d-04-jole-kupler.mp4",
+      "format": "sigacak_mi",
+      "baslik": "Will the big jelly fit? 😳 #satisfying #shorts",
+      "aciklama": "Three perfect fits... then the big one. 😳 Did you think it would fit?\n\nCoded in Python, animated in Blender. Every squish and sound is generated from code.\n\n#satisfying #oddlysatisfying #3danimation #blender #jelly #asmr #shorts",
+      "etiketler": [
+        "satisfying",
+        "oddly satisfying",
+        "3d animation",
+        "blender",
+        "jelly",
+        "squishy",
+        "perfect fit",
+        "asmr",
+        "relaxing"
+      ],
+      "kanal_yorumu": "Be honest: did you think it would fit? 👇 Yes or No",
+      "durum": "bekliyor"
+    }
+  ]
+}
