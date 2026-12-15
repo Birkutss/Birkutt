@@ -1,5 +1,7 @@
 # PEBBLETON: dizi kitabı (fantastik + bilimkurgu)
 
+> **ARŞİV:** Bu hikâyenin yerini `still_tuesday/HIKAYE.md` (zaman döngüsü gizem dizisi) aldı. Kasaba, karakter modelleri ve kod altyapısı yeni dizide kullanılıyor.
+
 > Kanal bir **dizi** gibi işler: her Short bir bölümdür, her bölüm bir **cliffhanger** ile biter, izleyici
 > "Part 2"yi görmek için abone olur. Kanal dili İngilizce; bu belge Türkçe, ekranda görünen her metin İngilizce.
 
