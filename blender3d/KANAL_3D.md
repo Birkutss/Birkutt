@@ -205,7 +205,7 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-14 | 646 cubes react to one bouncing ball 🌀 | https://www.youtube.com/shorts/8k0h_EPCcUc | Herkese açık |
 | 2026-12-15 02:48 TSİ | Can you name this song? 🎵 | https://www.youtube.com/shorts/co_s7MfHgMY | Herkese açık |
 | 2026-12-15 16:48 TSİ | Will the big jelly fit? 😳 | https://www.youtube.com/shorts/t04kyuPX7s4 | Herkese açık |
-| 2026-12-16 02:47 TSİ | Which marble wins? 🏁 | | Kuyrukta (otomatik) |
+| 2026-12-16 02:48 TSİ | Which marble wins? 🏁 | https://www.youtube.com/shorts/gPkh2qyTyBU | Herkese açık |
 | 2026-12-16 16:47 TSİ | Wait for all 12 rings to line up 🌀 | | Kuyrukta (otomatik) |
 | 2026-12-17 02:47 TSİ | Will the ring land on the peg? 🎯 | | Kuyrukta (otomatik) |
 
@@ -220,6 +220,10 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | Will the ball hit the only gap? 🎯 | +50 saat (15 Ara 16:48 TSİ) | 40.591 | 142 | 4 | %0,35 |
 | 646 cubes react to one bouncing ball 🌀 | +26 saat (15 Ara 16:48 TSİ) | 1.112 | 4 | 3 | %0,36 |
 | Can you name this song? 🎵 | +14 saat (15 Ara 16:48 TSİ) | 4.411 | 30 | 2 | %0,68 |
+| Will the ball hit the only gap? 🎯 | +60 saat (16 Ara 02:48 TSİ) | 40.632 | 141 | 4 | %0,35 |
+| 646 cubes react to one bouncing ball 🌀 | +36 saat (16 Ara 02:48 TSİ) | 1.124 | 4 | 3 | %0,36 |
+| Can you name this song? 🎵 | +24 saat (16 Ara 02:48 TSİ) | 19.723 | 71 | 2 | %0,36 |
+| Will the big jelly fit? 😳 | +10 saat (16 Ara 02:48 TSİ) | 1.303 | 2 | 2 | %0,15 |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
