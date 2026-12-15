@@ -10,7 +10,7 @@
 Kullanım:
     python3 blender3d/halka_atma.py --cikti cikti/atma --onizleme --kareler 1,48,110,166,180,210,240
     python3 blender3d/halka_atma.py --cikti cikti/atma
-    python3 blender3d/montaj.py cikti/atma --video videolar/3d-07-halka-atma.mp4 --baslangic 42
+    python3 blender3d/montaj.py cikti/atma --video videolar/3d-07-halka-atma.mp4 --baslangic 42 --yazi-y 0.72 --yazi "WILL IT LAND\nON THE PEG?"
 """
 import argparse
 import json

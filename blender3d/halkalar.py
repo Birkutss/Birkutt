@@ -8,7 +8,7 @@ aynı düzlemde hizalanır.
 Kullanım:
     python3 blender3d/halkalar.py --cikti cikti/halka --onizleme --kareler 1,60,80,120,160
     python3 blender3d/halkalar.py --cikti cikti/halka
-    python3 blender3d/montaj.py cikti/halka --video videolar/3d-06-halkalar.mp4 --baslangic 90
+    python3 blender3d/montaj.py cikti/halka --video videolar/3d-06-halkalar.mp4 --baslangic 90 --yazi-y 0.71 --yazi "WAIT FOR ALL 12\nTO LINE UP"
 """
 import argparse
 import colorsys

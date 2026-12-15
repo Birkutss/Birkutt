@@ -228,6 +228,13 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
 
+**Kanal geneli (son 28 gün, 16 Ara):** izlemeye devam %60,2 / kaydırıp geçti %39,8. Hedef ≥ %70.
+
+**Kural 2 (16 Ara'dan itibaren): Ekranda soru yazısı.** Her videoya `montaj.py --yazi "SORU" --yazi-y ORAN`
+ile kalın, büyük harfli, 2 satırlık bir soru yazılır. Yazı baştan sona sabit durur, döngü kesintisiz kalır.
+Konum: hareketi kapatmayan boş alan, %10 ile %75 arası (alt %20'de YouTube başlık şeridi var).
+Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
+
 **Kural:** İlk karede hareket ve açık bir "ne olacak?" sorusu olmalı. Döngü kesintisiz olduğu için başlangıç
 `montaj.py --baslangic N` ile istenen kareye kaydırılabilir. Jöle Küpler 100. kareden başlatıldı
 (üç küp yerinde, bir göz boş; büyük küp 1,4 sn'de düşer).

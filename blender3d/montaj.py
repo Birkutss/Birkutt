@@ -17,6 +17,7 @@ import wave
 import numpy as np
 
 SR = 48000
+YAZI_FONT = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
 
 
 def zarf(n, atak, sonum):
@@ -141,6 +142,9 @@ def main():
     p.add_argument("--tur", type=int, default=1, help="döngüyü kaç kez tekrarla")
     p.add_argument("--baslangic", type=int, default=0,
                    help="döngüye bu kareden (0 tabanlı) başla: ilk karede hareket/merak olsun diye")
+    p.add_argument("--yazi", help="videonun üstünde sürekli duran soru yazısı (döngü kesintisiz kalır)")
+    p.add_argument("--yazi-y", type=float, default=0.13,
+                   help="yazının dikey konumu (kadraj yüksekliğinin oranı); hareketi kapatmayacak boş alana koy")
     a = p.parse_args()
 
     wav = os.path.join(a.klasor, "ses.wav")
@@ -152,11 +156,19 @@ def main():
         for k in kareler:
             f.write(f"file '{os.path.abspath(os.path.join(a.klasor, k))}'\nduration {1 / fps}\n")
     os.makedirs(os.path.dirname(a.video) or ".", exist_ok=True)
+    vf = f"fps={fps},scale=1080:1920:flags=lanczos,unsharp=5:5:0.6"
+    if a.yazi:
+        yazi_dosya = os.path.join(a.klasor, "yazi.txt")
+        with open(yazi_dosya, "w") as f:
+            f.write(a.yazi)
+        vf += (f",drawtext=fontfile={YAZI_FONT}:textfile={yazi_dosya}:fontsize=78:fontcolor=white"
+               ":borderw=7:bordercolor=black@0.55:shadowx=0:shadowy=6:shadowcolor=black@0.35"
+               f":text_align=C:x=(w-text_w)/2:y=h*{a.yazi_y}:line_spacing=14")
     cmd = [
         "ffmpeg", "-y", "-loglevel", "error",
         "-stream_loop", str(a.tur - 1), "-f", "concat", "-safe", "0", "-i", liste,
         "-stream_loop", str(a.tur - 1), "-i", wav,
-        "-vf", f"fps={fps},scale=1080:1920:flags=lanczos,unsharp=5:5:0.6",
+        "-vf", vf,
         "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
         a.video,
