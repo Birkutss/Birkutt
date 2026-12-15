@@ -1,0 +1,11 @@
+{
+  "bolum": 1,
+  "baslik": "The Traffic Light",
+  "not": "Prototip: tam bölümün ilk 8 saniyesi. Tam senaryo KANAL.md içinde.",
+  "altyazilar": [
+    {"bas": 0.15, "bit": 2.6, "satirlar": ["Pebbleton got its", "FIRST TRAFFIC LIGHT."], "vurgu": [1]},
+    {"bas": 2.75, "bit": 4.4, "satirlar": ["Everyone obeyed it."]},
+    {"bas": 4.5, "bit": 6.3, "satirlar": ["Except", "NANA PEARL."], "vurgu": [1]},
+    {"bas": 6.4, "bit": 8.0, "satirlar": ["She's 87.", "RED IS A SUGGESTION."], "vurgu": [1]}
+  ]
+}
