@@ -38,8 +38,8 @@ def kur(carpan, ornek):
     S.isik_ve_dunya()
 
     # iki lamba: biri kameraya (güneye), biri kuzeyden gelen arabaya bakar
-    lamba_on, l1 = S.trafik_lambasi("lamba_on", (3.3, 3.3, 0.13))
-    _, l2 = S.trafik_lambasi("lamba_arka", (-3.3, 3.3, 0.13), yon_z=math.pi)
+    lamba_on, l1 = S.trafik_lambasi("lamba_on", (S.YOL_YARI + 0.6, S.YOL_YARI + 0.6, 0.13))
+    _, l2 = S.trafik_lambasi("lamba_arka", (-(S.YOL_YARI + 0.6), S.YOL_YARI + 0.6, 0.13), yon_z=math.pi)
     for lamba in (l1, l2):
         S.lamba_anahtar(lamba, YESIL, "yesil")
         S.lamba_anahtar(lamba, SARI, "sari")
@@ -59,7 +59,7 @@ def kur(carpan, ornek):
 
     # mavi araba: kuzeyden güneye (-Y), şeridi x=-1.3
     araba, govde = S.araba("araba_mavi", "#4C7BD9", (-1.3, 34, 0), yon_z=math.pi)
-    dur_y = S.YOL_YARI + 3.4 + 1.6
+    dur_y = S.YOL_YARI + 3.0 + 1.9
     S.anahtar(araba, 1, location=(-1.3, 34, 0))
     S.anahtar(araba, 55, location=(-1.3, 18, 0))
     S.anahtar(araba, ARABA_DUR, location=(-1.3, dur_y, 0))
@@ -77,8 +77,11 @@ def kur(carpan, ornek):
     S.anahtar(govde, KORNA + 6, scale=(0.97, 0.97, 1.08), location=(0, 0, 0.12))
     S.anahtar(govde, KORNA + 11, scale=(1, 1, 1), location=(0, 0, 0))
 
-    # park etmiş sarı araba (doğu yakası)
-    S.araba("araba_sari", "#F2C230", (S.YOL_YARI - 1.0, 12, 0), yon_z=0)
+    # arkasından gelen turuncu araba da durur
+    araba2, _ = S.araba("araba_turuncu", "#E8832E", (-1.3, 44, 0), yon_z=math.pi)
+    S.anahtar(araba2, 1, location=(-1.3, 44, 0))
+    S.anahtar(araba2, 70, location=(-1.3, 26, 0))
+    S.anahtar(araba2, ARABA_DUR + 12, location=(-1.3, dur_y + 4.6, 0))
 
     # Nana Pearl: batıdan doğuya (+X), şeridi y=-1.3, kırmızıda geçer
     nana, nana_bas = S.nana_pearl("nana", (-13, -1.3, 0.02))
@@ -103,9 +106,9 @@ def kur(carpan, ornek):
 
     # kasabalılar: arka kaldırımda izleyenler + belediye başkanı
     izleyenler = [
-        ("mayor_pudding", (2.95, 2.8, 0.13), "#2F3A56", "#F2C6A5", 0.9, "silindir"),
-        ("gus", (-3.0, 2.9, 0.13), "#E07A3F", "#C98E6B", 1.0, "kasket"),
-        ("dot", (-3.65, 3.55, 0.13), "#6FB3A8", "#F0C9A8", 0.85, None),
+        ("mayor_pudding", (S.YOL_YARI + 1.3, S.YOL_YARI + 0.9, 0.13), "#2F3A56", "#F2C6A5", 0.9, "silindir"),
+        ("gus", (-(S.YOL_YARI + 1.0), S.YOL_YARI + 0.8, 0.13), "#E07A3F", "#C98E6B", 1.0, "kasket"),
+        ("dot", (-(S.YOL_YARI + 1.8), S.YOL_YARI + 1.3, 0.13), "#6FB3A8", "#F0C9A8", 0.85, None),
     ]
     for i, (ad, konum, renk, ten, boy, sapka) in enumerate(izleyenler):
         kok, bas = S.kasabali(ad, konum, renk, ten, boy, sapka)
@@ -119,11 +122,12 @@ def kur(carpan, ornek):
         S.anahtar(bas, NANA_CIK - 25, rotation_euler=(0, 0, math.radians(-40)))
 
     # kamera: yavaş içeri kayış
-    kam, hedef = S.kamera((1.0, -10.5, 2.9), (0.4, 3.0, 2.4), lens=22)
-    S.anahtar(kam, 1, location=(1.0, -10.5, 2.9))
-    S.anahtar(kam, KARE, location=(0.9, -8.0, 2.3))
-    S.anahtar(hedef, 1, location=(0.4, 3.0, 2.6))
-    S.anahtar(hedef, KARE, location=(0.6, 2.0, 2.2))
+    odak = S.bos("odak", (0, 1.0, 1.0))
+    kam, hedef = S.kamera((1.0, -9.6, 3.7), (0.9, 4.0, 2.0), lens=24, odak=odak, fstop=8)
+    S.anahtar(kam, 1, location=(1.0, -9.6, 3.7))
+    S.anahtar(kam, KARE, location=(0.9, -7.6, 3.1))
+    S.anahtar(hedef, 1, location=(0.9, 4.0, 2.0))
+    S.anahtar(hedef, KARE, location=(0.9, 2.4, 1.7))
     for o in (kam, hedef):
         for fc in S.fcurveler(o):
             for kp in fc.keyframe_points:
@@ -149,8 +153,8 @@ def main():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
     p = argparse.ArgumentParser()
     p.add_argument("--cikti", default="cikti/p01")
-    p.add_argument("--carpan", type=float, default=0.5)
-    p.add_argument("--ornek", type=int, default=24)
+    p.add_argument("--carpan", type=float, default=0.667)
+    p.add_argument("--ornek", type=int, default=48)
     p.add_argument("--kareler", help="ör. 1-60 veya 1,90,180")
     p.add_argument("--blend")
     p.add_argument("--render-yok", action="store_true")

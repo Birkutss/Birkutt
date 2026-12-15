@@ -195,6 +195,14 @@ def altyazi_filtresi(altyazilar):
     return ",".join(f)
 
 
+def etiket_filtresi(etiket):
+    """Sol üstte dizi etiketi: 'PEBBLETON · S1E1' (yarı saydam kutu)."""
+    if not etiket:
+        return ""
+    return ("drawtext=fontfile={f}:text='{t}':fontcolor=white:fontsize=38:box=1:boxcolor=0x111111AA:boxborderw=18"
+            ":x=48:y=150,").format(f=FONT, t=_kacis(etiket))
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("kareler")
@@ -212,12 +220,19 @@ def main():
     with tempfile.TemporaryDirectory() as td:
         wav = os.path.join(td, "ses.wav")
         ses_uret(olay, sure, wav)
-        vf = "scale=1080:1920:flags=lanczos," + altyazi_filtresi(bolum["altyazilar"])
+        fc = (
+            "[0:v]scale=1080:1920:flags=lanczos,split[a][b];"
+            "[b]curves=all='0/0 0.62/0 1/1',gblur=sigma=22[g];"
+            "[a][g]blend=all_mode=screen:all_opacity=0.32,"
+            "eq=saturation=1.07:contrast=1.03,vignette=angle=PI/5.5,"
+            + etiket_filtresi(bolum.get("etiket"))
+            + altyazi_filtresi(bolum["altyazilar"]) + "[v]"
+        )
         subprocess.run([
             "ffmpeg", "-y", "-loglevel", "error",
             "-framerate", str(fps), "-i", os.path.join(a.kareler, "k%04d.png"),
             "-i", wav,
-            "-vf", vf,
+            "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
             "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
             a.video,

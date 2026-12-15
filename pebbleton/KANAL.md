@@ -65,6 +65,8 @@ Türkçesi: *"Pebbleton'a hoş geldiniz. Nüfus 312. Tek trafik lambası. Sıfı
 
 ## 4. İlk 3 bölümün senaryosu
 
+> **Güncelleme:** Kanal artık fantastik + bilimkurgu bir **dizi** olarak ilerliyor. Sezon 1'in 10 bölümlük senaryosu, dünya kuralları ve görsel dil için **`DIZI.md`**'ye bak. Aşağıdaki komedi senaryoları yedek / ara bölüm havuzu olarak duruyor.
+
 ### Bölüm 1: "The Traffic Light" (30 sn) · *prototipi render edildi: ilk 8 sn*
 
 | Sn | Görüntü | Altyazı (anlatıcı) |
