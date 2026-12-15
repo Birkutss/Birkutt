@@ -1,7 +1,7 @@
 {
   "aciklama": "Pixel Drop yayın kuyruğu. Yükleme görevi her slotta durum=bekliyor olan İLK kaydı yükler, durum=yayinda + video_id + tarih yazar.",
   "kanal_id": "UC-lkG_GdAat1o-_ZIFX3loA",
-  "zapier_baglanti": "024c2bda-e391-8dc0-8ba4-e466d19d505d",
+  "zapier_baglanti": "02ce1665-1ad4-812b-8ef4-338d5ecd8f10",
   "video_url_kok": "https://raw.githubusercontent.com/Birkutss/birkutt/claude/determined-cray-a7t9pl/",
   "oynatma_listeleri": {
     "sigacak_mi": "PLM8ekR8PVlI0",

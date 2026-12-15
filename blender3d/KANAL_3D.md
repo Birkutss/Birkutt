@@ -238,4 +238,4 @@ Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yokt
 - **Üretim turu:** her gün; stok 4'ün altındaysa yeni sahne yazılır, render edilir, kuyruğa eklenir.
 - API ile yapılamayanlar (elle): yorum sabitleme, Shorts "İlgili video" alanı.
 
-Zapier bağlantısı: "YouTube #3" = Pixel Drop. ("YouTube" = Midnight Bazaar, "YouTube #2" = Cebe Para Kalır)
+Zapier bağlantısı (16 Ara 2026 yeniden bağlandı): YouTube connection_id 02ce1665-1ad4-812b-8ef4-338d5ecd8f10 = Pixel Drop. Bu Zapier hesabında başka kanal bağlı değil.
