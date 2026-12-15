@@ -137,11 +137,24 @@ Format: hangisi_kazanir ("Which one wins?" listesi).
 **Kanal yorumu:** Pick your color BEFORE the gate opens 👇 🔵 🩷 💚 💛
 (Kazananı ilk 48 saat yorumlarda söyleme.)
 
+## Video 6: Halkalar (`videolar/3d-06-halkalar.mp4`)
+
+Kod: `blender3d/halkalar.py`. 12 iç içe halka, halka i 8 sn'de (6+i) yarım tur atar: 1/4, 1/3, 1/2 anlarında
+gruplaşır, döngü başında hepsi hizalanır (merkez küre parlar). Format: hipnotik. Başlangıç 90. kare
+(tam hizalanma videonun 5. saniyesinde).
+
+## Video 7: Halka Atma (`videolar/3d-07-halka-atma.mp4`)
+
+Kod: `blender3d/halka_atma.py`. İki halka direğe çarpıp seker, üçüncüsü oturur, direk kaideye gömülüp
+boş çıkar. Format: sigacak_mi ("Will it fit? #2").
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
 2. ~~Yumuşak jöle küpler birbirine çarpıp şekil değiştirir~~ (Video 4)
 3. Domino sarmalı, kamera takip eder
+6. ~~İç içe dönen halkalar, sarkaç dalgası~~ (Video 6)
+7. ~~Halka atma: iki ıska, bir isabet~~ (Video 7)
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur
 5. Dönen halkaların içinden geçen top (zamanlama bulmacası)
 
@@ -193,6 +206,8 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-15 02:48 TSİ | Can you name this song? 🎵 | https://www.youtube.com/shorts/co_s7MfHgMY | Herkese açık |
 | 2026-12-15 16:47 TSİ | Will the big jelly fit? 😳 | | Kuyrukta (otomatik) |
 | 2026-12-16 02:47 TSİ | Which marble wins? 🏁 | | Kuyrukta (otomatik) |
+| 2026-12-16 16:47 TSİ | Wait for all 12 rings to line up 🌀 | | Kuyrukta (otomatik) |
+| 2026-12-17 02:47 TSİ | Will the ring land on the peg? 🎯 | | Kuyrukta (otomatik) |
 
 ### Ölçümler
 
