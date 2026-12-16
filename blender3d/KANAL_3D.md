@@ -248,6 +248,13 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | Can you name this song? 🎵 | +38 saat (16 Ara 16:49 TSİ) | 32.832 | 122 | 2 | %0,37 |
 | Will the big jelly fit? 😳 | +24 saat (16 Ara 16:49 TSİ) | 2.184 | 6 | 2 | %0,27 |
 | Which marble wins? 🏁 | +14 saat (16 Ara 16:49 TSİ) | 4.424 | 25 | 2 | %0,57 |
+| Will the ball hit the only gap? 🎯 | +82 saat (17 Ara 02:49 TSİ) | 40.733 | 141 | 6 | %0,35 |
+| 646 cubes react to one bouncing ball 🌀 | +58 saat (17 Ara 02:49 TSİ) | 1.374 | 4 | 3 | %0,29 |
+| Can you name this song? 🎵 | +48 saat (17 Ara 02:49 TSİ) | 33.705 | 123 | 2 | %0,36 |
+| Will the big jelly fit? 😳 | +34 saat (17 Ara 02:49 TSİ) | 4.776 | 16 | 2 | %0,34 |
+| Which marble wins? 🏁 | +24 saat (17 Ara 02:49 TSİ) | 11.660 | 68 | 2 | %0,58 |
+| Will the ring land on the peg? 🎯 | +10 saat (17 Ara 02:49 TSİ) | 1.739 | 13 | 2 | %0,75 |
+| UZUN #1 Relax 10 dk | +14 saat (17 Ara 02:49 TSİ) | 2 | 0 | 2 | — |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
@@ -264,6 +271,7 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 (üç küp yerinde, bir göz boş; büyük küp 1,4 sn'de düşer).
 
 - **16 Ara 2026 16:48 TSİ** Video 7 "Will the ring land on the peg? 🎯 Will it fit? #2": https://www.youtube.com/watch?v=4WTX8CAGUq8 (Will it fit? + Endless loops listeleri, kanal yorumu yazıldı)
+- **17 Ara 2026 02:48 TSİ** Video 8 "Can you name the song these dominoes play? 🎵": https://www.youtube.com/watch?v=YhAQOP3mE4o (Name the song + Endless loops, kanal yorumu yazıldı; cevap 17 Ara 23:48 UTC'den önce verilmez)
 - **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
   https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
   listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (Studio'dan elle yüklenecek).
