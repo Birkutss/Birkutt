@@ -1,0 +1,74 @@
+# Pixel Drop: Gelir planı (16 Aralık 2026)
+
+## 1. Bugünkü durum (4. gün)
+
+| Ölçü | Değer | Not |
+|---|---|---|
+| Toplam izlenme | 62.587 | 4 günde, 5 Short |
+| Abone | 18 | **Dönüşüm %0,03**: asıl darboğaz |
+| Ortalama izlenme oranı | %183 (Boşluk Topu, Analytics API) | İzleyici döngüyü ~2 kez izliyor; içerik tutuyor |
+| İsabet oranı | 5 Short'tan 2'si 20 bin+ | İkisi de soru formatı |
+
+## 2. Para kazanma eşikleri (YouTube, Aralık 2026)
+
+| Seviye | Şart | Açılan |
+|---|---|---|
+| Alt seviye | 500 abone + 3 yükleme/90 gün + 3M Shorts izlenme/90 gün **veya** 3.000 saat/12 ay | Süper Teşekkür, kanal üyeliği, alışveriş |
+| Tam YPP (1 Şubat 2027'ye kadar) | 1.000 abone + 10M Shorts/90 gün **veya** 4.000 saat/12 ay | Reklam geliri (Shorts + uzun) |
+| Tam YPP (**1 Şubat 2027'den itibaren**) | 1.000 abone + **20M** Shorts/90 gün **veya** **8.000** saat/12 ay | Aynı |
+
+Sonuç: Eski eşiği 1 Şubat'a kadar (46 gün) tutturmak bugünkü hızla gerçekçi değil (~15 bin/gün → ~0,7M).
+Plan yeni eşiğe göre kuruldu. Abone şartı (1.000) iki durumda da aynı ve önce o çözülmeli.
+
+**Politika riski:** YouTube'un "inauthentic content" (tekrarlayan / şablon gibi görünen içerik) kuralı
+**kanalın tamamının** para kazanmasını kapatabilir. Bu yüzden her video yeni bir sahne olacak; aynı sahneyi
+renk değiştirip basmak yok. Günde 2 Short sınırı bu yüzden korunuyor.
+
+## 3. Gelir kaynakları (öncelik sırasıyla)
+
+| # | Kaynak | Ne zaman | Tahmini getiri | Durum |
+|---|---|---|---|---|
+| 1 | **Uzun video** (rahatlama derlemeleri, 8–60 dk) | Bugün başlıyor | RPM 1–4 $ (Shorts'un ~30–50 katı); watch-hour yolunu açar | `derleme.py` hazır, ilk video 16 Ara |
+| 2 | Alt seviye (Süper Teşekkür, üyelik) | 500 abone + 3M izlenme | Küçük ama erken | Hedef: Şubat 2027 |
+| 3 | **Dijital ürün:** Blender/Python sahne dosyaları + 4K döngü paketleri (Gumroad / Blender Market) | 1.000 abone civarı | Paket başı 5–15 $; kitle büyüdükçe artar | Hesap gerekli (senden) |
+| 4 | Lisans: döngüleri başka kanallara/markalara arka plan olarak satma | 10 bin abone civarı | İş başı 50–300 $ | Sonra |
+| 5 | Tam YPP reklam geliri | 1.000 abone + 8.000 saat veya 20M Shorts | 10M Shorts ≈ 200–600 $; uzun videolar asıl gelir | Hedef: Nisan–Haziran 2027 |
+| 6 | Sponsorluk (Blender eklentileri, rahatlama uygulamaları) | 10 bin+ abone | Video başı 100 $+ | Sonra |
+
+## 4. Profesyonel üretim standardı (bundan sonra her video)
+
+1. **Format önceliği veriye göre:** Şarkıyı bil > Hangisi kazanır > Sığacak mı > Hipnotik (yalnız soru kancasıyla).
+2. **Kalite kontrol listesi:** ilk kare = son kare, ilk karede hareket, soru yazısı (y 0,08–0,75), 4 seçenek
+   kadrajda tam görünür, çakışma kontrolü (fizik), 1080x1920 / 8 sn / AAC.
+3. **Seri kimliği:** başlıkta seri adı ve numara ("Name the song #2"), oynatma listesine ekleme.
+4. **Uzun video:** her 10 yeni döngüde bir derleme (yatay, bulanık arka plan, yazısız temiz döngüler).
+   Rahatlama / uyku / odaklanma aramalarına yönelik başlık. Kapak 1280x720 `kapaklar/`.
+5. **Ölçüm:** haftalık Analytics API raporu (izlenme, ortalama izlenme oranı, abone kazanımı, format bazında).
+   Karar kuralı: bir format art arda 3 videoda medyanın altında kalırsa rotasyondan düşer.
+
+## 5. Abone dönüşümünü %0,03'ten %0,1'e çıkarma
+
+- Seriler ve "#2, #3" numaraları: izleyiciye bir sonrakini bekleme sebebi.
+- Sabit yorum her videoda soru soruyor (sabitleme senden).
+- Short'larda **İlgili video** alanı → uzun derleme videosu (izleyiciyi kanala ve izlenme saatine taşır).
+- Kanal ana sayfası: uzun derleme "öne çıkan video", oynatma listeleri raf olarak.
+- Şarkı videolarında cevabı 24 saat sonra yorumda açıklama: insanlar geri dönüyor.
+
+## 6. Kilometre taşları
+
+| Tarih | Hedef |
+|---|---|
+| 31 Ara 2026 | 30 Short + 2 uzun video, 150 abone, 500 bin toplam izlenme |
+| 31 Oca 2027 | 500 abone, 90 günlük 3M Shorts → **alt seviye başvurusu** |
+| 31 Mar 2027 | 1.000 abone, uzun videolarda 2.000+ saat |
+| Haziran 2027 | 8.000 saat veya 20M Shorts/90 gün → **tam YPP başvurusu** |
+
+## 7. Senden gereken (yalnızca senin yapabileceklerin)
+
+1. **Telefon doğrulaması** (Studio → Ayarlar → Kanal → Özellik uygunluğu): özel kapak ve 15 dk+ video için şart.
+2. Her yüklemeden sonra kanal yorumunu **sabitle**; Short'larda **İlgili video** alanını uzun derlemeye bağla.
+3. Uzun videonun **kapağını** Studio'dan yükle (`kapaklar/uzun-01-kapak.jpg`).
+4. İstersen: Gumroad hesabı (dijital ürün), Instagram/TikTok/Facebook hesaplarını vidIQ'ya bağlama (çapraz paylaşım).
+
+Kaynaklar: support.google.com/youtube/answer/72851, blog.youtube (YPP 2027 güncellemesi),
+tubefilter.com/2026/07/13 (inauthentic content), support.google.com/youtube/answer/1311392.
