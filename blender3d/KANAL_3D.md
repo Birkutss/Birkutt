@@ -243,6 +243,11 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | Can you name this song? 🎵 | +33 saat (16 Ara 12:02 TSİ) | 28.470 | 116 | 2 | %0,41 |
 | Will the big jelly fit? 😳 | +19 saat (16 Ara 12:02 TSİ) | 1.561 | 3 | 2 | %0,19 |
 | Which marble wins? 🏁 | +9 saat (16 Ara 12:02 TSİ) | 2.335 | 16 | 2 | %0,69 |
+| Will the ball hit the only gap? 🎯 | +72 saat (16 Ara 16:49 TSİ) | 40.673 | 141 | 4 | %0,35 |
+| 646 cubes react to one bouncing ball 🌀 | +48 saat (16 Ara 16:49 TSİ) | 1.360 | 5 | 3 | %0,37 |
+| Can you name this song? 🎵 | +38 saat (16 Ara 16:49 TSİ) | 32.832 | 122 | 2 | %0,37 |
+| Will the big jelly fit? 😳 | +24 saat (16 Ara 16:49 TSİ) | 2.184 | 6 | 2 | %0,27 |
+| Which marble wins? 🏁 | +14 saat (16 Ara 16:49 TSİ) | 4.424 | 25 | 2 | %0,57 |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
@@ -258,6 +263,7 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 `montaj.py --baslangic N` ile istenen kareye kaydırılabilir. Jöle Küpler 100. kareden başlatıldı
 (üç küp yerinde, bir göz boş; büyük küp 1,4 sn'de düşer).
 
+- **16 Ara 2026 16:48 TSİ** Video 7 "Will the ring land on the peg? 🎯 Will it fit? #2": https://www.youtube.com/watch?v=4WTX8CAGUq8 (Will it fit? + Endless loops listeleri, kanal yorumu yazıldı)
 - **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
   https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
   listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (Studio'dan elle yüklenecek).
