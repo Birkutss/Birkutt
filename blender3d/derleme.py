@@ -33,7 +33,7 @@ def bolum(girdi, ad, tur, cikti, gecici):
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(tur - 1), "-i", girdi,
         "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-r", "30",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-r", "30",
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", cikti,
     ], check=True)
 
