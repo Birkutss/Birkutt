@@ -258,6 +258,10 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 `montaj.py --baslangic N` ile istenen kareye kaydırılabilir. Jöle Küpler 100. kareden başlatıldı
 (üç küp yerinde, bir göz boş; büyük küp 1,4 sn'de düşer).
 
+- **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
+  https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
+  listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (Studio'dan elle yüklenecek).
+
 ## Otomasyon (14 Ara 2026'dan itibaren)
 
 - **Yayın kuyruğu:** `blender3d/kuyruk.json`. Görev "Pixel Drop: kuyruktan yükle" her gün 16:47 ve 02:47 TSİ'de

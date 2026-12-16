@@ -28,7 +28,7 @@ renk değiştirip basmak yok. Günde 2 Short sınırı bu yüzden korunuyor.
 
 | # | Kaynak | Ne zaman | Tahmini getiri | Durum |
 |---|---|---|---|---|
-| 1 | **Uzun video** (rahatlama derlemeleri, 8–60 dk) | Bugün başlıyor | RPM 1–4 $ (Shorts'un ~30–50 katı); watch-hour yolunu açar | `derleme.py` hazır, ilk video 16 Ara |
+| 1 | **Uzun video** (rahatlama derlemeleri, 8–60 dk) | Bugün başlıyor | RPM 1–4 $ (Shorts'un ~30–50 katı); watch-hour yolunu açar | **Yayında:** youtu.be/BTO54Z93OH8 (16 Ara) |
 | 2 | Alt seviye (Süper Teşekkür, üyelik) | 500 abone + 3M izlenme | Küçük ama erken | Hedef: Şubat 2027 |
 | 3 | **Dijital ürün:** Blender/Python sahne dosyaları + 4K döngü paketleri (Gumroad / Blender Market) | 1.000 abone civarı | Paket başı 5–15 $; kitle büyüdükçe artar | Hesap gerekli (senden) |
 | 4 | Lisans: döngüleri başka kanallara/markalara arka plan olarak satma | 10 bin abone civarı | İş başı 50–300 $ | Sonra |
