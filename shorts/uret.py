@@ -142,6 +142,8 @@ def measure(el):
         f = font(F_BOLD, 62)
         lines = wrap_rich(el["metin"], f, SAFE_R - SAFE_L - 150)
         return max(120, len(lines) * int(f.size * 1.28) + 44)
+    if kind == "abone":
+        return 150
     if kind == "bosluk":
         return el.get("px", 40)
     raise ValueError(kind)
@@ -179,6 +181,21 @@ def draw_element(layer, el, y, t_local):
         d.rounded_rectangle([bx, by, bx + bw, by + bh], radius=42,
                             fill=GREEN + (alpha,))
         d.text((bx + 32, by + 14), txt, font=f, fill=(3, 20, 16, alpha))
+    elif kind == "abone":
+        # Kırmızı "ABONE OL" düğmesi; belirdikten sonra hafifçe nabız atar
+        pulse = 1 + 0.04 * math.sin(max(0.0, t_local - 0.35) * 2 * math.pi * 1.4)
+        f = font(F_BLACK, int(64 * pulse))
+        txt = "ABONE OL"
+        tw = f.getlength(txt)
+        bw, bh = tw + 140, int(130 * pulse)
+        bx = SAFE_L + (max_w - bw) / 2
+        by = y + dy + (150 - bh) / 2
+        d.rounded_rectangle([bx, by, bx + bw, by + bh], radius=bh // 2,
+                            fill=(229, 9, 20, alpha))
+        # oynat üçgeni
+        tx, ty = bx + 50, by + bh / 2
+        d.polygon([(tx, ty - 20), (tx, ty + 20), (tx + 32, ty)], fill=WHITE + (alpha,))
+        d.text((bx + 100, by + (bh - f.size * 1.2) / 2), txt, font=f, fill=WHITE + (alpha,))
     elif kind == "adim":
         f = font(F_BOLD, 62)
         h = measure(el)
@@ -199,7 +216,14 @@ def draw_element(layer, el, y, t_local):
 
 
 def render_video(spec, out_path):
-    scenes = spec["sahneler"]
+    scenes = list(spec["sahneler"])
+    if spec.get("abone_sonu", True):
+        scenes.append({"sure": 2.6, "ogeler": [
+            {"tip": "metin", "metin": "Her gün **1 para ipucu**", "boyut": 62,
+             "renk": [255, 255, 255]},
+            {"tip": "abone", "gecikme": 0.3},
+            {"tip": "metin", "metin": "Kaçırmamak için", "boyut": 50, "gecikme": 0.6},
+        ]})
     total = sum(s["sure"] for s in scenes)
     n_frames = int(total * FPS)
     bg = make_background()
