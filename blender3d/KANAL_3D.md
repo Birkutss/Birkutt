@@ -148,11 +148,25 @@ gruplaşır, döngü başında hepsi hizalanır (merkez küre parlar). Format: h
 Kod: `blender3d/halka_atma.py`. İki halka direğe çarpıp seker, üçüncüsü oturur, direk kaideye gömülüp
 boş çıkar. Format: sigacak_mi ("Will it fit? #2").
 
+## Video 8: Domino Melodi (`videolar/3d-08-domino-melodi.mp4`)
+
+Kod: `blender3d/domino_melodi.py`. Halka şeklinde 27 domino; her biri bir nota, düşerken Für Elise
+(Beethoven, kamu malı) açılışını çalar. Dominolar arası boşluk nota süresiyle orantılı, devrilen dominolar
+arkadan kalkar (kusursuz döngü). Format: sarkiyi_bil (#2). Montaj: `--yazi-y 0.08 --yazi "CAN YOU NAME\nTHIS SONG?"`.
+Cevap (Für Elise) yayından sonraki 24 saat yorumlarda söylenmez.
+
+## Video 9: Huni Yarışı (`videolar/3d-09-huni-yarisi.mp4`)
+
+Kod: `blender3d/huni_yarisi.py`. 4 top rampalardan huniye girer, spiral çizerek merkeze iner; ilk düşen
+kazanır (Yeşil, Sarı'yı 0,07 sn farkla geçer; önce Kırmızı, sonra Mavi önde). Toplar ortak açısal hızla
+90° arayla döner (çakışma yok). Format: hangisi_kazanir (#2). Montaj: `--yazi-y 0.08 --yazi "WHICH COLOR\nFALLS IN FIRST?"`.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
 2. ~~Yumuşak jöle küpler birbirine çarpıp şekil değiştirir~~ (Video 4)
-3. Domino sarmalı, kamera takip eder
+3. ~~Domino sarmalı, kamera takip eder~~ (Video 8, melodili halka)
+8. ~~Huni yarışı~~ (Video 9)
 6. ~~İç içe dönen halkalar, sarkaç dalgası~~ (Video 6)
 7. ~~Halka atma: iki ıska, bir isabet~~ (Video 7)
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur

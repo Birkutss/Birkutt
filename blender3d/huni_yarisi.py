@@ -47,13 +47,13 @@ DONUS_BAS = 7.15                      # yeni toplar gökten rampalara düşer
 DONUS_SON = 7.6
 
 TOPLAR = [  # ad, renk, giriş açısı, gecikme anahtarları (zaman, gecikme sn)
-    ("Kirmizi", (1.0, 0.12, 0.22), math.radians(90),
+    ("Kirmizi", (1.0, 0.12, 0.22), math.radians(135),
      [(T_GIRIS, 0.0), (2.4, -0.18), (3.4, -0.26), (4.4, -0.02), (6.5, 0.12)]),
-    ("Yesil", (0.1, 0.85, 0.35), math.radians(180),
+    ("Yesil", (0.1, 0.85, 0.35), math.radians(225),
      [(T_GIRIS, 0.0), (2.4, 0.12), (3.4, 0.04), (4.4, -0.12), (6.5, -0.32)]),
-    ("Mavi", (0.1, 0.45, 1.0), math.radians(270),
+    ("Mavi", (0.1, 0.45, 1.0), math.radians(315),
      [(T_GIRIS, 0.0), (2.4, -0.02), (3.4, -0.32), (4.4, -0.16), (6.5, 0.02)]),
-    ("Sari", (1.0, 0.78, 0.05), math.radians(0),
+    ("Sari", (1.0, 0.78, 0.05), math.radians(45),
      [(T_GIRIS, 0.0), (2.4, 0.06), (3.4, 0.12), (4.4, -0.04), (6.5, -0.24)]),
 ]
 
@@ -393,7 +393,7 @@ def sahne_kur(carpan, ornek, yollar):
             fc_doldur(top, "location", i, [p[i] for p in konumlar])
 
     cam = bpy.data.cameras.new("Kamera")
-    cam.lens = 25
+    cam.lens = 22
     co = bpy.data.objects.new("Kamera", cam)
     co.location = (0.0, -4.3, 7.6)
     sc.collection.objects.link(co)
