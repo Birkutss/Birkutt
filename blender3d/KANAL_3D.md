@@ -224,6 +224,11 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 646 cubes react to one bouncing ball 🌀 | +36 saat (16 Ara 02:48 TSİ) | 1.124 | 4 | 3 | %0,36 |
 | Can you name this song? 🎵 | +24 saat (16 Ara 02:48 TSİ) | 19.723 | 71 | 2 | %0,36 |
 | Will the big jelly fit? 😳 | +10 saat (16 Ara 02:48 TSİ) | 1.303 | 2 | 2 | %0,15 |
+| Will the ball hit the only gap? 🎯 | +69 saat (16 Ara 12:02 TSİ) | 40.649 | 141 | 4 | %0,35 |
+| 646 cubes react to one bouncing ball 🌀 | +45 saat (16 Ara 12:02 TSİ) | 1.135 | 5 | 3 | %0,44 |
+| Can you name this song? 🎵 | +33 saat (16 Ara 12:02 TSİ) | 28.470 | 116 | 2 | %0,41 |
+| Will the big jelly fit? 😳 | +19 saat (16 Ara 12:02 TSİ) | 1.561 | 3 | 2 | %0,19 |
+| Which marble wins? 🏁 | +9 saat (16 Ara 12:02 TSİ) | 2.335 | 16 | 2 | %0,69 |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
