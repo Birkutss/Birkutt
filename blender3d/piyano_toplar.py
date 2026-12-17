@@ -2,10 +2,10 @@
 3D Shorts #10: "Top Piyano" (Şarkıyı bil #3) - yukarıdan düşen renkli toplar dev bir piyanonun tuşlarına
 çarparak melodiyi çalar; tuş basılır ve parlar, top geriye seker ve kadrajdan çıkar. Hafif kar yağar.
 
-Melodi: Jingle Bells (James Lord Pierpont, 1857, kamu malı) nakarat ilk cümlesi, 16 vuruş, 120 BPM = 8 sn.
+Melodi: Jingle Bells (James Lord Pierpont, 1857, kamu malı) nakarat ilk cümlesi, 14 vuruş, 120 BPM = 7 sn (son akor 2 vuruş: sonuçtan sonra ölü süre yok, sıradaki top akor çalarken düşmeye başlar).
 Son nota tek top yerine C-E-G akoru: üç top aynı anda düşer (final).
 Her top kendi notasının vuruşundan T_DUS saniye önce kadrajın üstünden girer; döngü kusursuzdur
-(olaylar 8 sn modunda hesaplanır, kar taneleri 8 sn'de tam bir tur düşer).
+(olaylar SURE modunda hesaplanır, kar taneleri SURE'de tam bir tur düşer; kamera SURE periyotla hafifçe salınır).
 
 Kullanım:
     python3 blender3d/piyano_toplar.py --cikti cikti/piyano --onizleme --kareler 1,40,120,200
@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dalga_topu import _fcurveler  # noqa: E402
 
 FPS = 30
-SURE = 8.0
+SURE = 7.0
 KARE = int(FPS * SURE)
 VURUS_SN = 0.5
 
@@ -42,7 +42,7 @@ MELODI = [
     (0, ["E5"], 1), (1, ["E5"], 1), (2, ["E5"], 2),
     (4, ["E5"], 1), (5, ["E5"], 1), (6, ["E5"], 2),
     (8, ["E5"], 1), (9, ["G5"], 1), (10, ["C5"], 1.5), (11.5, ["D5"], 0.5),
-    (12, ["E5", "G5", "C6"], 4),
+    (12, ["E5", "G5", "C6"], 2),
 ]
 
 TUS_GEN = 0.46
@@ -177,6 +177,8 @@ def sahne_kur(carpan, ornek):
     sc.cycles.use_adaptive_sampling = True
     sc.cycles.max_bounces = 3
     sc.render.use_persistent_data = True
+    sc.render.use_motion_blur = True
+    sc.render.motion_blur_shutter = 0.5
     sc.render.resolution_x = int(1080 * carpan)
     sc.render.resolution_y = int(1920 * carpan)
     sc.render.image_settings.file_format = "PNG"
@@ -269,7 +271,7 @@ def sahne_kur(carpan, ornek):
         for j in range(3):
             fc_doldur(top, "location", j, [p[j] for p in konumlar])
 
-    # Kar: 8 sn'de tam bir tur düşen küçük küreler
+    # Kar: SURE'de tam bir tur düşen küçük küreler
     rnd = random.Random(7)
     kar_m = malzeme("Kar", (1.0, 1.0, 1.0), rough=0.5, coat=0.0, emis=0.6)
     bpy.ops.mesh.primitive_ico_sphere_add(radius=0.035, subdivisions=2)
@@ -281,7 +283,7 @@ def sahne_kur(carpan, ornek):
         x = rnd.uniform(-3.2, 3.2)
         y = rnd.uniform(-2.5, 3.5)
         faz = rnd.random()
-        tur = rnd.choice((1, 1, 2))   # 8 sn'de 1 ya da 2 tur: döngü korunur
+        tur = rnd.choice((1, 1, 2))   # SURE'de 1 ya da 2 tur: döngü korunur
         o = bpy.data.objects.new(f"Kar_{i}", km)
         sc.collection.objects.link(o)
         o.keyframe_insert("location", frame=1)
@@ -300,6 +302,11 @@ def sahne_kur(carpan, ornek):
     co.location = (0.0, -4.6, 5.2)
     sc.collection.objects.link(co)
     sc.camera = co
+    # hafif kamera salınımı (döngü periyodunda): sahne canlı dursun
+    co.keyframe_insert("location", frame=1)
+    fc_doldur(co, "location", 0, [0.35 * math.sin(2 * math.pi * T / SURE) for T in zamanlar])
+    fc_doldur(co, "location", 1, [-4.6] * len(zamanlar))
+    fc_doldur(co, "location", 2, [5.2 + 0.12 * math.sin(4 * math.pi * T / SURE) for T in zamanlar])
     hedef = bpy.data.objects.new("Hedef", None)
     hedef.location = (0.0, 0.6, 1.75)
     sc.collection.objects.link(hedef)
@@ -338,7 +345,7 @@ def main():
     p.add_argument("--cikti", default="cikti/piyano")
     p.add_argument("--onizleme", action="store_true")
     p.add_argument("--ornek", type=int, default=20)
-    p.add_argument("--carpan", type=float, default=0.5)
+    p.add_argument("--carpan", type=float, default=0.75)
     p.add_argument("--render-yok", action="store_true")
     p.add_argument("--kareler")
     a = p.parse_args()

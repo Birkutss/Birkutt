@@ -1,0 +1,77 @@
+# Pixel Drop Kalite Standardı (v2, 17 Aralık 2026)
+
+Bu dosya her yeni videonun geçmesi gereken çıtadır. Üretim turu (zamanlanmış görev) bu listeyi uygular.
+Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14 Ara verisi; analiz verisi 2–3 gün geriden gelir).
+
+## 1. Veriden çıkan bulgular
+
+| Bulgu | Kanıt | Sonuç |
+|---|---|---|
+| İzleyici, sonuç gösterildikten sonraki **ölü sürede** kaydırıp gidiyor | İki farklı videoda (Boşluk, Şarkı) izlenme oranı döngünün %89→%90 noktasında birden düşüyor (Boşluk 1,48→1,19; Şarkı 1,62→1,43). İkisinde de o anda sahne "bitmiş", yeni olay yok. | Sonuç/doruk döngünün **son %15'ine** konur; sonuçtan sonra en fazla ~1 sn kutlama, sonra hemen sıradaki tur başlar. Döngünün hiçbir anında 1 sn'den uzun olaysız boşluk olmaz. |
+| Kalanlar videoyu **2–2,6 kez** izliyor | Döngü başında izlenme oranı 2,54 (Boşluk) ve 2,62 (Şarkı); ortalama izlenme yüzdesi %182–184 | Kusursuz döngü en güçlü silahımız; ek yeri asla belli olmamalı (ilk kare = son kare kontrolü zorunlu). |
+| Görüntülemelerin yalnız **%29–37'si "engaged"** (kaydırılmadan izlenen) | Boşluk 15.268/40.836, Şarkı 760/2.613, Dalga 291/1.106 | İlk 0,5 sn belirleyici: ilk karede hareket + ekranda soru. |
+| Trafik **%96 Shorts akışı**, %2,2 arama | Shorts 43.116, YT arama 983 | Başlık önce akışta merak, sonra arama kelimesi (ör. "marble race", "name the song"). |
+| **Abone dönüşümü çok düşük** | Boşluk: 40.836 izlenmede 12 abone (%0,03) | Marka hatırlanırlığı: videoda `@pixeldrop.3d` imzası, numaralı seri adı, sabitlenmiş yorum. |
+| Ses seviyesi videodan videoya **5 dB** oynuyordu | Ölçüm: Piyano -18,4, Zig-Zag -13,1, Boşluk -18,6 LUFS | Tüm videolar -14 LUFS'ye sabitlenir (YouTube hedefi). |
+
+## 2. Görüntü standardı
+
+- Render: Cycles CPU, **çarpan 0,75 (810x1440)** + lanczos ile 1080x1920, 20 örnek + OIDN gürültü giderme.
+  0,5'e göre kenarlar belirgin şekilde daha net; süre 1,8 kat (kare başı ~15 sn, 240 kare ~1 saat).
+- **Hareket bulanıklığı açık** (`use_motion_blur`, shutter 0,5): hızlı nesneler akıcı görünür.
+- Renkler: AgX Punchy, doygun ana renkler, koyu ve sade arka plan (nesneler öne çıksın). Pastel/soluk sahne yok.
+- Kadraj: bütün seçenekler (yarışan toplar, tuşlar, kuleler) her karede tamamen görünür. Üst %5 YouTube
+  arama çubuğu, alt %20 başlık şeridi, sağ %12 düğmeler: önemli hareket bu bölgelere konmaz.
+- Kamera: statik sahnelerde döngü periyodunda hafif salınım (sahne canlı dursun); yarışlarda okunabilirlik için sabit.
+- Döngü: ilk kare = son kare; ölçek, konum ve renk keyframe'leri döngü modunda hesaplanır (betikte assert).
+
+## 3. Zamanlama standardı (retention)
+
+1. **0–0,5 sn:** hareket var ve soru ekranda (ör. top düşüyor, kapılar açılmak üzere).
+2. **Gerilim:** sonuç belirsiz kalır; yarışlarda lider en az bir kez değişir.
+3. **Doruk döngünün %80–95'inde:** kazanan, son nota, isabet.
+4. **Sonuçtan sonra ≤1 sn:** kutlama (parlama, akor) ve hemen yeni tur: sıfırlama hareketli olmalı
+   (küçülüp kaybolma, yeni nesnelerin belirmesi).
+5. Döngü süresi içeriğe göre 6–9 sn; şarkıda döngü melodinin kendisi kadar (boş vuruş eklenmez).
+
+## 4. Ses standardı (montaj.py, otomatik)
+
+- Her olay koddan sentezlenen sesle eşleşir (telif yok); olaysız an yok.
+- **Dairesel stereo yankı** (1,4 sn, %22 ıslak): döngü sonundaki kuyruk başa sarılır, ek yeri duyulmaz.
+- **-14 LUFS** ölçüp seviyeleme (ffmpeg ebur128) + yumuşak sınırlayıcı, tepe ≤ -1 dBFS.
+- Kontrol: `ffmpeg -i video.mp4 -af ebur128=peak=true -f null -` → I: -14,0 LUFS (±0,5).
+
+## 5. Ekran yazısı ve marka
+
+- Soru: büyük harf, en fazla 2 kısa satır, İngilizce, Inter Display Bold 78 px, yarı saydam kontur.
+- `@pixeldrop.3d` imzası sorunun hemen üstünde, küçük (34 px) ve %72 opak (montaj.py varsayılanı).
+- Yazı hareketi kapatmaz: montaj sonrası 4–6 kare çıkarılıp kontrol edilir.
+
+## 6. Kodlama
+
+- libx264 preset slow, **CRF 16**, high profile, yuv420p, 30 fps, AAC 192k, faststart.
+
+## 7. Paketleme (başlık, açıklama, yorum)
+
+- Başlık: merak sorusu + emoji + seri adı ve numarası (`Which one wins? #3`) + `#satisfying #shorts`; ≤100 karakter.
+- Açıklama: soru + "Coded in Python, animated and rendered in Blender. Sound generated from code." + 6–8 hashtag.
+- id/pt/es/vi yerel başlık ve açıklama (izleyicinin çoğu Endonezya, ABD, Filipinler, Brezilya, Hindistan, Vietnam, Meksika).
+- Kanal yorumu: tahmin isteyen soru (cevabı vermez), kullanıcı tarafından sabitlenir.
+
+## 8. Kontrol listesi (her video, yükleme öncesi)
+
+- [ ] Önizleme kareleri yan yana: kadraj, okunurluk, çakışma yok, ipucu yok
+- [ ] Doruk %80–95'te, sonrasında ≤1 sn, hiçbir yerde >1 sn ölü an yok
+- [ ] İlk kare = son kare
+- [ ] ffprobe: 1080x1920, süre, ses akışı var
+- [ ] ebur128: -14 LUFS ±0,5, tepe ≤ -1 dBFS
+- [ ] Yazı + imza hareketi kapatmıyor
+- [ ] Raw URL 200
+
+## 9. Açık deneyler (haftalık raporda ölçülür)
+
+| # | Değişiklik (tek değişken) | Birincil metrik | Koruma metriği |
+|---|---|---|---|
+| D1 | Sonuç sonrası ölü süre ≤1 sn (Piyano 7 sn döngü, Zig-Zag yarışı döngüye yayıldı) | %85–100 aralığındaki izlenme oranı düşüşü (eski videolarda ~0,3) | Ortalama izlenme yüzdesi ≥ %150 |
+| D2 | `@pixeldrop.3d` imzası | 1.000 izlenme başına kazanılan abone (şu an ~0,3) | Engaged view oranı düşmemeli |
+| D3 | -14 LUFS + yankı | Beğeni oranı ve engaged view oranı | Ortalama izlenme yüzdesi |

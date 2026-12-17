@@ -125,14 +125,57 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
 
     out = out / max(1e-9, np.max(np.abs(out))) * 0.85
     out = np.roll(out, -int(SR * baslangic / fps))  # döngüyü kaydır
-    stereo = np.stack([out, np.roll(out, int(SR * 0.012))], axis=1)
-    pcm = (stereo * 32767).astype(np.int16)
+    sol, sag = yanki(out)
+    stereo = np.stack([sol, sag], axis=1)
+    stereo = seviyele(stereo)
+    pcm = (np.clip(stereo, -1, 1) * 32767).astype(np.int16)
     with wave.open(cikti_wav, "wb") as w:
         w.setnchannels(2)
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes(pcm.tobytes())
     return fps
+
+
+def yanki(x, sure=1.4, islak=0.22):
+    """Döngüye uygun (dairesel) stereo yankı: döngü sonundaki kuyruk başa sarılır, ek yeri duyulmaz.
+    Sol ve sağ kanal farklı gürültü tepkisi alır: doğal genişlik."""
+    n = len(x)
+    m = min(n, int(SR * sure))
+    t = np.arange(m) / SR
+    X = np.fft.rfft(x)
+    kanallar = []
+    for tohum in (11, 12):
+        g = np.random.default_rng(tohum).standard_normal(m) * np.exp(-t / (sure / 5.0))
+        g[: int(SR * 0.012)] = 0          # ön gecikme
+        g = np.convolve(g, np.ones(6) / 6, mode="same")  # tizleri yumuşat
+        ir = np.zeros(n)
+        ir[:m] = g / np.sqrt(np.sum(g ** 2))
+        islak_sinyal = np.fft.irfft(X * np.fft.rfft(ir), n)
+        kanallar.append(x + islak * islak_sinyal / max(1e-9, np.max(np.abs(islak_sinyal))) * np.max(np.abs(x)))
+    return kanallar[0], kanallar[1]
+
+
+def seviyele(stereo, hedef_lufs=-14.0, tavan=0.89):
+    """YouTube hedefi -14 LUFS: tüm videolar aynı seste. Ölçüm ffmpeg ebur128 ile; tepe yumuşak sınırlanır."""
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".wav") as f:
+        pcm = (np.clip(stereo / max(1e-9, np.max(np.abs(stereo))) * 0.5, -1, 1) * 32767).astype(np.int16)
+        with wave.open(f.name, "wb") as w:
+            w.setnchannels(2)
+            w.setsampwidth(2)
+            w.setframerate(SR)
+            w.writeframes(pcm.tobytes())
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f.name, "-af", "ebur128", "-f", "null", "-"],
+                           capture_output=True, text=True)
+    olcum = [l for l in r.stderr.splitlines() if l.strip().startswith("I:")]
+    lufs = float(olcum[-1].split()[1])
+    kazanc = 10 ** ((hedef_lufs - lufs) / 20) * 0.5 / max(1e-9, np.max(np.abs(stereo)))
+    y = stereo * kazanc
+    # yumuşak sınırlayıcı: tavanın üstünü tanh ile bastır (tepe ~ -1 dBFS)
+    asiri = np.abs(y) > tavan
+    y[asiri] = np.sign(y[asiri]) * (tavan + (1 - tavan) * np.tanh((np.abs(y[asiri]) - tavan) / (1 - tavan)))
+    return y
 
 
 def main():
@@ -145,6 +188,7 @@ def main():
     p.add_argument("--yazi", help="videonun üstünde sürekli duran soru yazısı (döngü kesintisiz kalır)")
     p.add_argument("--yazi-y", type=float, default=0.13,
                    help="yazının dikey konumu (kadraj yüksekliğinin oranı); hareketi kapatmayacak boş alana koy")
+    p.add_argument("--imza-yok", action="store_true", help="@pixeldrop.3d kanal imzasını koyma")
     a = p.parse_args()
 
     wav = os.path.join(a.klasor, "ses.wav")
@@ -164,12 +208,17 @@ def main():
         vf += (f",drawtext=fontfile={YAZI_FONT}:textfile={yazi_dosya}:fontsize=78:fontcolor=white"
                ":borderw=7:bordercolor=black@0.55:shadowx=0:shadowy=6:shadowcolor=black@0.35"
                f":text_align=C:x=(w-text_w)/2:y=h*{a.yazi_y}:line_spacing=14")
+    if not a.imza_yok:
+        # kanal imzası: sorunun hemen üstünde küçük ve yarı saydam (marka hatırlanırlığı; hareketi kapatmaz)
+        imza_y = f"max(h*{a.yazi_y}-50\\,20)" if a.yazi else "h*0.05"
+        vf += (f",drawtext=fontfile={YAZI_FONT}:text='@pixeldrop.3d':fontsize=34:fontcolor=white@0.72"
+               f":borderw=3:bordercolor=black@0.35:x=(w-text_w)/2:y={imza_y}")
     cmd = [
         "ffmpeg", "-y", "-loglevel", "error",
         "-stream_loop", str(a.tur - 1), "-f", "concat", "-safe", "0", "-i", liste,
         "-stream_loop", str(a.tur - 1), "-i", wav,
         "-vf", vf,
-        "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
         a.video,
     ]

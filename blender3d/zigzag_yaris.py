@@ -28,16 +28,16 @@ FPS = 30
 SURE = 8.0
 KARE = int(FPS * SURE)
 
-G = 2.9
+G = 1.6            # yarış döngünün tamamına yayılır (sonuçtan sonra ölü süre bırakma)
 H = 7.0            # toplam iniş
 W = 0.9            # rampanın yatay açıklığı
 Z_UST = 7.6        # ilk rampanın tepe yüksekliği
 RT = 0.155
 KOLON = 1.12       # kolon aralığı
 T_KAPI = 0.5       # kapılar iner
-T_KAYBOL = (7.05, 7.45)
+T_KAYBOL = (7.2, 7.5)
 T_BELIR = (7.55, 7.95)
-T_KAPI_KALK = (7.4, 7.8)
+T_KAPI_KALK = (7.45, 7.85)
 
 # (ad, renk, rampa sayısı, dönüş hız katsayısı, kolon sırası)
 TOPLAR = [
@@ -262,6 +262,8 @@ def sahne_kur(carpan, ornek_sayi, veri):
     sc.cycles.use_adaptive_sampling = True
     sc.cycles.max_bounces = 3
     sc.render.use_persistent_data = True
+    sc.render.use_motion_blur = True
+    sc.render.motion_blur_shutter = 0.5
     sc.render.resolution_x = int(1080 * carpan)
     sc.render.resolution_y = int(1920 * carpan)
     sc.render.image_settings.file_format = "PNG"
@@ -403,7 +405,7 @@ def main():
     p.add_argument("--cikti", default="cikti/zigzag")
     p.add_argument("--onizleme", action="store_true")
     p.add_argument("--ornek", type=int, default=20)
-    p.add_argument("--carpan", type=float, default=0.5)
+    p.add_argument("--carpan", type=float, default=0.75)
     p.add_argument("--render-yok", action="store_true")
     p.add_argument("--kareler")
     a = p.parse_args()
