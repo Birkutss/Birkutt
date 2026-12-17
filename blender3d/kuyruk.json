@@ -146,7 +146,25 @@
         "shorts"
       ],
       "kanal_yorumu": "Pick your color BEFORE the gates open 👇 🔴 🟢 🔵 🟡",
-      "durum": "bekliyor"
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Warna mana yang jatuh duluan? Pilih sebelum mulai 🏁 #satisfying #shorts",
+          "description": "Empat bola, satu corong, satu lubang. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Qual cor cai primeiro? Escolha antes de começar 🏁 #satisfying #shorts",
+          "description": "Quatro bolas, um funil, um buraco. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Qué color cae primero? Elige antes de empezar 🏁 #satisfying #shorts",
+          "description": "Cuatro bolas, un embudo, un agujero. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Màu nào rơi vào trước? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
+          "description": "Bốn quả bóng, một cái phễu, một cái lỗ. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
     },
     {
       "dosya": "videolar/3d-06-halkalar.mp4",
@@ -165,7 +183,31 @@
         "shorts"
       ],
       "kanal_yorumu": "At what second do they ALL line up? ⏱️👇",
-      "durum": "bekliyor"
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Tunggu sampai 12 cincin sejajar 🌀 #satisfying #shorts",
+          "description": "Di detik ke berapa semuanya sejajar? ⏱️👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Espere os 12 anéis se alinharem 🌀 #satisfying #shorts",
+          "description": "Em que segundo TODOS se alinham? ⏱️👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "Espera a que los 12 anillos se alineen 🌀 #satisfying #shorts",
+          "description": "¿En qué segundo se alinean TODOS? ⏱️👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Chờ 12 chiếc vòng thẳng hàng 🌀 #satisfying #shorts",
+          "description": "Giây thứ mấy tất cả thẳng hàng? ⏱️👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
     }
+  ],
+  "lokalizasyon_dilleri": [
+    "id",
+    "pt",
+    "es",
+    "vi"
   ]
 }

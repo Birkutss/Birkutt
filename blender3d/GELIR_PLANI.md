@@ -72,3 +72,16 @@ renk değiştirip basmak yok. Günde 2 Short sınırı bu yüzden korunuyor.
 
 Kaynaklar: support.google.com/youtube/answer/72851, blog.youtube (YPP 2027 güncellemesi),
 tubefilter.com/2026/07/13 (inauthentic content), support.google.com/youtube/answer/1311392.
+
+## 8. Analiz: 17 Aralık 2026 (Analytics API, veri 2–3 gün gecikmeli)
+
+**Kanal:** 94.200 izlenme, 22 abone, 8 video (7 Short + 1 uzun).
+
+| Bulgu | Veri | Karar |
+|---|---|---|
+| Soru formatı, düz döngüden 2 kat uzun izleniyor | Ort. izlenme oranı: Boşluk %182, Şarkı %184, Dalga (sorusuz) %85 | Sorusuz döngü üretimi durdu; hipnotik yalnız bekleme kancasıyla |
+| İzleyicinin çoğu İngilizce konuşmayan ülkelerden | Endonezya %23, ABD %21, Filipinler %12, Brezilya %11, Hindistan %10, Vietnam %9, Meksika %6 | **Yapıldı:** tüm videolara id/pt/es/vi başlık ve açıklama; yükleme görevi bundan sonra otomatik ekliyor |
+| Yayın saatleri kitleye uygun | 16:47 TSİ = Endonezya 20:47, Filipinler 21:47; 02:47 TSİ = ABD Doğu 18:47, Brezilya 20:47 | Değişiklik yok |
+| "Hangisi kazanır" yükselen format | Bilye yarışı 24 saatte 11.660 (beğeni %0,58); Halka Atma %0,75 beğeni | Format önceliği: Şarkıyı bil = Hangisi kazanır > Sığacak mı |
+| Shorts gecikmeli itme alıyor | Jöle 24. saatte 2.184 → 34. saatte 4.776 | Videolar 48 saat dolmadan "başarısız" sayılmaz |
+| Abone dönüşümü hâlâ düşük | 22 / 94 bin = %0,023; ilk gün 13 kazanılan / 5 kaybedilen | Şarkı cevapları 24 saat sonra yorumda açıklanıyor (geri dönüş sebebi); seri numaraları |
