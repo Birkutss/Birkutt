@@ -67,7 +67,7 @@ renk değiştirip basmak yok. Günde 2 Short sınırı bu yüzden korunuyor.
 
 1. **Telefon doğrulaması** (Studio → Ayarlar → Kanal → Özellik uygunluğu): özel kapak ve 15 dk+ video için şart.
 2. Her yüklemeden sonra kanal yorumunu **sabitle**; Short'larda **İlgili video** alanını uzun derlemeye bağla.
-3. Uzun videonun **kapağını** Studio'dan yükle (`kapaklar/uzun-01-kapak.jpg`).
+3. ~~Uzun videonun kapağını yükle~~ (17 Ara: vidIQ ile yüklendi; vidIQ artık Pixel Drop'a bağlı, sonraki kapaklar otomatik).
 4. İstersen: Gumroad hesabı (dijital ürün), Instagram/TikTok/Facebook hesaplarını vidIQ'ya bağlama (çapraz paylaşım).
 
 Kaynaklar: support.google.com/youtube/answer/72851, blog.youtube (YPP 2027 güncellemesi),
