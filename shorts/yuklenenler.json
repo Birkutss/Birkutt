@@ -1,6 +1,6 @@
 {
  "kanal": "Cebe Para Kalır (UC97Xf9vUgi8NPtPxu3Q-5Zw)",
- "zapier_baglanti": "02f99fcf-0ac9-810b-b56e-321d6bb13635",
+ "zapier_baglanti": "02d6f553-abf2-8ac5-9f6a-6c1136744ca4",
  "yuklenenler": [
   {
    "id": "01-abonelik-avcisi",
@@ -21,6 +21,11 @@
    "id": "07-acil-durum-fonu",
    "youtube_id": "wjZMlYwg_cY",
    "tarih": "2026-12-15T15:52:11Z"
+  },
+  {
+   "id": "04-24-saat-kurali",
+   "youtube_id": "AVPV-Q8zpeQ",
+   "tarih": "2026-12-17T18:29:35Z"
   }
  ]
 }
