@@ -187,7 +187,7 @@
       ],
       "kanal_yorumu": "Hint: you'll hear this one a LOT this month ❄️ Name it 👇",
       "cevap": "Jingle Bells (James Lord Pierpont, 1857)",
-      "durum": "bekliyor",
+      "durum": "yayinda",
       "lokalizasyon": {
         "id": {
           "title": "Bisakah kamu tebak lagu yang dimainkan bola-bola ini? 🎵 #satisfying #shorts",
@@ -205,7 +205,9 @@
           "title": "Bạn có đoán được bài hát mà những quả bóng này chơi? 🎵 #satisfying #shorts",
           "description": "Mỗi quả bóng gõ một phím đàn piano. 🎹 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
         }
-      }
+      },
+      "video_id": "yQn7Y4vJ3Sg",
+      "tarih": "2026-12-17T23:48:45Z"
     },
     {
       "dosya": "videolar/3d-11-zigzag-yaris.mp4",
