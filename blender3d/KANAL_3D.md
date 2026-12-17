@@ -165,16 +165,18 @@ kazanır (Yeşil, Sarı'yı 0,07 sn farkla geçer; önce Kırmızı, sonra Mavi 
 
 Kod: `blender3d/piyano_toplar.py`. Karlı gecede pembe bir piyano; yukarıdan düşen renkli toplar tuşlara
 çarpar, tuş basılır ve kendi renginde parlar, top sekip küçülerek kaybolur. Melodi: Jingle Bells nakaratı
-(Pierpont 1857, kamu malı), son nota C-E-G akoru (üç top birden). 120 BPM, 16 vuruş = 8 sn, kar taneleri
-8 sn'de tam tur düşer (kusursuz döngü). Format: sarkiyi_bil (#3). Montaj: `--yazi-y 0.08 --yazi "CAN YOU NAME\nTHIS SONG?"`.
+(Pierpont 1857, kamu malı), son nota C-E-G akoru (üç top birden). 7 sn döngü (son akor 6,0 sn'de,
+döngünün %86'sı; sonrasında ölü an ≤1 sn), kar taneleri 7 sn'de tam tur düşer, kamera hafif salınır.
+Standart v2: 810x1440 + hareket bulanıklığı, -14 LUFS. Format: sarkiyi_bil (#3). Montaj: `--yazi-y 0.08 --yazi "CAN YOU NAME\nTHIS SONG?"`.
 Cevap kuyruk kaydının `cevap` alanında; yayından sonraki 24 saat yorumlarda söylenmez.
 
 ## Video 11: Zig-Zag Kule Yarışı (`videolar/3d-11-zigzag-yaris.mp4`)
 
 Kod: `blender3d/zigzag_yaris.py`. 4 kule, 4/8/5/6 zig-zag rampa. Fizik: rampada a = 5/7·g·sinθ, her dönüşte
 hız r katsayısıyla düşer (az rampa = dik ama dönüş kaybı büyük). Kırmızı (4) önde başlar, Mavi (5) ortada
-öne geçer, Sarı (8) sondan gelip kazanır: Sarı 4,88 sn, Mavi 5,00, Yeşil 5,06, Kırmızı 5,10. Kazananın
-kovası parlar; toplar kovada küçülüp kaybolur, yenileri tepede belirir. Format: hangisi_kazanir (#3).
+öne geçer, Sarı (8) sondan gelip kazanır: g=1,6 (yavaş, gerilimli yarış): Sarı 6,40 sn,
+Mavi 6,56, Yeşil 6,64, Kırmızı 6,69 (8 sn döngünün %80–84'ü; final ≤1 sn). Kazananın
+kovası parlar; toplar kovada küçülüp kaybolur, yenileri tepede belirir. Format: hangisi_kazanir (#3). Standart v2: 810x1440 + hareket bulanıklığı, -14 LUFS.
 Montaj: `--yazi-y 0.06 --yazi "WHICH TOWER\nWINS?"`.
 
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)

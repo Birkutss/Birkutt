@@ -204,7 +204,7 @@ def main():
     if a.yazi:
         yazi_dosya = os.path.join(a.klasor, "yazi.txt")
         with open(yazi_dosya, "w") as f:
-            f.write(a.yazi)
+            f.write(a.yazi.replace("\\n", "\n"))
         vf += (f",drawtext=fontfile={YAZI_FONT}:textfile={yazi_dosya}:fontsize=78:fontcolor=white"
                ":borderw=7:bordercolor=black@0.55:shadowx=0:shadowy=6:shadowcolor=black@0.35"
                f":text_align=C:x=(w-text_w)/2:y=h*{a.yazi_y}:line_spacing=14")
