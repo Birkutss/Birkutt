@@ -260,6 +260,12 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 646 cubes react to one bouncing ball 🌀 | +45 saat (16 Ara 12:02 TSİ) | 1.135 | 5 | 3 | %0,44 |
 | Can you name this song? 🎵 | +33 saat (16 Ara 12:02 TSİ) | 28.470 | 116 | 2 | %0,41 |
 | Will the big jelly fit? 😳 | +19 saat (16 Ara 12:02 TSİ) | 1.561 | 3 | 2 | %0,19 |
+| Will the ball hit the only gap? 🎯 | +97 saat (17 Ara 16:48 TSİ) | 40.756 | 141 | 6 | %0,35 |
+| Can you name this song? 🎵 | +62 saat (17 Ara 16:48 TSİ) | 33.786 | 124 | 3 | %0,37 |
+| Will the big jelly fit? 😳 | +48 saat (17 Ara 16:48 TSİ) | 5.563 | 18 | 2 | %0,32 |
+| Which marble wins? 🏁 | +38 saat (17 Ara 16:48 TSİ) | 22.140 | 122 | 2 | %0,55 |
+| Will the ring land on the peg? 🎯 | +24 saat (17 Ara 16:48 TSİ) | 4.666 | 21 | 2 | %0,45 |
+| Can you name the song these dominoes play? 🎵 | +14 saat (17 Ara 16:48 TSİ) | 7.772 | 29 | 4 | %0,37 |
 | Which marble wins? 🏁 | +9 saat (16 Ara 12:02 TSİ) | 2.335 | 16 | 2 | %0,69 |
 | Will the ball hit the only gap? 🎯 | +72 saat (16 Ara 16:49 TSİ) | 40.673 | 141 | 4 | %0,35 |
 | 646 cubes react to one bouncing ball 🌀 | +48 saat (16 Ara 16:49 TSİ) | 1.360 | 5 | 3 | %0,37 |
@@ -290,9 +296,10 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 
 - **16 Ara 2026 16:48 TSİ** Video 7 "Will the ring land on the peg? 🎯 Will it fit? #2": https://www.youtube.com/watch?v=4WTX8CAGUq8 (Will it fit? + Endless loops listeleri, kanal yorumu yazıldı)
 - **17 Ara 2026 02:48 TSİ** Video 8 "Can you name the song these dominoes play? 🎵": https://www.youtube.com/watch?v=YhAQOP3mE4o (Name the song + Endless loops, kanal yorumu yazıldı; cevap 17 Ara 23:48 UTC'den önce verilmez)
+- **17 Ara 2026 16:48 TSİ** Video 9 "Which color falls in first? Pick one before it starts 🏁": https://www.youtube.com/watch?v=jhYB3MuAICI (Which one wins? + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı)
 - **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
   https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
-  listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (Studio'dan elle yüklenecek).
+  listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (17 Ara vidIQ ile yüklendi).
 
 ## Otomasyon (14 Ara 2026'dan itibaren)
 
