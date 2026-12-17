@@ -161,12 +161,30 @@ Kod: `blender3d/huni_yarisi.py`. 4 top rampalardan huniye girer, spiral çizerek
 kazanır (Yeşil, Sarı'yı 0,07 sn farkla geçer; önce Kırmızı, sonra Mavi önde). Toplar ortak açısal hızla
 90° arayla döner (çakışma yok). Format: hangisi_kazanir (#2). Montaj: `--yazi-y 0.08 --yazi "WHICH COLOR\nFALLS IN FIRST?"`.
 
+## Video 10: Top Piyano (`videolar/3d-10-piyano-toplar.mp4`)
+
+Kod: `blender3d/piyano_toplar.py`. Karlı gecede pembe bir piyano; yukarıdan düşen renkli toplar tuşlara
+çarpar, tuş basılır ve kendi renginde parlar, top sekip küçülerek kaybolur. Melodi: Jingle Bells nakaratı
+(Pierpont 1857, kamu malı), son nota C-E-G akoru (üç top birden). 120 BPM, 16 vuruş = 8 sn, kar taneleri
+8 sn'de tam tur düşer (kusursuz döngü). Format: sarkiyi_bil (#3). Montaj: `--yazi-y 0.08 --yazi "CAN YOU NAME\nTHIS SONG?"`.
+Cevap kuyruk kaydının `cevap` alanında; yayından sonraki 24 saat yorumlarda söylenmez.
+
+## Video 11: Zig-Zag Kule Yarışı (`videolar/3d-11-zigzag-yaris.mp4`)
+
+Kod: `blender3d/zigzag_yaris.py`. 4 kule, 4/8/5/6 zig-zag rampa. Fizik: rampada a = 5/7·g·sinθ, her dönüşte
+hız r katsayısıyla düşer (az rampa = dik ama dönüş kaybı büyük). Kırmızı (4) önde başlar, Mavi (5) ortada
+öne geçer, Sarı (8) sondan gelip kazanır: Sarı 4,88 sn, Mavi 5,00, Yeşil 5,06, Kırmızı 5,10. Kazananın
+kovası parlar; toplar kovada küçülüp kaybolur, yenileri tepede belirir. Format: hangisi_kazanir (#3).
+Montaj: `--yazi-y 0.06 --yazi "WHICH TOWER\nWINS?"`.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
 2. ~~Yumuşak jöle küpler birbirine çarpıp şekil değiştirir~~ (Video 4)
 3. ~~Domino sarmalı, kamera takip eder~~ (Video 8, melodili halka)
 8. ~~Huni yarışı~~ (Video 9)
+9. ~~Toplar piyano tuşlarına düşüp melodi çalar~~ (Video 10)
+10. ~~Zig-zag kule yarışı~~ (Video 11)
 6. ~~İç içe dönen halkalar, sarkaç dalgası~~ (Video 6)
 7. ~~Halka atma: iki ıska, bir isabet~~ (Video 7)
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur

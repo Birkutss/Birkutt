@@ -127,7 +127,8 @@
       "kanal_yorumu": "Hint: a famous piano piece with a person's name in the title 🎹 Name it 👇",
       "durum": "yayinda",
       "video_id": "YhAQOP3mE4o",
-      "tarih": "2026-12-16T23:48:45Z"
+      "tarih": "2026-12-16T23:48:45Z",
+      "cevap": "Für Elise (Beethoven)"
     },
     {
       "dosya": "videolar/3d-09-huni-yarisi.mp4",
@@ -163,6 +164,82 @@
         "vi": {
           "title": "Màu nào rơi vào trước? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
           "description": "Bốn quả bóng, một cái phễu, một cái lỗ. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
+    },
+    {
+      "dosya": "videolar/3d-10-piyano-toplar.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name the song these balls play? 🎵 Name the song #3 #satisfying #shorts",
+      "aciklama": "Every ball hits one piano key. 🎹 Can you name the song before the last chord?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #piano #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "name the song",
+        "guess the song",
+        "piano",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: you'll hear this one a LOT this month ❄️ Name it 👇",
+      "cevap": "Jingle Bells (James Lord Pierpont, 1857)",
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bisakah kamu tebak lagu yang dimainkan bola-bola ini? 🎵 #satisfying #shorts",
+          "description": "Setiap bola memukul satu tuts piano. 🎹 Tebak lagunya sebelum akor terakhir!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Você sabe que música essas bolas tocam? 🎵 #satisfying #shorts",
+          "description": "Cada bola toca uma tecla do piano. 🎹 Adivinhe a música antes do último acorde!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Sabes qué canción tocan estas bolas? 🎵 #satisfying #shorts",
+          "description": "Cada bola toca una tecla del piano. 🎹 ¡Adivina la canción antes del último acorde!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Bạn có đoán được bài hát mà những quả bóng này chơi? 🎵 #satisfying #shorts",
+          "description": "Mỗi quả bóng gõ một phím đàn piano. 🎹 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
+    },
+    {
+      "dosya": "videolar/3d-11-zigzag-yaris.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "4 towers, 4 zig-zags: which ball wins? Pick before it starts 🏁 #satisfying #shorts",
+      "aciklama": "Fewer ramps = steeper, but every turn costs speed. 🏁 Which tower is fastest? Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #whichonewins #physics #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "marble race",
+        "which one wins",
+        "zig zag",
+        "physics",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Pick your tower BEFORE the gates open 👇 🔴 🟡 🔵 🟢 (did the result surprise you?)",
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "4 menara, 4 zig-zag: bola mana yang menang? Pilih sebelum mulai 🏁 #satisfying #shorts",
+          "description": "Lebih sedikit tanjakan = lebih curam, tapi setiap belokan memperlambat. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "4 torres, 4 zigue-zagues: qual bola vence? Escolha antes 🏁 #satisfying #shorts",
+          "description": "Menos rampas = mais inclinação, mas cada curva custa velocidade. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "4 torres, 4 zigzags: ¿qué bola gana? Elige antes de empezar 🏁 #satisfying #shorts",
+          "description": "Menos rampas = más pendiente, pero cada curva cuesta velocidad. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "4 tháp, 4 đường zig-zag: bóng nào thắng? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
+          "description": "Ít dốc hơn = dốc đứng hơn, nhưng mỗi khúc cua làm chậm lại. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
         }
       }
     },
