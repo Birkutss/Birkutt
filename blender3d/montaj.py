@@ -77,6 +77,17 @@ def gicirti(sure=0.75):
     return yumusak * tit * np.sin(np.pi * t / sure) * 0.9
 
 
+def kutu_sesi(frek, sure=2.2):
+    """Müzik kutusu tarağı: parlak çelik atak, uyumsuz üst kısmilerle (dil titreşimi), uzun yumuşak sönüm."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    s = (np.sin(2 * np.pi * frek * t) * np.exp(-t / 0.9)
+         + 0.35 * np.sin(2 * np.pi * frek * 2.0 * t) * np.exp(-t / 0.35)
+         + 0.25 * np.sin(2 * np.pi * frek * 5.4 * t) * np.exp(-t / 0.06)
+         + 0.12 * np.sin(2 * np.pi * frek * 8.9 * t) * np.exp(-t / 0.03))
+    return s * np.minimum(t / 0.0015, 1.0)
+
+
 def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -111,6 +122,8 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
                 ekle(can(o["nota"], 0.6 + o.get("uzunluk", 0.5) * 1.5), o["kare"], 0.38)
                 ekle(can(o["nota"] / 2, 0.8), o["kare"], 0.12)
                 ekle(tok(0.25), o["kare"], 0.18)
+            elif o["tur"] == "kutu":
+                ekle(kutu_sesi(o["nota"], 1.2 + o.get("uzunluk", 0.5)), o["kare"], 0.42)
             elif o["tur"] == "jole":
                 ekle(boing(o["nota"]), o["kare"], 0.55)
             elif o["tur"] == "sikis":

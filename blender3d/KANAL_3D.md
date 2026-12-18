@@ -197,7 +197,7 @@ sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı
 
 ## Paylaşım saati
 
-**Her gün 16:45 TSİ (13:45 UTC).** Kanal verisi oluşana kadar kitle dağılımına göre seçildi:
+**18 Ara'dan itibaren her gün 02:47 ve 20:47 TSİ** (önce 02:47 + 16:47; 16:47 slotu medyanda ~4 kat az izlendi, D4 deneyi). İlk plan: **16:45 TSİ (13:45 UTC).** Kanal verisi oluşana kadar kitle dağılımına göre seçildi:
 
 | Bölge (aramaların payı) | Yerel saat | Not |
 |---|---|---|

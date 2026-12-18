@@ -33,6 +33,10 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 4. **Sonuçtan sonra ≤1 sn:** kutlama (parlama, akor) ve hemen yeni tur: sıfırlama hareketli olmalı
    (küçülüp kaybolma, yeni nesnelerin belirmesi).
 5. Döngü süresi içeriğe göre 6–9 sn; şarkıda döngü melodinin kendisi kadar (boş vuruş eklenmez).
+6. **Sıfırlama görünmez olsun (18 Ara verisi):** Boşluk, Şarkı ve Bilye'nin üçünde de izleme oranı
+   döngünün %89–90'ında tek karede ~%12 düşüyor: tam toplar kaybolup sahne "bitti" dediği an.
+   Mümkünse sıfırlamayı sürekli bir hareketin içine göm (müzik kutusunda silindir hiç durmaz,
+   yalnızca döner; yeni turun ilk hareketi sonuç parlaması sönmeden başlasın). "Kaybol-belir" son çare.
 
 ## 4. Ses standardı (montaj.py, otomatik)
 
@@ -76,3 +80,5 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 | D1 | Sonuç sonrası ölü süre ≤1 sn (Piyano 7 sn döngü, Zig-Zag yarışı döngüye yayıldı) | %85–100 aralığındaki izlenme oranı düşüşü (eski videolarda ~0,3) | Ortalama izlenme yüzdesi ≥ %150 |
 | D2 | `@pixeldrop.3d` imzası | 1.000 izlenme başına kazanılan abone (şu an ~0,3) | Engaged view oranı düşmemeli |
 | D3 | -14 LUFS + yankı | Beğeni oranı ve engaged view oranı | Ortalama izlenme yüzdesi |
+| D4 | Öğleden sonra yayını 16:47 → **20:47 TSİ** (18 Ara'dan itibaren) | Yayından 24 saat sonraki izlenme (16:47 slotunun medyanı ~4,8 bin; 02:47 slotu ~19 bin) | Beğeni oranı |
+| D5 | Görünmez sıfırlama (Müzik Kutusu: kesintisiz dönen silindir) vs kaybol-belir (Eğri Yarış) | %88–92 aralığındaki tek karelik düşüş | Ortalama izlenme yüzdesi |
