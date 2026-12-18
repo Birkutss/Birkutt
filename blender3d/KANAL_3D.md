@@ -179,6 +179,22 @@ Mavi 6,56, Yeşil 6,64, Kırmızı 6,69 (8 sn döngünün %80–84'ü; final ≤
 kovası parlar; toplar kovada küçülüp kaybolur, yenileri tepede belirir. Format: hangisi_kazanir (#3). Standart v2: 810x1440 + hareket bulanıklığı, -14 LUFS.
 Montaj: `--yazi-y 0.06 --yazi "WHICH TOWER\nWINS?"`.
 
+## Video 12: Müzik Kutusu (`videolar/3d-12-muzik-kutusu.mp4`)
+
+Kod: `blender3d/muzik_kutusu.py`. Pirinç silindir 7,5 sn'de tam tur döner, altın pimler 15 dişli çelik
+tarağı (C5–C7) çeker; dişler eğilip parlar, notadan kıvılcım yükselir. Melodi: Brahms Ninnisi (kamu malı,
+orijinal tempo), son nota G5-B5-D6 akoru (6,61 sn, döngünün %88'i). Sıfırlama görünmez: silindir
+durmadan döner (D5 deneyi). Ses: `montaj.py` "kutu" tınısı. Format: sarkiyi_bil (#4).
+Montaj: `--yazi-y 0.06 --yazi "CAN YOU NAME\nTHIS SONG?"`. Cevap 24 saat sonra: Brahms' Lullaby (1868).
+
+## Video 13: Eğri Rampa Yarışı (`videolar/3d-13-egri-yaris.mp4`)
+
+Kod: `blender3d/egri_yaris.py`. Brakistokron: aynı başlangıç/bitiş, 4 eğri (derin çukur, düz,
+sikloid, sığ yay). Yuvarlanan küre v = √(10/7·g·düşüş). Kırmızı (derin) ilk %38 önde, Mavi (sikloid)
+6,50 sn'de kazanır; Kırmızı 6,73, Yeşil 7,17; Sarı (düz, "en kısa yol") bitiremeden solar (kanca).
+Sıfırlama: kaybolup belirme (D5 karşılaştırması). Format: hangisi_kazanir (#4).
+Montaj: `--yazi-y 0.06 --yazi "WHICH RAMP\nWINS?"`.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
@@ -187,6 +203,8 @@ Montaj: `--yazi-y 0.06 --yazi "WHICH TOWER\nWINS?"`.
 8. ~~Huni yarışı~~ (Video 9)
 9. ~~Toplar piyano tuşlarına düşüp melodi çalar~~ (Video 10)
 10. ~~Zig-zag kule yarışı~~ (Video 11)
+11. ~~Müzik kutusu~~ (Video 12)
+12. ~~Brakistokron eğri rampa yarışı~~ (Video 13)
 6. ~~İç içe dönen halkalar, sarkaç dalgası~~ (Video 6)
 7. ~~Halka atma: iki ıska, bir isabet~~ (Video 7)
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur

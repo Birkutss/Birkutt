@@ -248,6 +248,84 @@
       }
     },
     {
+      "dosya": "videolar/3d-12-muzik-kutusu.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name the song this music box plays? 🎵 Name the song #4 #satisfying #shorts",
+      "aciklama": "Golden pins pluck a steel comb, one note at a time. 🎶 Can you name the melody before the final chord?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #musicbox #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "name the song",
+        "guess the song",
+        "music box",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "relaxing",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: almost everyone has heard this as a baby 👶 Name it 👇",
+      "cevap": "Brahms' Lullaby (Wiegenlied, Johannes Brahms, 1868)",
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bisakah kamu tebak lagu kotak musik ini? 🎵 #satisfying #shorts",
+          "description": "Pin emas memetik sisir baja, satu nada demi satu nada. 🎶 Tebak lagunya sebelum akor terakhir!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Você sabe que música essa caixinha toca? 🎵 #satisfying #shorts",
+          "description": "Pinos dourados tocam um pente de aço, nota por nota. 🎶 Adivinhe a música antes do último acorde!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Sabes qué canción toca esta caja de música? 🎵 #satisfying #shorts",
+          "description": "Pines dorados pulsan un peine de acero, nota a nota. 🎶 ¡Adivina la canción antes del último acorde!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Bạn có đoán được bài hát của hộp nhạc này? 🎵 #satisfying #shorts",
+          "description": "Những chiếc chốt vàng gảy lược thép, từng nốt một. 🎶 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
+    },
+    {
+      "dosya": "videolar/3d-13-egri-yaris.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "Straight, curved or deep: which ramp wins? Pick before it starts 🏁 #satisfying #shorts",
+      "aciklama": "Same start, same finish, 4 different shapes. 🏁 The shortest path isn't always the fastest. Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #whichonewins #physics #brachistochrone #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "marble race",
+        "which one wins",
+        "brachistochrone",
+        "cycloid",
+        "physics",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Pick your ramp BEFORE the gates open 👇 🔴 🟡 🔵 🟢 (the straight one is NOT what you think)",
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Lurus, melengkung atau dalam: lintasan mana yang menang? 🏁 #satisfying #shorts",
+          "description": "Start sama, finis sama, 4 bentuk berbeda. Jalur terpendek belum tentu tercepat. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Reta, curva ou funda: qual rampa vence? Escolha antes 🏁 #satisfying #shorts",
+          "description": "Mesma largada, mesma chegada, 4 formatos. O caminho mais curto nem sempre é o mais rápido. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "Recta, curva o profunda: ¿qué rampa gana? Elige antes 🏁 #satisfying #shorts",
+          "description": "Misma salida, misma meta, 4 formas. El camino más corto no siempre es el más rápido. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Thẳng, cong hay sâu: đường dốc nào thắng? Chọn trước 🏁 #satisfying #shorts",
+          "description": "Cùng xuất phát, cùng đích, 4 hình dạng. Đường ngắn nhất chưa chắc nhanh nhất. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
+    },
+    {
       "dosya": "videolar/3d-06-halkalar.mp4",
       "format": "hipnotik",
       "baslik": "Wait for all 12 rings to line up 🌀 #satisfying #shorts",
