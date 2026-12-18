@@ -268,7 +268,7 @@
       ],
       "kanal_yorumu": "Hint: almost everyone has heard this as a baby 👶 Name it 👇",
       "cevap": "Brahms' Lullaby (Wiegenlied, Johannes Brahms, 1868)",
-      "durum": "bekliyor",
+      "durum": "yayinda",
       "lokalizasyon": {
         "id": {
           "title": "Bisakah kamu tebak lagu kotak musik ini? 🎵 #satisfying #shorts",
@@ -286,7 +286,9 @@
           "title": "Bạn có đoán được bài hát của hộp nhạc này? 🎵 #satisfying #shorts",
           "description": "Những chiếc chốt vàng gảy lược thép, từng nốt một. 🎶 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
         }
-      }
+      },
+      "video_id": "YuHM1hxSHKU",
+      "tarih": "2026-12-18T23:48:51Z"
     },
     {
       "dosya": "videolar/3d-13-egri-yaris.mp4",

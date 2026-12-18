@@ -304,6 +304,15 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | Which color falls in first? 🏁 | +28 saat (18 Ara 20:49 TSİ) | 3.818 | 13 | 2 | %0,34 |
 | Can you name the song these balls play? 🎵 | +18 saat (18 Ara 20:49 TSİ) | 941 | 7 | 8 | %0,74 |
 | UZUN #1 Relax 10 dk | +53 saat (18 Ara 20:49 TSİ) | 6 | 0 | 2 | — |
+| Will the ball hit the only gap? 🎯 | +131 saat (19 Ara 02:49 TSİ) | 40.774 | 141 | 6 | %0,35 |
+| Can you name this song? 🎵 | +96 saat (19 Ara 02:49 TSİ) | 33.991 | 124 | 3 | %0,36 |
+| Will the big jelly fit? 😳 | +82 saat (19 Ara 02:49 TSİ) | 5.875 | 18 | 2 | %0,31 |
+| Which marble wins? 🏁 | +72 saat (19 Ara 02:49 TSİ) | 26.758 | 122 | 2 | %0,46 |
+| Will the ring land on the peg? 🎯 | +58 saat (19 Ara 02:49 TSİ) | 6.915 | 24 | 2 | %0,35 |
+| Can you name the song these dominoes play? 🎵 | +48 saat (19 Ara 02:49 TSİ) | 11.532 | 38 | 6 | %0,33 |
+| Which color falls in first? 🏁 | +34 saat (19 Ara 02:49 TSİ) | 3.848 | 14 | 2 | %0,36 |
+| Can you name the song these balls play? 🎵 | +24 saat (19 Ara 02:49 TSİ) | 946 | 7 | 8 | %0,74 |
+| 4 towers, 4 zig-zags 🏁 | +6 saat (19 Ara 02:49 TSİ) | 1.124 | 1 | 1 | %0,09 |
 | Which marble wins? 🏁 | +9 saat (16 Ara 12:02 TSİ) | 2.335 | 16 | 2 | %0,69 |
 | Will the ball hit the only gap? 🎯 | +72 saat (16 Ara 16:49 TSİ) | 40.673 | 141 | 4 | %0,35 |
 | 646 cubes react to one bouncing ball 🌀 | +48 saat (16 Ara 16:49 TSİ) | 1.360 | 5 | 3 | %0,37 |
@@ -337,6 +346,7 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 - **17 Ara 2026 16:48 TSİ** Video 9 "Which color falls in first? Pick one before it starts 🏁": https://www.youtube.com/watch?v=jhYB3MuAICI (Which one wins? + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı)
 - **18 Ara 2026 02:48 TSİ** Video 10 "Can you name the song these balls play? 🎵": https://www.youtube.com/watch?v=yQn7Y4vJ3Sg (Name the song + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı)
 - **18 Ara 2026 20:48 TSİ** Video 11 "4 towers, 4 zig-zags: which ball wins? 🏁": https://www.youtube.com/watch?v=urq8uvzyzDM (Which one wins? + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı; yeni 20:47 slotunun ilk videosu, D4)
+- **19 Ara 2026 02:48 TSİ** Video 12 "Can you name the song this music box plays? 🎵": https://www.youtube.com/watch?v=YuHM1hxSHKU (Name the song + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı; cevap 19 Ara 23:48 UTC'den önce verilmez)
 - **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
   https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
   listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (17 Ara vidIQ ile yüklendi).
