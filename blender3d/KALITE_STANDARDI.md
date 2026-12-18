@@ -40,6 +40,7 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 - **Dairesel stereo yankı** (1,4 sn, %22 ıslak): döngü sonundaki kuyruk başa sarılır, ek yeri duyulmaz.
 - **-14 LUFS** ölçüp seviyeleme (ffmpeg ebur128) + yumuşak sınırlayıcı, tepe ≤ -1 dBFS.
 - Kontrol: `ffmpeg -i video.mp4 -af ebur128=peak=true -f null -` → I: -14,0 LUFS (±0,5).
+- Şarkıyı bil videolarında melodi temposu ORİJİNAL hızda olmalı (en az ~150 BPM hissi). Top Piyano'da izleyici "2x hızda doğru geliyor" yazdı: düşüş süresi tempoyu yavaşlattı. Çözüm: topları daha yüksek g ile ya da tuşa yakın noktadan düşür, notayı yavaşlatma.
 
 ## 5. Ekran yazısı ve marka
 
