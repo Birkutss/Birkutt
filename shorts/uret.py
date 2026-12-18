@@ -218,7 +218,7 @@ def draw_element(layer, el, y, t_local):
 def render_video(spec, out_path):
     scenes = list(spec["sahneler"])
     if spec.get("abone_sonu", True):
-        scenes.append({"sure": 2.6, "ogeler": [
+        scenes.append({"sure": 2.2, "ogeler": [
             {"tip": "metin", "metin": "Her gün **1 para ipucu**", "boyut": 62,
              "renk": [255, 255, 255]},
             {"tip": "abone", "gecikme": 0.3},
@@ -254,11 +254,28 @@ def render_video(spec, out_path):
         layouts.append(ys)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    # Ses olayları: sahne geçişinde whoosh, her öğe belirirken pop
+    olaylar = []
+    for i, (s, st) in enumerate(zip(scenes, starts)):
+        if i > 0:
+            olaylar.append((max(0.0, st - 0.12), "whoosh"))
+        for el in s["ogeler"]:
+            g = el.get("gecikme", 0.0)
+            if i == 0 and g == 0:
+                continue
+            olaylar.append((st + g, "pop"))
+    wav = out_path.with_suffix(".wav")
+    if spec.get("ses", True):
+        from ses import muzik_olustur
+        muzik_olustur(total, olaylar, wav)
+        audio_in = ["-i", str(wav)]
+    else:
+        audio_in = ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
     cmd = [
         "ffmpeg", "-y", "-loglevel", "error",
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
         "-i", "-",
-        "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+        *audio_in,
         "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
         "-movflags", "+faststart", str(out_path),
@@ -275,7 +292,10 @@ def render_video(spec, out_path):
 
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         for el, y in zip(s["ogeler"], layouts[si]):
-            draw_element(layer, el, y, ts - el.get("gecikme", 0.0))
+            tl = ts - el.get("gecikme", 0.0)
+            if si == 0 and el.get("gecikme", 0.0) == 0:
+                tl += 1.0   # kanca 0. karede tam görünür
+            draw_element(layer, el, y, tl)
         # sahne sonu: son 0.2 sn'de sön (son sahne hariç)
         fade_left = s["sure"] - ts
         if si < len(scenes) - 1 and fade_left < 0.2:
@@ -293,6 +313,7 @@ def render_video(spec, out_path):
     proc.stdin.close()
     if proc.wait() != 0:
         raise SystemExit(f"ffmpeg hata verdi: {out_path}")
+    wav.unlink(missing_ok=True)
     print(f"✓ {out_path}  ({total:.1f} sn)")
 
 

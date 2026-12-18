@@ -667,6 +667,367 @@
    ]
   },
   {
+   "id": "08-maas-yatinca",
+   "baslik": "Maaş yatınca ilk 1 saatte bunu yap 💸 #shorts #maaş",
+   "aciklama": "Maaş günü yapılan 3 küçük hamle, ay sonunda cebinde para kalmasını sağlar.\n\nMaaşın ayın kaçında yatıyor? Yorumla 👇\n\n#maaş #bütçe #birikim #para #tasarruf #kişiselfinans",
+   "etiketler": [
+    "maaş",
+    "maaş günü",
+    "bütçe",
+    "birikim",
+    "para yönetimi",
+    "tasarruf",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Maaş yatınca **ilk 1 saatte** bunu yap",
+       "boyut": 108,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 6.6,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**Birikimi hemen ayır**, ay sonunu bekleme",
+       "gecikme": 0.2
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Faturalara **otomatik ödeme** talimatı ver",
+       "gecikme": 2.2
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Kalanı **4 haftaya böl**, haftalık harca",
+       "gecikme": 4.2
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Ay sonu değil, **ay başı** biriktir",
+       "boyut": 92,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Kalan para değil, ayrılan para birikir",
+       "boyut": 52,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-asgari-odeme",
+   "baslik": "Kredi kartında asgari ödeme tuzağı 💳 #shorts #kredikartı",
+   "aciklama": "Kredi kartında sadece asgari tutarı ödersen kalan borca faiz işler ve borç aylarca uzar. Borcu küçültmenin yolu.\n\nKartını her ay tam ödüyor musun? Yorumla 👇\n\n#kredikartı #borç #faiz #para #bütçe",
+   "etiketler": [
+    "kredi kartı",
+    "asgari ödeme",
+    "borç",
+    "faiz",
+    "bütçe",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.6,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Kredi kartında **asgari ödeme** yapıyorsan dur",
+       "boyut": 98,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 4.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Kalan borca **faiz işler**",
+       "boyut": 96,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Borç küçülmez, aylarca uzar",
+       "boyut": 56,
+       "gecikme": 0.8,
+       "renk": [
+        255,
+        255,
+        255
+       ]
+      }
+     ]
+    },
+    {
+     "sure": 5.8,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "NE YAPMALI?"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Mümkünse **borcun tamamını** öde",
+       "gecikme": 0.4
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Olmuyorsa asgariden **fazlasını** öde",
+       "gecikme": 1.9
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Borç bitene kadar **kartla harcama**",
+       "gecikme": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10-gunde-50-tl",
+   "baslik": "Günde 50 TL biriktirsen 1 yılda ne olur? 🐷 #shorts #birikim",
+   "aciklama": "Günde sadece 50 TL kenara koyarsan 1 yılın sonunda ne kadar birikir? Basit hesap.\n\nSen günde ne kadar ayırabilirsin? Yorumla 👇\n\n#birikim #para #tasarruf #bütçe #kumbara",
+   "etiketler": [
+    "birikim",
+    "para biriktirme",
+    "tasarruf",
+    "bütçe",
+    "kumbara",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Günde **50 TL** biriktirsen 1 yılda ne olur?",
+       "boyut": 104,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 5.6,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "1 haftada: **350 TL**",
+       "gecikme": 0.2
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "1 ayda: **1.500 TL**",
+       "gecikme": 1.6
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "1 yılda: **18.250 TL**",
+       "gecikme": 3.0
+      }
+     ]
+    },
+    {
+     "sure": 3.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Zor gelirse **günde 20 TL** ile başla",
+       "boyut": 90,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "1 yılda yine **7.300 TL** eder",
+       "boyut": 54,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-52-hafta",
+   "baslik": "52 hafta birikim yöntemi: yılda 13.780 TL 📅 #shorts #birikim",
+   "aciklama": "Her hafta bir öncekinden 10 TL fazla biriktir: 1. hafta 10 TL, 2. hafta 20 TL... 52. hafta 520 TL. Yılın sonunda toplam 13.780 TL.\n\nBaşlıyor musun? Yorumla 👇\n\n#birikim #52hafta #para #tasarruf #challenge",
+   "etiketler": [
+    "52 hafta birikim",
+    "birikim challenge",
+    "para biriktirme",
+    "tasarruf",
+    "birikim",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Fark etmeden **13.780 TL** biriktir",
+       "boyut": 106,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 5.8,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "52 HAFTA YÖNTEMİ"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "1. hafta: **10 TL**",
+       "gecikme": 0.4
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "2. hafta: **20 TL**",
+       "gecikme": 1.4
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Her hafta **+10 TL** ekle",
+       "gecikme": 2.4
+      },
+      {
+       "tip": "adim",
+       "no": 4,
+       "metin": "52. hafta: **520 TL**",
+       "gecikme": 3.6
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Yıl sonunda toplam **13.780 TL**",
+       "boyut": 96,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Başta fark etmezsin bile",
+       "boyut": 52,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "09-indirim-tuzagi",
+   "baslik": "İndirimde para kazanmıyorsun, harcıyorsun 🏷️ #shorts #indirim",
+   "aciklama": "1.000 TL'lik ürün 500 TL'ye düşünce 500 TL kazanmazsın, 500 TL harcarsın. İndirim tuzağına düşmemek için tek soru.\n\nEn son indirimde ne aldın? Yorumla 👇\n\n#indirim #alışveriş #tasarruf #para #bütçe",
+   "etiketler": [
+    "indirim",
+    "alışveriş",
+    "tasarruf",
+    "indirim tuzağı",
+    "bütçe",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.6,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "İndirimde **para kazanmıyorsun**",
+       "boyut": 110,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 4.6,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "ÖRNEK"
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Ürün **1.000 TL**'den **500 TL**'ye düştü",
+       "gecikme": 0.4
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "\"500 TL kazandım\" **YANLIŞ**",
+       "gecikme": 1.8
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Doğrusu: **500 TL harcadın**",
+       "gecikme": 3.0
+      }
+     ]
+    },
+    {
+     "sure": 3.8,
+     "ogeler": [
+      {
+       "tip": "etiket",
+       "metin": "ALMADAN ÖNCE SOR"
+      },
+      {
+       "tip": "baslik",
+       "metin": "İndirim olmasa **yine alır mıydım?**",
+       "boyut": 88,
+       "gecikme": 0.4
+      },
+      {
+       "tip": "metin",
+       "metin": "Cevap hayırsa, sepete ekleme",
+       "boyut": 52,
+       "gecikme": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "05-bekleme-modu",
    "baslik": "Kapalı cihazlar bile elektrik yakıyor 🔌 #shorts #fatura",
    "aciklama": "Televizyon, modem, şarj aleti... Prizde takılı kalan cihazlar bekleme modunda da elektrik çeker. Faturanı düşürmenin en kolay yolu.\n\nEvinde prizde unutulan ne var? Yorumla 👇\n\n#elektrik #fatura #tasarruf #enerjitasarrufu #para",
