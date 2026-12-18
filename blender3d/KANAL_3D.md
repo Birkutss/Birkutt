@@ -231,6 +231,8 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | Can you name this song? 🎵 | Hint: it's over 200 years old 🎼 Name the song 👇 |
 | Will the big jelly fit? 😳 | Be honest: did you think it would fit? 👇 Yes or No |
 
+**Durum (18 Ara):** Top Piyano dahil o ana kadarki tüm kanal yorumları kullanıcı tarafından sabitlendi. Sonraki videolarda yükleme raporu hatırlatır.
+
 ## Yayın günlüğü
 
 | Tarih | Video | Link | Durum |
