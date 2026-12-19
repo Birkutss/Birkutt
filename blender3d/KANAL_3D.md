@@ -195,6 +195,22 @@ sikloid, sığ yay). Yuvarlanan küre v = √(10/7·g·düşüş). Kırmızı (d
 Sıfırlama: kaybolup belirme (D5 karşılaştırması). Format: hangisi_kazanir (#4).
 Montaj: `--yazi-y 0.06 --yazi "WHICH RAMP\nWINS?"`.
 
+## Video 14: Bardak Merdiveni (`videolar/3d-14-bardak-melodi.mp4`)
+
+Kod: `blender3d/bardak_melodi.py`. Basamaklı sütunlarda 6 su bardağı (C D E F G A), parlayan top
+parabolik sekmelerle bardaktan bardağa zıplar, her vuruşta su parlar ve halka dalga yayılır.
+Melodi: Twinkle Twinkle (VURUŞ 0,5 sn), son nota 7,15 sn (%89). Sıfırlama görünmez: melodi C
+bardağında bitip C bardağında başlar. Ses: `montaj.py` "cam" tınısı. Format: sarkiyi_bil (#5).
+Montaj: `--yazi-y 0.06 --yazi "CAN YOU NAME\nTHIS SONG?"`. Cevap 24 saat sonra: Twinkle Twinkle
+Little Star ("Ah! vous dirai-je, maman", 1761).
+
+## Video 15: Yıldız Delik (`videolar/3d-15-yildiz-delik.mp4`)
+
+Kod: `blender3d/yildiz_delik.py`. Yıldız delikli plaka, altında parlak kenarlı kase. Kırmızı küp
+(1,20 sn) ve mavi silindir (3,52 sn) "bonk" ile sekip düşer; altın yıldız yavaşlayarak dönüp tam
+hizalanır, 6,85 sn'de (%86) geçer, kıvılcım patlar, 7,32 sn'de kaseye düşer. Ses: bonk, bonk,
+fırlat, zip, final. Format: sigacak_mi (#3). Montaj: `--yazi-y 0.06 --yazi "WILL ANY OF\nTHEM FIT?"`.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
@@ -205,6 +221,8 @@ Montaj: `--yazi-y 0.06 --yazi "WHICH RAMP\nWINS?"`.
 10. ~~Zig-zag kule yarışı~~ (Video 11)
 11. ~~Müzik kutusu~~ (Video 12)
 12. ~~Brakistokron eğri rampa yarışı~~ (Video 13)
+13. ~~Su bardağı merdiveni melodisi~~ (Video 14)
+14. ~~Yıldız delik: üç şekil, bir geçiş~~ (Video 15)
 6. ~~İç içe dönen halkalar, sarkaç dalgası~~ (Video 6)
 7. ~~Halka atma: iki ıska, bir isabet~~ (Video 7)
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur
