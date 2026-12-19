@@ -12,6 +12,9 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 | Görüntülemelerin yalnız **%29–37'si "engaged"** (kaydırılmadan izlenen) | Boşluk 15.268/40.836, Şarkı 760/2.613, Dalga 291/1.106 | İlk 0,5 sn belirleyici: ilk karede hareket + ekranda soru. |
 | Trafik **%96 Shorts akışı**, %2,2 arama | Shorts 43.116, YT arama 983 | Başlık önce akışta merak, sonra arama kelimesi (ör. "marble race", "name the song"). |
 | **Abone dönüşümü çok düşük** | Boşluk: 40.836 izlenmede 12 abone (%0,03) | Marka hatırlanırlığı: videoda `@pixeldrop.3d` imzası, numaralı seri adı, sabitlenmiş yorum. |
+| Dağılım **ikili**: bir video ya ilk gün 20–40 bin alıyor ya 1–7 binde kalıyor | 19 Ara: 10 Short'un 3'ü 26–41 bin, 7'si 0,9–11,5 bin. Patlayan videolar izlenmelerinin %95+'ını ilk 24 saatte, %96 Shorts akışından alıyor; sonra durur. | Sonucu ilk saatlerdeki engaged oranı belirliyor. Her videoya en güçlü açılış; zayıf video için "yeniden yükleme" yok (tekrarlayan içerik riski), bir sonraki videoyu güçlendiririz. |
+| **Engaged oranı patlayanlarda daha yüksek** | Boşluk %37,7, Bilye %36,2, Halka %35,9 vs Jöle %30,6, Dalga %26,8 (10–16 Ara, Analytics) | İlk saniye kuralı sıkılaştırıldı (bölüm 3, kural 7). |
+| **Aynı formatın arka arkaya tekrarı** düşük | Bilye (yarış) 26,8 bin; sonra Huni (yarış) 3,8 bin, Zig-Zag (yarış) 1,1 bin/6 sa | Aynı format art arda 2 günden fazla çıkmaz; formatlar dönüşümlü (yarış → şarkı → sığacak mı → hipnotik). |
 | Ses seviyesi videodan videoya **5 dB** oynuyordu | Ölçüm: Piyano -18,4, Zig-Zag -13,1, Boşluk -18,6 LUFS | Tüm videolar -14 LUFS'ye sabitlenir (YouTube hedefi). |
 
 ## 2. Görüntü standardı
@@ -37,6 +40,9 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
    döngünün %89–90'ında tek karede ~%12 düşüyor: tam toplar kaybolup sahne "bitti" dediği an.
    Mümkünse sıfırlamayı sürekli bir hareketin içine göm (müzik kutusunda silindir hiç durmaz,
    yalnızca döner; yeni turun ilk hareketi sonuç parlaması sönmeden başlasın). "Kaybol-belir" son çare.
+7. **İlk hareket ≤0,3 sn (19 Ara):** ilk kare durağan olmamalı. Kapı/başlangıç beklemesi olan sahnelerde
+   `montaj.py --baslangic N` ile döngü, hareketin başlamasına ≤0,3 sn kalacak kareye kaydırılır
+   (Eğri Rampa: kapı 0,45 sn'de açılıyordu, `--baslangic 10` ile ilk 0,15 sn'ye çekildi).
 
 ## 4. Ses standardı (montaj.py, otomatik)
 
@@ -82,3 +88,5 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 | D3 | -14 LUFS + yankı | Beğeni oranı ve engaged view oranı | Ortalama izlenme yüzdesi |
 | D4 | Öğleden sonra yayını 16:47 → **20:47 TSİ** (18 Ara'dan itibaren) | Yayından 24 saat sonraki izlenme (16:47 slotunun medyanı ~4,8 bin; 02:47 slotu ~19 bin) | Beğeni oranı |
 | D5 | Görünmez sıfırlama (Müzik Kutusu: kesintisiz dönen silindir) vs kaybol-belir (Eğri Yarış) | %88–92 aralığındaki tek karelik düşüş | Ortalama izlenme yüzdesi |
+| D6 | İlk hareket ≤0,3 sn (Eğri Rampa `--baslangic 10`) | Engaged view oranı (hedef ≥ %36) | Ortalama izlenme yüzdesi |
+| D7 | Format dönüşümü: aynı format art arda en fazla 2 video | Yayından 24 sa sonraki izlenme | Yorum sayısı |
