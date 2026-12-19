@@ -88,6 +88,27 @@ def kutu_sesi(frek, sure=2.2):
     return s * np.minimum(t / 0.0015, 1.0)
 
 
+def cam_sesi(frek, sure=2.4):
+    """Bardak kenarına vurulan top: saf, uzun çınlama; hafif uyumsuz üst kısmiler (cam), yumuşak tık."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    titre = 1 + 0.004 * np.sin(2 * np.pi * 5.5 * t)
+    s = (np.sin(2 * np.pi * frek * titre * t) * np.exp(-t / 1.1)
+         + 0.28 * np.sin(2 * np.pi * frek * 2.76 * t) * np.exp(-t / 0.4)
+         + 0.12 * np.sin(2 * np.pi * frek * 5.4 * t) * np.exp(-t / 0.12))
+    return s * np.minimum(t / 0.002, 1.0)
+
+
+def bonk(sure=0.45):
+    """Bloğun duvara çarpması: alçak, boğuk tok + kısa gürültü."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    f = 95 * np.exp(-t / 0.12) + 55
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.09)
+    g = np.random.default_rng(3).standard_normal(n) * np.exp(-t / 0.012) * 0.5
+    return s + g
+
+
 def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -124,6 +145,10 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
                 ekle(tok(0.25), o["kare"], 0.18)
             elif o["tur"] == "kutu":
                 ekle(kutu_sesi(o["nota"], 1.2 + o.get("uzunluk", 0.5)), o["kare"], 0.42)
+            elif o["tur"] == "cam":
+                ekle(cam_sesi(o["nota"], 1.4 + o.get("uzunluk", 0.5)), o["kare"], 0.42)
+            elif o["tur"] == "bonk":
+                ekle(bonk(), o["kare"], 0.6)
             elif o["tur"] == "jole":
                 ekle(boing(o["nota"]), o["kare"], 0.55)
             elif o["tur"] == "sikis":
