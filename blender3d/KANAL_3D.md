@@ -211,6 +211,20 @@ Kod: `blender3d/yildiz_delik.py`. Yıldız delikli plaka, altında parlak kenarl
 hizalanır, 6,85 sn'de (%86) geçer, kıvılcım patlar, 7,32 sn'de kaseye düşer. Ses: bonk, bonk,
 fırlat, zip, final. Format: sigacak_mi (#3). Montaj: `--yazi-y 0.06 --yazi "WILL ANY OF\nTHEM FIT?"`.
 
+## Video 16: Plinko Yarışı (`videolar/3d-16-plinko-yaris.mp4`)
+
+Kod: `blender3d/plinko_sim.py` (deterministik 2B çivi simülasyonu) + `blender3d/plinko_yaris.py`.
+Dört renkli top, dört şerit, 10 sıra çivi. Kapılar 0,35 sn'de tahtaya geri çekilir; çiviler topun
+renginde parlar ve her vuruş pentatonik "tik" çalar. Liderlik Mavi → Yeşil → Sarı → Mavi değişir;
+Mavi 6,45 sn'de (%81) kazanır, sıralama rakamları şeritlerin tepesinde belirir. Format: hangisi_kazanir #5.
+Ses tepesi ilk montajda -0,1 dBFS çıktı, alimiter ile -1,3 dBFS'e çekildi (-14,4 LUFS).
+
+## Video 17: Halka Ksilofon (`videolar/3d-17-halka-ksilofon.mp4`)
+
+Kod: `blender3d/halka_ksilofon.py`. 26 çubuklu halka ksilofon; top 8 sn'de tam bir tur atıp
+"In the Hall of the Mountain King" (Grieg, 1875) temasını çalar. Çubuklar vuruşta eğilip parlar,
+merkez küre notanın renginde nabız atar. Son nota 6,68 sn (%84). Format: sarkiyi_bil #6.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
@@ -223,6 +237,8 @@ fırlat, zip, final. Format: sigacak_mi (#3). Montaj: `--yazi-y 0.06 --yazi "WIL
 12. ~~Brakistokron eğri rampa yarışı~~ (Video 13)
 13. ~~Su bardağı merdiveni melodisi~~ (Video 14)
 14. ~~Yıldız delik: üç şekil, bir geçiş~~ (Video 15)
+15. ~~Plinko çivi tahtası yarışı~~ (Video 16)
+16. ~~Halka ksilofon melodisi~~ (Video 17)
 6. ~~İç içe dönen halkalar, sarkaç dalgası~~ (Video 6)
 7. ~~Halka atma: iki ıska, bir isabet~~ (Video 7)
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur

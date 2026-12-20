@@ -411,6 +411,83 @@
       }
     },
     {
+      "dosya": "videolar/3d-16-plinko-yaris.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "Which color makes it down first? Pick before it starts 🏁 Which one wins? #5 #satisfying #shorts",
+      "aciklama": "Four balls, four lanes, ten rows of pegs. Every bounce can flip the lead. 🏁 Pick your color before they drop!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #plinko #marblerace #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "which one wins",
+        "marble race",
+        "plinko",
+        "color race",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "The lead changes 3 times 👀 Which color did you pick? 🔴🟡🔵🟢",
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Warna mana yang sampai duluan? Pilih sebelum mulai 🏁 #satisfying #shorts",
+          "description": "Empat bola, empat jalur, sepuluh baris paku. Setiap pantulan bisa membalik posisi. 🏁 Pilih warnamu!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Qual cor chega primeiro? Escolha antes de começar 🏁 #satisfying #shorts",
+          "description": "Quatro bolas, quatro pistas, dez fileiras de pinos. Cada quique pode virar a liderança. 🏁 Escolha sua cor!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Qué color llega primero? Elige antes de que empiece 🏁 #satisfying #shorts",
+          "description": "Cuatro bolas, cuatro carriles, diez filas de clavos. Cada rebote puede cambiar al líder. 🏁 ¡Elige tu color!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Màu nào xuống đích trước? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
+          "description": "Bốn quả bóng, bốn làn, mười hàng đinh. Mỗi cú nảy có thể đổi người dẫn đầu. 🏁 Chọn màu của bạn!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
+    },
+    {
+      "dosya": "videolar/3d-17-halka-ksilofon.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "A ball plays a famous tune on a ring xylophone 🎵 Name the song #6 #satisfying #shorts",
+      "aciklama": "A glowing ball runs one lap around a ring of 26 xylophone bars, one note per bar. 🎶 Can you name the tune before it loops?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #xylophone #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "name the song",
+        "guess the song",
+        "xylophone",
+        "marble music",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: it's over 140 years old and sneaks up on you like a troll 👹 Name it 👇",
+      "cevap": "In the Hall of the Mountain King (Edvard Grieg, Peer Gynt, 1875)",
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bola memainkan lagu terkenal di xilofon cincin 🎵 #satisfying #shorts",
+          "description": "Bola bercahaya berputar satu putaran di cincin 26 bilah xilofon, satu nada per bilah. 🎶 Tebak lagunya sebelum berulang!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Uma bola toca uma música famosa num xilofone em anel 🎵 #satisfying #shorts",
+          "description": "Uma bola brilhante dá uma volta num anel de 26 teclas de xilofone, uma nota por tecla. 🎶 Adivinhe a música antes de recomeçar!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "Una bola toca una canción famosa en un xilófono en anillo 🎵 #satisfying #shorts",
+          "description": "Una bola brillante da una vuelta a un anillo de 26 láminas de xilófono, una nota por lámina. 🎶 ¡Adivina la canción antes de que se repita!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Quả bóng chơi giai điệu nổi tiếng trên đàn xylophone vòng 🎵 #satisfying #shorts",
+          "description": "Quả bóng phát sáng chạy một vòng quanh 26 phím xylophone, mỗi phím một nốt. 🎶 Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
+    },
+    {
       "dosya": "videolar/3d-06-halkalar.mp4",
       "format": "hipnotik",
       "baslik": "Wait for all 12 rings to line up 🌀 #satisfying #shorts",
