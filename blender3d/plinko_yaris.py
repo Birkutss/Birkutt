@@ -23,6 +23,9 @@ import sys
 import bpy
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gpu_ayar  # noqa: E402
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import plinko_sim as ps  # noqa: E402
 from zigzag_yaris import fc_doldur, kutu, malzeme, malzeme_top, yumusak  # noqa: E402
 
@@ -146,7 +149,7 @@ def sahne_kur(carpan, ornek_sayi, veri):
     sc.frame_start, sc.frame_end = 1, KARE
     sc.render.fps = FPS
     sc.render.engine = "CYCLES"
-    sc.cycles.device = "CPU"
+    gpu_ayar.cihaz(sc)
     sc.cycles.samples = ornek_sayi
     sc.cycles.use_denoising = True
     sc.cycles.use_adaptive_sampling = True
@@ -350,7 +353,7 @@ def main():
     p.add_argument("--carpan", type=float, default=0.75)
     p.add_argument("--render-yok", action="store_true")
     p.add_argument("--kareler")
-    a = p.parse_args()
+    a = p.parse_args(gpu_ayar.argv())
 
     veri = hesapla()
     for i in sorted(range(4), key=lambda i: veri[i]["bitis"]):

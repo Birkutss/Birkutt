@@ -1,4 +1,4 @@
-# Pixel Drop Kalite Standardı (v2, 17 Aralık 2026)
+# Pixel Drop Kalite Standardı (v3, 20 Aralık 2026; GPU profili eklendi)
 
 Bu dosya her yeni videonun geçmesi gereken çıtadır. Üretim turu (zamanlanmış görev) bu listeyi uygular.
 Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14 Ara verisi; analiz verisi 2–3 gün geriden gelir).
@@ -19,7 +19,13 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 
 ## 2. Görüntü standardı
 
-- Render: Cycles CPU, **çarpan 0,75 (810x1440)** + lanczos ile 1080x1920, 20 örnek + OIDN gürültü giderme.
+- **v3 GPU profili (varsayılan, kullanıcının bilgisayarı, GTX 1660 Super):** `--carpan 1.0 --ornek 128`,
+  yani tam **1080x1920** render (büyütme yok) ve 128 örnek + OIDN. Cihazı `blender3d/gpu_ayar.py` seçer
+  (önce OptiX, sonra CUDA, yoksa CPU). Komut:
+  `blender --background --python blender3d/<betik>.py -- --cikti cikti/<ad> --carpan 1.0 --ornek 128`.
+  Bir karenin süresi 20 sn'yi geçerse önce `--ornek 96`'ya inilir; çarpan 1,0'ın altına inilmez.
+  Cam, su ve metal içeren sahnelerde ışık sekmeleri (`max_bounces`) 6–8'e çıkarılabilir.
+- Yedek CPU profili (bulut, GPU yoksa): Cycles CPU, **çarpan 0,75 (810x1440)** + lanczos ile 1080x1920, 20 örnek + OIDN gürültü giderme.
   0,5'e göre kenarlar belirgin şekilde daha net; süre 1,8 kat (kare başı ~15 sn, 240 kare ~1 saat).
 - **Hareket bulanıklığı açık** (`use_motion_blur`, shutter 0,5): hızlı nesneler akıcı görünür.
 - Renkler: AgX Punchy, doygun ana renkler, koyu ve sade arka plan (nesneler öne çıksın). Pastel/soluk sahne yok.

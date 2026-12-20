@@ -19,6 +19,9 @@ import os
 import sys
 
 import bpy
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gpu_ayar  # noqa: E402
 import bmesh  # noqa: E402  (bpy'den sonra yüklenmeli)
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -128,7 +131,7 @@ def sahne_kur(carpan, ornek_sayi):
     sc.frame_start, sc.frame_end = 1, KARE
     sc.render.fps = FPS
     sc.render.engine = "CYCLES"
-    sc.cycles.device = "CPU"
+    gpu_ayar.cihaz(sc)
     sc.cycles.samples = ornek_sayi
     sc.cycles.use_denoising = True
     sc.cycles.use_adaptive_sampling = True
@@ -353,7 +356,7 @@ def main():
     p.add_argument("--carpan", type=float, default=0.75)
     p.add_argument("--render-yok", action="store_true")
     p.add_argument("--kareler")
-    a = p.parse_args()
+    a = p.parse_args(gpu_ayar.argv())
 
     print(f"  küp {T_KUP:.2f}  silindir {T_SIL:.2f}  geçiş {T_GECIS:.2f} (%{100 * T_GECIS / SURE:.0f})"
           f"  kap {T_KAP:.2f} (%{100 * T_KAP / SURE:.0f})")

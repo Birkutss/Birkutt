@@ -20,6 +20,9 @@ import sys
 import bpy
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gpu_ayar  # noqa: E402
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dalga_topu import _fcurveler  # noqa: E402
 
 FPS = 30
@@ -155,7 +158,7 @@ def sahne_kur(carpan, ornek):
     sc.frame_start, sc.frame_end = 1, KARE
     sc.render.fps = FPS
     sc.render.engine = "CYCLES"
-    sc.cycles.device = "CPU"
+    gpu_ayar.cihaz(sc)
     sc.cycles.samples = ornek
     sc.cycles.use_denoising = True
     sc.cycles.use_adaptive_sampling = True
@@ -266,7 +269,7 @@ def main():
     p.add_argument("--blend")
     p.add_argument("--render-yok", action="store_true")
     p.add_argument("--kareler")
-    a = p.parse_args()
+    a = p.parse_args(gpu_ayar.argv())
 
     sc = sahne_kur(0.25 if a.onizleme else a.carpan, 8 if a.onizleme else a.ornek)
     os.makedirs(a.cikti, exist_ok=True)

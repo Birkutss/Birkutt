@@ -19,6 +19,9 @@ import sys
 
 import bpy
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gpu_ayar  # noqa: E402
+
 FPS = 30
 SURE_SN = 12
 KARE = FPS * SURE_SN  # 360 kare, son kare = ilk kare (döngü)
@@ -170,7 +173,7 @@ def sahne_kur(cozunurluk_carpani=1.0, ornek=32):
     sc.frame_end = KARE  # 361. kare = 1. kare, döngü için dahil etmiyoruz
     sc.render.fps = FPS
     sc.render.engine = "CYCLES"
-    sc.cycles.device = "CPU"
+    gpu_ayar.cihaz(sc)
     sc.cycles.samples = ornek
     sc.cycles.use_denoising = True
     sc.cycles.max_bounces = 3
@@ -277,7 +280,7 @@ def darbe_bilgisi(yol):
 
 
 def main():
-    argv = sys.argv[1:]
+    argv = gpu_ayar.argv()
     p = argparse.ArgumentParser()
     p.add_argument("--cikti", default="cikti/dalga")
     p.add_argument("--onizleme", action="store_true", help="1/4 çözünürlük, az örnek")
