@@ -259,7 +259,7 @@ def main():
     vf = f"fps={fps},scale=1080:1920:flags=lanczos,unsharp=5:5:0.6"
     if a.yazi:
         yazi_dosya = os.path.join(a.klasor, "yazi.txt").replace("\\", "/")
-        with open(yazi_dosya, "w") as f:
+        with open(yazi_dosya, "w", newline="\n") as f:  # Windows CRLF yazmasın: drawtext \r'yi satır sayar
             f.write(a.yazi.replace("\\n", "\n"))
         vf += (f",drawtext=fontfile={YAZI_FONT}:textfile={yazi_dosya}:fontsize=78:fontcolor=white"
                ":borderw=7:bordercolor=black@0.55:shadowx=0:shadowy=6:shadowcolor=black@0.35"
