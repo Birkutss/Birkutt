@@ -468,5 +468,6 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 - **Yorum cevapları:** her gün 11:37 ve 22:37 TSİ.
 - **Üretim turu:** her gün; stok 4'ün altındaysa yeni sahne yazılır, render edilir, kuyruğa eklenir.
 - API ile yapılamayanlar (elle): yorum sabitleme, Shorts "İlgili video" alanı.
+- **20 Ara 2026:** Ana oturum güvenilir cihazlara sınırlandığı için bu oturuma bağlı görevler ACCESS_DENIED aldı. Görevler her çalışmada yeni oturum açan sürümlerle değiştirildi: yükleme trig_0181mYrEtkWicDY2NFYHxcHE, yorum trig_01RqwqDAXivgMTmDUDYQJiGa, üretim trig_017Avr1di2w9dKFW3xfb4vyT, haftalık rapor trig_0194RsfAXn2qyWHtkcNahMaq (eskiler devre dışı). Bu görevlere Zapier bağlayıcısı claude.ai/code/routines sayfasından eklenmeli.
 
 Zapier bağlantısı (16 Ara 2026 yeniden bağlandı): YouTube connection_id 02ce1665-1ad4-812b-8ef4-338d5ecd8f10 = Pixel Drop. Bu Zapier hesabında başka kanal bağlı değil.
