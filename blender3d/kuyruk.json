@@ -390,7 +390,7 @@
       ],
       "kanal_yorumu": "Hint: you probably sang this before you could read 🌙 Name it 👇",
       "cevap": "Twinkle Twinkle Little Star (French folk tune \"Ah! vous dirai-je, maman\", 1761)",
-      "durum": "bekliyor",
+      "durum": "yayinda",
       "lokalizasyon": {
         "id": {
           "title": "Bisakah kamu tebak lagu dari gelas-gelas ini? 🎵 #satisfying #shorts",
@@ -408,7 +408,9 @@
           "title": "Bạn có đoán được bài hát của những chiếc ly này? 🎵 #satisfying #shorts",
           "description": "Quả bóng phát sáng nhảy lên cầu thang ly nước, mỗi ly một nốt. 🎶 Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
         }
-      }
+      },
+      "video_id": "EE3DoJNFCr8",
+      "tarih": "2026-12-20T19:33:26Z"
     },
     {
       "dosya": "videolar/3d-16-plinko-yaris.mp4",

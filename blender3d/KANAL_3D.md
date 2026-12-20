@@ -454,6 +454,7 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 - **19 Ara 2026 02:48 TSİ** Video 12 "Can you name the song this music box plays? 🎵": https://www.youtube.com/watch?v=YuHM1hxSHKU (Name the song + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı; cevap 19 Ara 23:48 UTC'den önce verilmez)
 - **19 Ara 2026 20:49 TSİ** Video 13 "Straight, curved or deep: which ramp wins? 🏁": https://www.youtube.com/watch?v=nFIElFabAdc (Which one wins? + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı; D6 ilk hareket ≤0,3 sn ilk test)
 - **20 Ara 2026 02:49 TSİ** Video 15 "Will any of them fit through the star hole? ⭐ Will it fit? #3": https://www.youtube.com/watch?v=UpR8TSz6I0c (Will it fit? + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı; D7 format rotasyonu)
+- **20 Ara 2026 22:33 TSİ** Video 14 "Can you name the song these glasses play? 🎵" (D8 kısa başlık): https://www.youtube.com/watch?v=EE3DoJNFCr8 (Name the song + Endless loops, id/pt/es/vi, kanal yorumu). 20:47 zamanlanmış yükleme ACCESS_DENIED ile çalışmadı, elle yüklendi.
 - **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
   https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
   listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (17 Ara vidIQ ile yüklendi).
