@@ -225,6 +225,44 @@ Kod: `blender3d/halka_ksilofon.py`. 26 çubuklu halka ksilofon; top 8 sn'de tam 
 "In the Hall of the Mountain King" (Grieg, 1875) temasını çalar. Çubuklar vuruşta eğilip parlar,
 merkez küre notanın renginde nabız atar. Son nota 6,68 sn (%84). Format: sarkiyi_bil #6.
 
+## Rapor: 20 Ara 2026 (kanal gidişatı)
+
+Kanal: 136.121 toplam izlenme, 35 abone, 13 Short + 1 uzun video. Kaynak: YouTube Data API (anlık) +
+Analytics API (13–20 Ara; 18 Ara sonrası videolar henüz Analytics'e düşmedi).
+
+| Video (yayın) | İzlenme | Engaged % | Ort. izlenme % | Beğeni | Abone |
+|---|---|---|---|---|---|
+| Boşluk (13 Ara) | 40.784 | 37,7 | 185 | 141 | 15 |
+| Şarkı (14 Ara) | 34.092 | 32,8 | 195 | 124 | 7 |
+| Bilye (15 Ara) | 26.784 | 36,4 | 179 | 122 | 2 |
+| Domino (16 Ara) | 11.669 | 36,0 | 159 | 38 | 2 |
+| Halka atma (16 Ara) | 6.919 | 37,5 | 198 | 24 | 5 |
+| Jöle (15 Ara) | 5.892 | 30,8 | 209 | 18 | 0 |
+| Huni (17 Ara) | 3.969 | 34,7 | 156 | 14 | 3 |
+| Zig-Zag (18 Ara) | 1.668 | – | – | 2 | – |
+| Dalga (14 Ara) | 1.403 | 26,9 | 88 | 5 | 1 |
+| Müzik kutusu (18 Ara) | 1.404 | – | – | 8 | – |
+| Yıldız (20 Ara, +15 sa) | 1.159 | – | – | 4 | – |
+| Piyano (17 Ara) | 1.051 | 31,5 | 127 | 9 | 0 |
+| Eğri (19 Ara, +21 sa) | 899 | – | – | 0 | – |
+
+**Bulgular**
+1. İlk 4 günün videoları 6–41 bin alırken 17 Ara'dan beri 7 videonun hepsi 0,9–4 bin bandında. Düşüş
+   saat diliminden bağımsız (02:47 ve 20:47 slotlarının ikisinde de var), dolayısıyla slot değil paketleme/içerik.
+2. Üç hit de **kısa, seri numarasız tek soru** başlığı taşıyordu ("Will the ball hit the only gap?",
+   "Can you name this song?", "Which marble wins?"). 16 Ara'dan sonra başlıklar uzadı ve "#2/#3/#4" eklendi.
+   Seri numarası yeni izleyiciye "önceki bölümleri bilmiyorsun" sinyali verebilir → D8 deneyi.
+3. Engaged oranı videolar arasında benzer (%31–38): ilk saniye sorunu yok. Fark **ortalama izlenme
+   yüzdesinde**: hitler %179–195, zayıflar %88–159. Tekrar izleme (döngü merakı) dağıtımı belirliyor.
+4. Kavram olarak en güçlüler: "tek boşluğa isabet" (Boşluk) ve şarkı tahmini (Şarkı, Domino).
+   Eğri Rampa (fizik bilgisi isteyen yarış) 0 beğeni: soyut kavram akışta tutmuyor.
+
+**Alınan aksiyonlar**
+- Bekleyen 3 videonun başlığı hit kalıbına çekildi (kısa soru, seri no yok): D8.
+- GPU kalite profili v3 (1080x1920 yerel, 128 örnek), bilgisayardaki oturum üretiyor.
+- Video 18 (halka geçiş) Boşluk'un devamı gibi paketlenecek: "tek boşluk/isabet" kavramı.
+- Sonraki sahne önceliği: Boşluk ve Şarkı kavramlarının yeni sahneli devamları; soyut fizik yarışları ertelendi.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)

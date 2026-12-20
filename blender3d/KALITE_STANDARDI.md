@@ -95,4 +95,5 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 | D4 | Öğleden sonra yayını 16:47 → **20:47 TSİ** (18 Ara'dan itibaren) | Yayından 24 saat sonraki izlenme (16:47 slotunun medyanı ~4,8 bin; 02:47 slotu ~19 bin) | Beğeni oranı |
 | D5 | Görünmez sıfırlama (Müzik Kutusu: kesintisiz dönen silindir) vs kaybol-belir (Eğri Yarış) | %88–92 aralığındaki tek karelik düşüş | Ortalama izlenme yüzdesi |
 | D6 | İlk hareket ≤0,3 sn (Eğri Rampa `--baslangic 10`) | Engaged view oranı (hedef ≥ %36) | Ortalama izlenme yüzdesi |
+| D8 | Kısa başlık, seri numarası yok (20 Ara'dan itibaren; 3 hit de seri numarasız, ≤50 karakter soruydu) | Yayından 24 sa sonraki izlenme (seri numaralı 6 videonun medyanı ~1,2 bin) | Engaged view oranı |
 | D7 | Format dönüşümü: aynı format art arda en fazla 2 video | Yayından 24 sa sonraki izlenme | Yorum sayısı |
