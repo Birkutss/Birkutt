@@ -225,6 +225,17 @@ Kod: `blender3d/halka_ksilofon.py`. 26 çubuklu halka ksilofon; top 8 sn'de tam 
 "In the Hall of the Mountain King" (Grieg, 1875) temasını çalar. Çubuklar vuruşta eğilip parlar,
 merkez küre notanın renginde nabız atar. Son nota 6,68 sn (%84). Format: sarkiyi_bil #6.
 
+## Video 18: Halka Geçiş (`videolar/3d-18-halka-gecis.mp4`)
+
+Kod: `blender3d/halka_gecis.py`. Ortak mil üzerinde beş renkli disk, farklı hız ve yönde döner (8 sn'de
+2, 3, 2, 2, 1 tur); her birinde tek bir yay biçimli yarık. Top diske çarpıp seker, yarık altına gelince
+iner; ikinci disk tam zamanında hizalanır, top durmadan geçer. Altta kepenk cırcır sesiyle adım adım
+kapanır; son disk çok yavaş döner, top 6,35 sn'de düşer, kepenkten 0,40 açıklıkla geçer (top çapı 0,30),
+kepenk 7,00 sn'de (%88) arkasından çarparak kapanır, top 7,10 sn'de (%89) kaba düşer. Sıfırlama:
+kepenk geri açılır, top kapta küçülür, yenisi tepede belirip düşer. Ses: disk başına pentatonik nota,
+cırcır tıkları, çarpma (bonk), final. Format: sigacak_mi #4. İlk GPU renderı (v3 profili, OptiX,
+GTX 1660 Super): `--carpan 1.0 --ornek 96` (128 örnekte kare ~27 sn sürdü, kural gereği 96).
+Montaj: `--yazi-y 0.06 --yazi "WILL IT MAKE IT?"` (tek satır: iki satırda yeni top yazının altında kalıyordu).
 ## Rapor: 20 Ara 2026 (kanal gidişatı)
 
 Kanal: 136.121 toplam izlenme, 35 abone, 13 Short + 1 uzun video. Kaynak: YouTube Data API (anlık) +
@@ -280,7 +291,7 @@ Analytics API (13–20 Ara; 18 Ara sonrası videolar henüz Analytics'e düşmed
 6. ~~İç içe dönen halkalar, sarkaç dalgası~~ (Video 6)
 7. ~~Halka atma: iki ıska, bir isabet~~ (Video 7)
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur
-5. Dönen halkaların içinden geçen top (zamanlama bulmacası)
+5. ~~Dönen halkaların içinden geçen top (zamanlama bulmacası)~~ (Video 18)
 
 **Dikkat (YouTube politikası):** Aynı sahneyi sadece renk değiştirip seri basmak "tekrarlayan içerik"
 sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı.

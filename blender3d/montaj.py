@@ -17,7 +17,9 @@ import wave
 import numpy as np
 
 SR = 48000
-YAZI_FONT = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
+# PIXELDROP_FONT ile değiştirilebilir (Windows: göreli yol ver, ör. cikti/font/InterDisplay-Bold.otf;
+# ffmpeg süzgecinde "C:" iki noktası kaçış ister)
+YAZI_FONT = os.environ.get("PIXELDROP_FONT", "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf")
 
 
 def zarf(n, atak, sonum):
@@ -207,15 +209,20 @@ def yanki(x, sure=1.4, islak=0.22):
 def seviyele(stereo, hedef_lufs=-14.0, tavan=0.89):
     """YouTube hedefi -14 LUFS: tüm videolar aynı seste. Ölçüm ffmpeg ebur128 ile; tepe yumuşak sınırlanır."""
     import tempfile
-    with tempfile.NamedTemporaryFile(suffix=".wav") as f:
+    # Windows açık NamedTemporaryFile'ı ikinci kez açamaz: dosyayı kapatıp sonra sil
+    fd, ad = tempfile.mkstemp(suffix=".wav")
+    os.close(fd)
+    try:
         pcm = (np.clip(stereo / max(1e-9, np.max(np.abs(stereo))) * 0.5, -1, 1) * 32767).astype(np.int16)
-        with wave.open(f.name, "wb") as w:
+        with wave.open(ad, "wb") as w:
             w.setnchannels(2)
             w.setsampwidth(2)
             w.setframerate(SR)
             w.writeframes(pcm.tobytes())
-        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f.name, "-af", "ebur128", "-f", "null", "-"],
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", ad, "-af", "ebur128", "-f", "null", "-"],
                            capture_output=True, text=True)
+    finally:
+        os.remove(ad)
     olcum = [l for l in r.stderr.splitlines() if l.strip().startswith("I:")]
     lufs = float(olcum[-1].split()[1])
     kazanc = 10 ** ((hedef_lufs - lufs) / 20) * 0.5 / max(1e-9, np.max(np.abs(stereo)))
@@ -246,11 +253,12 @@ def main():
     liste = os.path.join(a.klasor, "kareler.txt")
     with open(liste, "w") as f:
         for k in kareler:
-            f.write(f"file '{os.path.abspath(os.path.join(a.klasor, k))}'\nduration {1 / fps}\n")
+            yol = os.path.abspath(os.path.join(a.klasor, k)).replace("\\", "/")
+            f.write(f"file '{yol}'\nduration {1 / fps}\n")
     os.makedirs(os.path.dirname(a.video) or ".", exist_ok=True)
     vf = f"fps={fps},scale=1080:1920:flags=lanczos,unsharp=5:5:0.6"
     if a.yazi:
-        yazi_dosya = os.path.join(a.klasor, "yazi.txt")
+        yazi_dosya = os.path.join(a.klasor, "yazi.txt").replace("\\", "/")
         with open(yazi_dosya, "w") as f:
             f.write(a.yazi.replace("\\n", "\n"))
         vf += (f",drawtext=fontfile={YAZI_FONT}:textfile={yazi_dosya}:fontsize=78:fontcolor=white"
