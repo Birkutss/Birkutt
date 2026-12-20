@@ -109,6 +109,14 @@ def bonk(sure=0.45):
     return s + g
 
 
+def tik_sesi(frek, sure=0.3):
+    """Çiviye çarpma: kısa, parlak tıngırtı (kalimba benzeri)."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    s = np.sin(2 * np.pi * frek * t) + 0.3 * np.sin(2 * np.pi * frek * 3.01 * t) * np.exp(-t / 0.02)
+    return s * zarf(n, 0.0015, 0.07)
+
+
 def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -147,6 +155,8 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
                 ekle(kutu_sesi(o["nota"], 1.2 + o.get("uzunluk", 0.5)), o["kare"], 0.42)
             elif o["tur"] == "cam":
                 ekle(cam_sesi(o["nota"], 1.4 + o.get("uzunluk", 0.5)), o["kare"], 0.42)
+            elif o["tur"] == "tik":
+                ekle(tik_sesi(o["nota"]), o["kare"], 0.16 * o.get("guc", 1.0))
             elif o["tur"] == "bonk":
                 ekle(bonk(), o["kare"], 0.6)
             elif o["tur"] == "jole":
