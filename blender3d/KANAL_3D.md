@@ -263,6 +263,15 @@ bilgisayarda başka bir program GPU'yu ve 13 GB RAM'i kullandığı için kare ~
 Ses: her oturuşta `cam_tik` (montaj.py'ye eklendi); halka içe ilerledikçe perde yükselir. Montaj sonrası
 true peak +0,3 dBFS çıktı, `alimiter=limit=0.8` ile -14,2 LUFS / -1,9 dBFS.
 
+## Video 20: Domino Sarmalı (`videolar/3d-20-domino-sarmal.mp4`)
+
+Kod: `blender3d/domino_sarmal.py`. Logaritmik sarmal üzerinde 60 domino/tur, renkli ahşap dominolar içe doğru
+devrilir. Kamera sabit; dünya kökü her karede ölçeklenip döner (tur başına 0,72 ölçek), böylece sarmal kendine
+benzer ve 12 sn'de (360 kare) dikişsiz döner (dikiş farkı normal kare adımıyla aynı). DOF devrilme cephesine
+odaklı, merkezdeki moiré bulanık. Ses: her devrilmede pentatonik ahşap tıkı (`montaj.py` `ahsap` olayı).
+Render: CPU, `--carpan 0.75 --ornek 20`, 3 × 120 kare (~4 saat). Ses: alimiter + 2 dB ile -14,2 LUFS,
+tepe -2,4 dBFS. Format: hipnotik (sorusuz, imzalı). Fikir 20.
+
 ## Rapor: 20 Ara 2026 (kanal gidişatı)
 
 Kanal: 136.121 toplam izlenme, 35 abone, 13 Short + 1 uzun video. Kaynak: YouTube Data API (anlık) +
@@ -427,7 +436,7 @@ sayılır. Hit olan bir fikrin anlamlı varyantı (sayı, malzeme, geometri, kam
 17. ~~**Hiç dolmayan delik (Boşluk serisi #2):** 200 renkli cam bilye bir petek tahtasına yağar, her bilye bir hücreye oturur; merkezdeki son hücre hep boş kalır, kamera o boşluktan aşağı düşer ve döngü yeniden başlar. Başlık: "200 Marbles, One Hole That Never Fills 🕳️".~~ (Video 19)
 18. **Bir kat eksik kule:** şeker renkli küpler spiral çizerek kule örer, tepe tamamlanacakken kule tabandan sonsuz yukarı kayar; kule hiç bitmez. Başlık: "This Tower Is Always One Block Short 🧱".
 19. **Parçalan-birleş cam küreler (ASMR):** cam küreler petek zemine düşüp üçgen parçalara ayrılır, parçalar ters akışla geri birleşip yeniden yükselir; her çarpma tek cam tıkı. Başlık: "Glass Spheres Shatter, Then Rebuild Themselves 💎".
-20. **Sonsuz domino sarmalı (ahşap tıkı):** cilalı ahşap dominolar içe doğru sarmal devrilir, merkezde kamera içeri dalar, yeni sarmal dışarıdan başlar. Başlık: "The Domino Spiral That Never Ends 🌀".
+20. ~~**Sonsuz domino sarmalı (ahşap tıkı):** cilalı ahşap dominolar içe doğru sarmal devrilir, merkezde kamera içeri dalar, yeni sarmal dışarıdan başlar. Başlık: "The Domino Spiral That Never Ends 🌀".~~ (Video 20, 21 Ara)
 21. **Bayrak bilye yarışı (D10):** ID, US, IN, PH, BR bayraklı 5 bilye, Plinko+rampa pisti; kazanan çizgiyi geçtiği karede yeni yarış başlar. Başlık: "5 Countries, 1 Marble Race 🏁 Which Flag Wins?".
 
 ## Paylaşım saati
