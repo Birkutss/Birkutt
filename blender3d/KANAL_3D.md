@@ -274,6 +274,56 @@ Analytics API (13–20 Ara; 18 Ara sonrası videolar henüz Analytics'e düşmed
 - Video 18 (halka geçiş) Boşluk'un devamı gibi paketlenecek: "tek boşluk/isabet" kavramı.
 - Sonraki sahne önceliği: Boşluk ve Şarkı kavramlarının yeni sahneli devamları; soyut fizik yarışları ertelendi.
 
+## Rapor: 21 Ara 2026 (izlenmeler ~1 bin bandında: niş kıyaslaması ve plan)
+
+**Durum.** Toplam 137.710 izlenme, 35 abone. Günlük izlenme 13–17 Ara 24–40 bin iken 18 Ara'dan beri ~2–3 bin.
+17 Ara sonrası her video 0,9–1,7 bin; trafik %96 Shorts akışı (arama %2). Yani akış videoları ilk test grubundan
+sonra büyütmüyor.
+
+**Kendi verimiz (10–21 Ara, Analytics).**
+
+| Video | İzlenme | Ort. izlenme % | Engaged % | Abone |
+|---|---|---|---|---|
+| Boşluk Topu (sorusuz döngü) | 40.774 | 185 | 37,7 | 15 |
+| Spiral Merdiven (şarkı) | 34.055 | 194 | 32,7 | 7 |
+| Bilye Yarışı | 26.804 | 178 | 36,4 | 2 |
+| Domino Melodi | 11.553 | 159 | 35,9 | 2 |
+| Zig-Zag Yarışı | 1.157 | 147 | 35,0 | 0 |
+| Müzik Kutusu (şarkı) | 1.092 | 150 | 35,6 | 0 |
+| Top Piyano (şarkı) | 1.037 | 130 | 31,4 | 0 |
+
+- Engaged oranı hitlerde ve düşüklerde aynı (%31–38): sorun ilk saniye değil.
+- Fark tekrar izlemede: hitlerin ort. izlenme yüzdesi %178–194, düşüklerin %130–150.
+- Sebep sonuç anı: döngünün %87–90'ında izlenme oranı Boşluk'ta 1,72→1,22 (−%29), Zig-Zag yarışında 1,31→0,67 (−%49).
+  Soru çözülünce izleyici kaydırıyor ve tekrar izlemiyor; akış da tekrar izlemeyi ödüllendiriyor.
+
+**Niş kıyaslaması (son 30 gün, 48 Short, YouTube arama + istatistik).**
+
+| Tür | Örnek | İzlenme |
+|---|---|---|
+| Sorusuz yoğun döngü, "son boşluk kapanmıyor" | Oddlume: 80 tuğla / 120 tuğla / 81 nokta / "Smaller or Deeper?" | 1,9 M / 5,2 M / 2,2 M / 40,8 M |
+| Sonsuz domino/top döngüsü | Mango Lab, super boo studio, Loop Cab, Xreder | 0,7–4,1 M |
+| Parçalan-birleş toplar | Bounce Theory, Grid Loops, Marble3d | 0,25–1,7 M |
+| Renk seçmeli bilye yarışı | MarbleGoRound, Theo Arc, MotionLab | 5–54 bin |
+| Şarkı + yarış (bize en yakın) | Marble Race Tunes | 11–17 bin |
+| Ülke/marka rakipliği yarışı | Game room, Sim League, Orbit Arena | 9 bin – 0,5 M |
+
+Sonuç: soru/yarış formatının tavanı on binler, sorusuz yoğun sonsuz döngünün tavanı milyonlar. Bizim en büyük hitimiz de
+(Boşluk) bu türdendi. Kazananların ortak özellikleri: çok sayıda parça (80–432), parlak/cam/şeker malzeme, doygun renk,
+9–18 sn, görüntüyü anlatan + paradoks içeren başlık, hit fikrin varyant serisi.
+
+**Aksiyonlar (uygulandı).**
+1. KALITE_STANDARDI v4: bölüm 1'e üç bulgu, bölüm 7 başlık kuralı, bölüm 10 (format ağırlığı, sonsuz döngü, yoğunluk, malzeme, süre, ses, varyant serisi), D9–D10 deneyleri.
+2. Kuyruk yeniden sıralandı: Halka Geçiş (boşluk türü) 21 Ara 20:47, Halkalar (hipnotik) 22 Ara 02:47, Ksilofon (şarkı) 22 Ara 20:47. Halka Geçiş başlığı v4 kuralına göre güncellendi.
+3. Yeni fikirler 17–21 eklendi (Seri fikirleri).
+4. Format önceliği notu aşağıda (üretim görevi okur).
+
+**Format önceliği (21 Ara, üretim görevi bunu uygular):** 1) sorusuz yoğun sonsuz döngü (fikir 17–20, KALITE bölüm 10),
+2) sığacak mı / boşluk, 3) bayrak yarışı (D10, bir kez), 4) şarkı ve renk yarışı (haftada en fazla 2). GPU'lu PC oturumu
+açıkken yoğun sahneler orada render edilir (bulutta CPU ile yoğunluk düşük tutulur).
+
+**Ölçüm.** D9 ve D10 haftalık raporda: yayından 24 sa sonraki izlenme, ort. izlenme yüzdesi, abone/1.000 izlenme.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)
@@ -293,8 +343,16 @@ Analytics API (13–20 Ara; 18 Ara sonrası videolar henüz Analytics'e düşmed
 4. Kum gibi dökülen parçacıklar bir logoyu oluşturur
 5. ~~Dönen halkaların içinden geçen top (zamanlama bulmacası)~~ (Video 18)
 
-**Dikkat (YouTube politikası):** Aynı sahneyi sadece renk değiştirip seri basmak "tekrarlayan içerik"
-sayılabilir ve para kazanmayı kapatır. Her video yeni bir fikir/sahne olmalı.
+**Dikkat (YouTube politikası):** Aynı renderı veya yalnızca rengi değişmiş kopyayı yüklemek "tekrarlayan içerik"
+sayılır. Hit olan bir fikrin anlamlı varyantı (sayı, malzeme, geometri, kamera, ses değişir) serbesttir (KALITE_STANDARDI bölüm 10).
+
+### Yeni fikirler (21 Ara niş kıyaslaması, öncelik sırasıyla)
+
+17. **Hiç dolmayan delik (Boşluk serisi #2):** 200 renkli cam bilye bir petek tahtasına yağar, her bilye bir hücreye oturur; merkezdeki son hücre hep boş kalır, kamera o boşluktan aşağı düşer ve döngü yeniden başlar. Başlık: "200 Marbles, One Hole That Never Fills 🕳️".
+18. **Bir kat eksik kule:** şeker renkli küpler spiral çizerek kule örer, tepe tamamlanacakken kule tabandan sonsuz yukarı kayar; kule hiç bitmez. Başlık: "This Tower Is Always One Block Short 🧱".
+19. **Parçalan-birleş cam küreler (ASMR):** cam küreler petek zemine düşüp üçgen parçalara ayrılır, parçalar ters akışla geri birleşip yeniden yükselir; her çarpma tek cam tıkı. Başlık: "Glass Spheres Shatter, Then Rebuild Themselves 💎".
+20. **Sonsuz domino sarmalı (ahşap tıkı):** cilalı ahşap dominolar içe doğru sarmal devrilir, merkezde kamera içeri dalar, yeni sarmal dışarıdan başlar. Başlık: "The Domino Spiral That Never Ends 🌀".
+21. **Bayrak bilye yarışı (D10):** ID, US, IN, PH, BR bayraklı 5 bilye, Plinko+rampa pisti; kazanan çizgiyi geçtiği karede yeni yarış başlar. Başlık: "5 Countries, 1 Marble Race 🏁 Which Flag Wins?".
 
 ## Paylaşım saati
 

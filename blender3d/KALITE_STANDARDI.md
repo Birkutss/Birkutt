@@ -1,4 +1,4 @@
-# Pixel Drop Kalite Standardı (v3, 20 Aralık 2026; GPU profili eklendi)
+# Pixel Drop Kalite Standardı (v4, 21 Aralık 2026; niş kıyaslaması eklendi)
 
 Bu dosya her yeni videonun geçmesi gereken çıtadır. Üretim turu (zamanlanmış görev) bu listeyi uygular.
 Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14 Ara verisi; analiz verisi 2–3 gün geriden gelir).
@@ -15,6 +15,9 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 | Dağılım **ikili**: bir video ya ilk gün 20–40 bin alıyor ya 1–7 binde kalıyor | 19 Ara: 10 Short'un 3'ü 26–41 bin, 7'si 0,9–11,5 bin. Patlayan videolar izlenmelerinin %95+'ını ilk 24 saatte, %96 Shorts akışından alıyor; sonra durur. | Sonucu ilk saatlerdeki engaged oranı belirliyor. Her videoya en güçlü açılış; zayıf video için "yeniden yükleme" yok (tekrarlayan içerik riski), bir sonraki videoyu güçlendiririz. |
 | **Engaged oranı patlayanlarda daha yüksek** | Boşluk %37,7, Bilye %36,2, Halka %35,9 vs Jöle %30,6, Dalga %26,8 (10–16 Ara, Analytics) | İlk saniye kuralı sıkılaştırıldı (bölüm 3, kural 7). |
 | **Aynı formatın arka arkaya tekrarı** düşük | Bilye (yarış) 26,8 bin; sonra Huni (yarış) 3,8 bin, Zig-Zag (yarış) 1,1 bin/6 sa | Aynı format art arda 2 günden fazla çıkmaz; formatlar dönüşümlü (yarış → şarkı → sığacak mı → hipnotik). |
+| **Sonuç anı izleyiciyi kaybettiriyor** (21 Ara) | Döngünün %87–90'ında izlenme oranı: Boşluk (hit) 1,72→1,22 (−%29), Zig-Zag yarışı (düz) 1,31→0,67 (−%49). Soru çözülünce izleyici kaydırıyor, tekrar izlemiyor. | Ana formatta **çözülen soru yok**: döngü sonsuz merak (boşluk hiç kapanmaz, kule hiç bitmez). Yarış/şarkıda sonuç anı doğrudan yeni tura akar. |
+| **Nişin tavanı formata göre 100 kat farklı** (21 Ara) | Son 30 günün "satisfying 3D loop" Short'ları (48 video): sorusuz, yoğun nesneli döngülerin medyanı ~0,9 M, en iyisi 40,8 M (80 tuğla, "son boşluk hiç kapanmıyor"). Soru/yarış formatı: renk yarışları 5–50 bin, şarkı+yarış kanalı 11–17 bin; yalnızca ülke/marka rakipliği olanlar 0,3–0,5 M. | Üretim ağırlığı sorusuz, yoğun "sonsuz döngü"lere kayar (bölüm 10). Bizim en büyük hitimiz (Boşluk, 40,8 bin) da bu türdendi. |
+| **Kazananlar ne yapıyor** (21 Ara) | Nesne sayısı yüksek (80–432 parça), parlak/şeker/cam malzeme, doygun renk, 9–18 sn; başlık görüntüyü anlatıp paradoks ekliyor ("81 Spots but Only 80 Bricks", "Smaller or Deeper?"); aynı fikrin anlamlı varyantlarını seri yapıyorlar (80 → 120 tuğla → 81 nokta). | Bölüm 2, 7 ve 10'a kural olarak eklendi. |
 | Ses seviyesi videodan videoya **5 dB** oynuyordu | Ölçüm: Piyano -18,4, Zig-Zag -13,1, Boşluk -18,6 LUFS | Tüm videolar -14 LUFS'ye sabitlenir (YouTube hedefi). |
 
 ## 2. Görüntü standardı
@@ -70,7 +73,7 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 
 ## 7. Paketleme (başlık, açıklama, yorum)
 
-- Başlık: merak sorusu + emoji + seri adı ve numarası (`Which one wins? #3`) + `#satisfying #shorts`; ≤100 karakter.
+- Başlık (v4): görüntüyü somut anlatan kısa cümle + paradoks/merak (`200 Marbles, One Hole That Never Fills`) + 1 emoji + `#satisfying #shorts`; ≤70 karakter, seri numarası yok (D8). Soru formatlarında soru kalır ama nesne ve sayı içerir.
 - Açıklama: soru + "Coded in Python, animated and rendered in Blender. Sound generated from code." + 6–8 hashtag.
 - id/pt/es/vi yerel başlık ve açıklama (izleyicinin çoğu Endonezya, ABD, Filipinler, Brezilya, Hindistan, Vietnam, Meksika).
 - Kanal yorumu: tahmin isteyen soru (cevabı vermez), kullanıcı tarafından sabitlenir.
@@ -96,4 +99,16 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 | D5 | Görünmez sıfırlama (Müzik Kutusu: kesintisiz dönen silindir) vs kaybol-belir (Eğri Yarış) | %88–92 aralığındaki tek karelik düşüş | Ortalama izlenme yüzdesi |
 | D6 | İlk hareket ≤0,3 sn (Eğri Rampa `--baslangic 10`) | Engaged view oranı (hedef ≥ %36) | Ortalama izlenme yüzdesi |
 | D8 | Kısa başlık, seri numarası yok (20 Ara'dan itibaren; 3 hit de seri numarasız, ≤50 karakter soruydu) | Yayından 24 sa sonraki izlenme (seri numaralı 6 videonun medyanı ~1,2 bin) | Engaged view oranı |
+| D9 | Sorusuz yoğun sonsuz döngü (bölüm 10 türü) vs soru formatları | Yayından 24 sa sonraki izlenme ve ortalama izlenme yüzdesi | Abone/1.000 izlenme |
+| D10 | Ülke bayraklı yarış (izleyici ilk 5: ID, US, IN, PH, BR) vs renkli yarış | Yayından 24 sa sonraki izlenme | Yorum sayısı |
 | D7 | Format dönüşümü: aynı format art arda en fazla 2 video | Yayından 24 sa sonraki izlenme | Yorum sayısı |
+
+## 10. Format ağırlığı ve sonsuz döngü kuralları (v4, 21 Ara)
+
+- **Haftalık karışım (14 yayın):** 8 sorusuz yoğun sonsuz döngü (hipnotik v2), 3 "sığacak mı / boşluk", 2 şarkı veya yarış, 1 deney (D10 bayrak yarışı gibi).
+- **Sonsuz döngü tasarımı:** sahne hiç "bitmez". Ya hedef asla tamamlanmaz (son boşluk açık kalır, kule her seferinde bir kat eksik), ya bitiş anı aynı karede yeni başlangıçtır (kamera içine düşer, parçalar geri birleşir). Sonuçtan sonra durgun kare 0 sn.
+- **Yoğunluk:** ekranda en az 40 hareketli parça veya sürekli dolan/akan bir yüzey; ilk karede hareket. GPU profili bunu mümkün kılıyor (OptiX, 96–128 örnek).
+- **Malzeme ve renk:** parlak plastik/şeker, cam, cilalı ahşap; doygun 3–5 renklik palet, koyu veya pastel düz arka plan; nesneler kadrajın %70'ini doldurur.
+- **Süre:** 9–15 sn (hipnotik), soru formatı 8–10 sn.
+- **Ses:** nesne başına kısa, temiz ASMR tıkı (ahşap/cam/plastik); melodi şart değil.
+- **Varyant serisi serbest:** hit olan bir fikrin anlamlı varyantı (sayı, malzeme, geometri, kamera, ses değişir) yeni video sayılır; nişin liderleri de böyle çalışıyor. Yasak olan: aynı renderı ya da yalnızca renk değişmiş kopyayı yeniden yüklemek.
