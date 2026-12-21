@@ -590,6 +590,9 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | Can you name the song these glasses play? 🎵 | +22 saat (21 Ara 20:51 TSİ) | 1.371 | 8 | 3 | %0,58 |
 | Which color wins? Pick one before it starts 🏁 | +21 saat (21 Ara 20:51 TSİ) | 1.199 | 2 | 3 | %0,17 |
 | UZUN #1 Relax 10 dk | +122 saat (21 Ara 20:51 TSİ) | 28 | 0 | 2 | — |
+| The ball never stops, but can it pass every gap? 🎯 | +6 saat (22 Ara 02:50 TSİ) | 1.067 | 5 | 1 | %0,47 |
+| Can you name the song these glasses play? 🎵 | +28 saat (22 Ara 02:50 TSİ) | 1.384 | 8 | 4 | %0,58 |
+| Which color wins? Pick one before it starts 🏁 | +27 saat (22 Ara 02:50 TSİ) | 1.226 | 2 | 3 | %0,16 |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
@@ -616,6 +619,7 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 - **20 Ara 2026 22:33 TSİ** Video 14 "Can you name the song these glasses play? 🎵" (D8 kısa başlık): https://www.youtube.com/watch?v=EE3DoJNFCr8 (Name the song + Endless loops, id/pt/es/vi, kanal yorumu). 20:47 zamanlanmış yükleme ACCESS_DENIED ile çalışmadı, elle yüklendi.
 - **20 Ara 2026 23:39 TSİ** Video 16 "Which color wins? Pick one before it starts 🏁" (D8 kısa başlık): https://www.youtube.com/watch?v=k3uk30HWQjM (Which one wins + Endless loops, id/pt/es/vi, kanal yorumu). Yeni oturum açan yükleme görevinin test çalıştırmasıyla yüklendi, kuyruğa işlenmemişti; Bardak'tan yalnızca 1 saat sonra çıktı. Düzeltme: 21 Ara 02:47 slotu atlanır, yükleme görevine "son yüklemeden 6 saat geçmeden ve başlık kanalda varken yükleme yapma" koruması eklendi.
 - **21 Ara 2026 20:49 TSİ** Video 18 "The ball never stops, but can it pass every gap? 🎯": https://www.youtube.com/watch?v=Kw4ctQpScx8 (Will it fit? + Endless loops, id/pt/es/vi, kanal yorumu; çift yükleme koruması geçti, son video 21 saat önce)
+- **22 Ara 2026 02:50 TSİ** Video 19 "200 Marbles, One Hole That Never Fills 🕳️": https://www.youtube.com/watch?v=bzgfa3MtsZM (Endless loops, id/pt/es/vi, kanal yorumu; D9 ilk sorusuz yoğun döngü; koruma geçti, son video 6 saat önce)
 - **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
   https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
   listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (17 Ara vidIQ ile yüklendi).
