@@ -131,6 +131,18 @@ def ahsap_sesi(frek, sure=0.25):
     return (0.55 * g + rez) * np.minimum(t / 0.0008, 1.0)
 
 
+def cam_tik(frek, sure=0.35):
+    """Cam bilyenin cam/sert yuvaya oturması: çok kısa, parlak, uyumsuz kısmili tık (ASMR)."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    s = (np.sin(2 * np.pi * frek * t) * np.exp(-t / 0.09)
+         + 0.55 * np.sin(2 * np.pi * frek * 2.32 * t) * np.exp(-t / 0.045)
+         + 0.3 * np.sin(2 * np.pi * frek * 4.25 * t) * np.exp(-t / 0.02)
+         + 0.15 * np.sin(2 * np.pi * frek * 6.8 * t) * np.exp(-t / 0.01))
+    g = np.random.default_rng(int(frek)).standard_normal(n) * np.exp(-t / 0.0015) * 0.35
+    return (s + g) * np.minimum(t / 0.0007, 1.0)
+
+
 def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -173,6 +185,8 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
                 ekle(tik_sesi(o["nota"]), o["kare"], 0.16 * o.get("guc", 1.0))
             elif o["tur"] == "ahsap":
                 ekle(ahsap_sesi(o["nota"]), o["kare"], 0.5 * o.get("guc", 1.0))
+            elif o["tur"] == "cam_tik":
+                ekle(cam_tik(o["nota"]), o["kare"], 0.12 * o.get("guc", 1.0))
             elif o["tur"] == "bonk":
                 ekle(bonk(), o["kare"], 0.6)
             elif o["tur"] == "jole":

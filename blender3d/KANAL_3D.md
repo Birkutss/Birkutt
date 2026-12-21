@@ -236,6 +236,33 @@ kepenk geri açılır, top kapta küçülür, yenisi tepede belirip düşer. Ses
 cırcır tıkları, çarpma (bonk), final. Format: sigacak_mi #4. İlk GPU renderı (v3 profili, OptiX,
 GTX 1660 Super): `--carpan 1.0 --ornek 96` (128 örnekte kare ~27 sn sürdü, kural gereği 96).
 Montaj: `--yazi-y 0.06 --yazi "WILL IT MAKE IT?"` (tek satır: iki satırda yeni top yazının altında kalıyordu).
+
+## Video 19: Hiç Dolmayan Delik (`videolar/3d-19-delik-dolmaz.mp4`)
+
+Kod: `blender3d/delik_dolmaz.py`. Fikir 17, KALITE v4 bölüm 10'un ilk sorusuz yoğun sonsuz döngüsü (D9).
+Elips biçimli petek tahta: merkeze elips uzaklığa göre en yakın 201 altıgen hücre (5,9 x 10,2 birim,
+dikey kadrajı doldurur), 200 bilye + ortada tabandan geçen delik. Bilyeler dıştan içe 7 halka halinde,
+her halkada tepeden başlayan spiral süpürmeyle 0,04 sn arayla yağar (-0,6..7,4 sn); her halka başka renk
+(kırmızı, turuncu, sarı, yeşil, mavi), tahta gökkuşağı elipslerle dolar. Oturan bilye kısa bir an parlar,
+her oturuş halkaya göre yükselen pentatonik bir cam tıkı (`montaj.py` yeni ses türü `cam_tik`). Delik
+çerçevesi tahta doldukça parlar. Son (beyaz) bilye 8,17 sn'de merkezin üstünde belirir, 8,73 sn'de (%87)
+deliğe düşer ve kaybolur; kamera 8,2 sn'de dik bakışa döner, deliğin içinden dalar (9,54 sn) ve 16 birim
+aşağıdaki aynı tahtaya iner: orada ilk bilyeler yağmaya yeni başlamıştır, önceki son bilye de deliğe girmek üzeredir.
+
+Döngü kurgusu: tahtalar üst üste (k = -1, 0, 1, 2); tahta k'nın zamanı τ = t - k·10 sn, böylece
+t = 10'da tahta 1 = t = 0'da tahta 0 ve kamera tam bir kat aşağıda (betikte assert; önizlemede kare 301
+ile kare 1 PSNR 37,5 dB, fark yalnız örnek gürültüsü). Her tahtanın kendi ışık takımı bir üstteki tahtanın
+altında. Alttaki tahta, kadrajın 4 köşesi üstteki tahtaya çarptığı andan (9,02 sn) sonra kameraya açılır:
+böylece bekleme sırasında tahta kenarının ötesinde görünmez.
+
+Render: 128 örnekte 200 gerçek geçirgen cam bilye kare başı ~4 dk sürdü; bilyeler kaplamalı parlak
+malzeme + bakan yüzde içten ışıkla cam görünümüne çevrildi, ışık sekmeleri 4'e indi, bilye ışığı ışık
+ağacından çıkarıldı (`emission_sampling = NONE`). GPU boşken 128 örnek ~16 sn/kare; render sırasında
+bilgisayarda başka bir program GPU'yu ve 13 GB RAM'i kullandığı için kare ~60 sn sürdü, kural gereği
+`--carpan 1.0 --ornek 96`. Süre 10 sn (300 kare). Format: hipnotik, yazısız (yalnız imza).
+Ses: her oturuşta `cam_tik` (montaj.py'ye eklendi); halka içe ilerledikçe perde yükselir. Montaj sonrası
+true peak +0,3 dBFS çıktı, `alimiter=limit=0.8` ile -14,2 LUFS / -1,9 dBFS.
+
 ## Rapor: 20 Ara 2026 (kanal gidişatı)
 
 Kanal: 136.121 toplam izlenme, 35 abone, 13 Short + 1 uzun video. Kaynak: YouTube Data API (anlık) +
@@ -397,7 +424,7 @@ sayılır. Hit olan bir fikrin anlamlı varyantı (sayı, malzeme, geometri, kam
 
 ### Yeni fikirler (21 Ara niş kıyaslaması, öncelik sırasıyla)
 
-17. **Hiç dolmayan delik (Boşluk serisi #2):** 200 renkli cam bilye bir petek tahtasına yağar, her bilye bir hücreye oturur; merkezdeki son hücre hep boş kalır, kamera o boşluktan aşağı düşer ve döngü yeniden başlar. Başlık: "200 Marbles, One Hole That Never Fills 🕳️".
+17. ~~**Hiç dolmayan delik (Boşluk serisi #2):** 200 renkli cam bilye bir petek tahtasına yağar, her bilye bir hücreye oturur; merkezdeki son hücre hep boş kalır, kamera o boşluktan aşağı düşer ve döngü yeniden başlar. Başlık: "200 Marbles, One Hole That Never Fills 🕳️".~~ (Video 19)
 18. **Bir kat eksik kule:** şeker renkli küpler spiral çizerek kule örer, tepe tamamlanacakken kule tabandan sonsuz yukarı kayar; kule hiç bitmez. Başlık: "This Tower Is Always One Block Short 🧱".
 19. **Parçalan-birleş cam küreler (ASMR):** cam küreler petek zemine düşüp üçgen parçalara ayrılır, parçalar ters akışla geri birleşip yeniden yükselir; her çarpma tek cam tıkı. Başlık: "Glass Spheres Shatter, Then Rebuild Themselves 💎".
 20. **Sonsuz domino sarmalı (ahşap tıkı):** cilalı ahşap dominolar içe doğru sarmal devrilir, merkezde kamera içeri dalar, yeni sarmal dışarıdan başlar. Başlık: "The Domino Spiral That Never Ends 🌀".
