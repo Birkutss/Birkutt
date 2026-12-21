@@ -574,6 +574,22 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | Which marble wins? 🏁 | +24 saat (17 Ara 02:49 TSİ) | 11.660 | 68 | 2 | %0,58 |
 | Will the ring land on the peg? 🎯 | +10 saat (17 Ara 02:49 TSİ) | 1.739 | 13 | 2 | %0,75 |
 | UZUN #1 Relax 10 dk | +14 saat (17 Ara 02:49 TSİ) | 2 | 0 | 2 | — |
+| Will the ball hit the only gap? 🎯 | +196 saat (21 Ara 20:51 TSİ) | 40.799 | 141 | 6 | %0,35 |
+| 646 cubes react to one bouncing ball 🌀 | +172 saat (21 Ara 20:51 TSİ) | 1.407 | 5 | 3 | %0,36 |
+| Can you name this song? 🎵 | +162 saat (21 Ara 20:51 TSİ) | 34.103 | 124 | 3 | %0,36 |
+| Will the big jelly fit? 😳 | +148 saat (21 Ara 20:51 TSİ) | 5.897 | 18 | 2 | %0,31 |
+| Which marble wins? Pick one before it starts 🏁 | +138 saat (21 Ara 20:51 TSİ) | 26.795 | 122 | 2 | %0,46 |
+| Will the ring land on the peg? 🎯 Will it fit? #2 | +124 saat (21 Ara 20:51 TSİ) | 6.925 | 24 | 2 | %0,35 |
+| Can you name the song these dominoes play? 🎵 | +114 saat (21 Ara 20:51 TSİ) | 11.713 | 38 | 6 | %0,32 |
+| Which color falls in first? Pick one before it starts 🏁 | +100 saat (21 Ara 20:51 TSİ) | 3.992 | 14 | 2 | %0,35 |
+| Can you name the song these balls play? 🎵 Name the song #3 | +90 saat (21 Ara 20:51 TSİ) | 1.068 | 9 | 9 | %0,84 |
+| 4 towers, 4 zig-zags: which ball wins? Pick before it starts 🏁 | +72 saat (21 Ara 20:51 TSİ) | 1.681 | 2 | 1 | %0,12 |
+| Can you name the song this music box plays? 🎵 Name the song #4 | +66 saat (21 Ara 20:51 TSİ) | 1.413 | 8 | 2 | %0,57 |
+| Straight, curved or deep: which ramp wins? Pick before it starts 🏁 | +48 saat (21 Ara 20:51 TSİ) | 1.012 | 0 | 1 | %0,00 |
+| Will any of them fit through the star hole? ⭐ Will it fit? #3 | +42 saat (21 Ara 20:51 TSİ) | 1.189 | 4 | 1 | %0,34 |
+| Can you name the song these glasses play? 🎵 | +22 saat (21 Ara 20:51 TSİ) | 1.371 | 8 | 3 | %0,58 |
+| Which color wins? Pick one before it starts 🏁 | +21 saat (21 Ara 20:51 TSİ) | 1.199 | 2 | 3 | %0,17 |
+| UZUN #1 Relax 10 dk | +122 saat (21 Ara 20:51 TSİ) | 28 | 0 | 2 | — |
 
 **İzlemeye devam / kaydırıp geçti (Studio):** Will the ball hit the only gap? 🎯 → %64,2 / %35,8 (ilk ~12 saat).
 Yorum: Shorts ortalaması %60–70, çok tutanlar %75–85. İlk karede top yoktu (top 0,2 sn'de giriyor): kaydırma kararı ilk yarım saniyede.
@@ -599,6 +615,7 @@ Halkalar ve Halka Atma bu kuralla yeniden montajlandı.
 - **20 Ara 2026 02:49 TSİ** Video 15 "Will any of them fit through the star hole? ⭐ Will it fit? #3": https://www.youtube.com/watch?v=UpR8TSz6I0c (Will it fit? + Endless loops, id/pt/es/vi başlıklar, kanal yorumu yazıldı; D7 format rotasyonu)
 - **20 Ara 2026 22:33 TSİ** Video 14 "Can you name the song these glasses play? 🎵" (D8 kısa başlık): https://www.youtube.com/watch?v=EE3DoJNFCr8 (Name the song + Endless loops, id/pt/es/vi, kanal yorumu). 20:47 zamanlanmış yükleme ACCESS_DENIED ile çalışmadı, elle yüklendi.
 - **20 Ara 2026 23:39 TSİ** Video 16 "Which color wins? Pick one before it starts 🏁" (D8 kısa başlık): https://www.youtube.com/watch?v=k3uk30HWQjM (Which one wins + Endless loops, id/pt/es/vi, kanal yorumu). Yeni oturum açan yükleme görevinin test çalıştırmasıyla yüklendi, kuyruğa işlenmemişti; Bardak'tan yalnızca 1 saat sonra çıktı. Düzeltme: 21 Ara 02:47 slotu atlanır, yükleme görevine "son yüklemeden 6 saat geçmeden ve başlık kanalda varken yükleme yapma" koruması eklendi.
+- **21 Ara 2026 20:49 TSİ** Video 18 "The ball never stops, but can it pass every gap? 🎯": https://www.youtube.com/watch?v=Kw4ctQpScx8 (Will it fit? + Endless loops, id/pt/es/vi, kanal yorumu; çift yükleme koruması geçti, son video 21 saat önce)
 - **16 Ara 2026 15:29 TSİ: UZUN VİDEO #1** "Oddly Satisfying 3D Loops to Relax 🌀 10 Minutes of Calm (No Talking)":
   https://www.youtube.com/watch?v=BTO54Z93OH8 (1920x1080, 10:01, 9 döngü × 8 tur, bölümlü açıklama). "Endless loops"
   listesine eklendi, kanal yorumu yazıldı. Kapak: `kapaklar/uzun-01-kapak.jpg` (17 Ara vidIQ ile yüklendi).
