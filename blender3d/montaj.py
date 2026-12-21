@@ -119,6 +119,18 @@ def tik_sesi(frek, sure=0.3):
     return s * zarf(n, 0.0015, 0.07)
 
 
+def ahsap_sesi(frek, sure=0.25):
+    """Cilalı ahşap domino tıkı: çok kısa gürültü vuruşu + hızlı sönen tahta rezonansı."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    g = np.random.default_rng(int(frek)).standard_normal(n) * np.exp(-t / 0.003)
+    g = np.convolve(g, np.ones(4) / 4, mode="same")
+    rez = (np.sin(2 * np.pi * frek * t) * np.exp(-t / 0.035)
+           + 0.5 * np.sin(2 * np.pi * frek * 2.32 * t) * np.exp(-t / 0.018)
+           + 0.4 * np.sin(2 * np.pi * frek * 0.5 * t) * np.exp(-t / 0.05))
+    return (0.55 * g + rez) * np.minimum(t / 0.0008, 1.0)
+
+
 def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -159,6 +171,8 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
                 ekle(cam_sesi(o["nota"], 1.4 + o.get("uzunluk", 0.5)), o["kare"], 0.42)
             elif o["tur"] == "tik":
                 ekle(tik_sesi(o["nota"]), o["kare"], 0.16 * o.get("guc", 1.0))
+            elif o["tur"] == "ahsap":
+                ekle(ahsap_sesi(o["nota"]), o["kare"], 0.5 * o.get("guc", 1.0))
             elif o["tur"] == "bonk":
                 ekle(bonk(), o["kare"], 0.6)
             elif o["tur"] == "jole":
