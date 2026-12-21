@@ -324,6 +324,55 @@ açıkken yoğun sahneler orada render edilir (bulutta CPU ile yoğunluk düşü
 
 **Ölçüm.** D9 ve D10 haftalık raporda: yayından 24 sa sonraki izlenme, ort. izlenme yüzdesi, abone/1.000 izlenme.
 
+## Rapor: 21 Ara 2026 (haftalık analiz)
+
+**Kaynak.** Data API (21 Ara 08:30 UTC, anlık) + Analytics API. Analytics günlük verisi 18 Ara'da bitiyor
+(2–3 gün gecikme); 19–21 Ara izlenmesi toplamdan çıkarıldı.
+
+| Gösterge | Değer |
+|---|---|
+| Toplam izlenme / abone | 137.710 / 35 (15 Short + 1 uzun) |
+| 15–21 Ara izlenme | ~93,5 bin (13–14 Ara: 44,2 bin; kanal 13 Ara'da başladığı için yüzde değişim yanıltıcı) |
+| Günlük gidiş | 15–17 Ara 24–32 bin/gün → 18 Ara 2,7 bin → 19–21 Ara ort. ~1,3 bin/gün |
+| Engaged oranı (Short'lar) | %35,4 (47.690 / 134.620) |
+| Abone / 1.000 izlenme | 0,25 (net abone 33: +39 / −6) |
+| Trafik | Shorts akışı %97,3, arama %1,8, kanal sayfası %0,5 |
+
+**Format bazında (Data API izlenme; ort. izlenme % Analytics, 18 Ara'ya kadar yayınlananlar).**
+
+| Format | Video | Medyan izlenme | Son 3 video | Ort. izlenme % |
+|---|---|---|---|---|
+| Sığacak mı / boşluk | 4 | 6.411 | 5.897 · 6.925 · 1.185 | 197 |
+| Hangisi kazanır | 5 | 1.681 | 1.681 · 1.009 · 1.154 | 160 |
+| Şarkıyı bil | 5 | 1.411 | 1.068 · 1.411 · 1.347 | 158 |
+| Hipnotik | 1 | 1.407 | 1.407 | 89 |
+| **Kanal (15 Short)** | | **1.681** | | |
+
+**Bulgular**
+1. 18 Ara'dan beri yayınlanan 7 videonun hepsi 1,0–1,7 bin bandında; format ve slot fark etmiyor. Ölçülen her şey 21 Ara
+   niş raporundaki teşhisle uyumlu (soru çözülünce kaydırma, tekrar izleme düşük).
+2. Şarkıyı bil, son 3 videosunun üçünde de kanal medyanının (1.681) altında → format önceliği notu güncellendi (aşağıda).
+   Sığacak mı en yüksek medyan ve izlenme yüzdesine sahip; yerini koruyor.
+3. Abone dönüşümü 0,25/1.000: GELIR_PLANI'ndaki %0,1 hedefinin (1/1.000) dörtte biri. Abone kazanımı 18 Ara'dan beri ~0.
+
+**Deneyler (KALITE bölüm 9)**
+- **D8 kısa başlık:** 20 Ara sonrası 2 video (Bardak 1.347, Plinko 1.154; ~1,5 gün yaşında) medyan 1,25 bin; seri numaralı
+  önceki 6 videonun medyanı ~1,2 bin. **Ret (etki yok)**; n=2, ancak fark sıfıra yakın. Kısa başlık zararsız, kural kalır.
+- **D1 ölü süre ≤1 sn:** Müzik Kutusu %85–100 aralığında düşüş 1,24→1,16 (0,08; eski ~0,3), ort. izlenme %150 ≥ %150. **Kabul.**
+- **D5 görünmez sıfırlama:** Müzik Kutusu %88–92 tek karelik düşüş yok (1,229→1,219). **Kabul.**
+- **D4 20:47 slotu:** 18 Ara sonrası 20:47 (1.681 · 1.009) ve 02:47 (1.411 · 1.185) aynı bantta. **Ret (fark yok)**; slot kalır.
+- D2, D3, D6, D7: ayrıştırılamadı (çöküş tüm videoları eşit etkiliyor). D9, D10: henüz video yok.
+- **>0,15 ani düşüş:** Müzik Kutusu eğrisinde yok (düşüş %55–75 arasında yayılı, melodi ilerledikçe). Zig-Zag'da (21 Ara niş
+  raporu) %87–90'da 1,31→0,67: sonuç anı; soru çözülünce kaydırma.
+
+**Hedefe mesafe (GELIR_PLANI, 31 Ara 2026):** 15/30 Short, 1/2 uzun video, 35/150 abone (%23), 137,7/500 bin izlenme (%28).
+Mevcut hızla (~1,3 bin/gün, ~0 abone/gün) 31 Ara hedefleri tutmaz; D9 (sorusuz yoğun döngü) tek büyük kaldıraç.
+
+**Format önceliği (21 Ara haftalık rapor; önceki notun yerine geçer, üretim görevi bunu uygular):** 1) sorusuz yoğun sonsuz
+döngü (fikir 17–20, KALITE bölüm 10), 2) sığacak mı / boşluk, 3) bayrak yarışı (D10, bir kez), 4) renk yarışı (haftada en
+fazla 1), 5) şarkıyı bil (son 3 videosu kanal medyanının altında: **haftada en fazla 1**, kuyruktaki şarkı videoları arasında
+en az 3 gün; yeni şarkı sahnesi D9 sonucu gelene kadar üretilmez). GPU'lu PC oturumu açıkken yoğun sahneler orada render edilir.
+
 ## Seri fikirleri (sıradaki videolar, aynı kodla parametre değiştirerek değil, her biri yeni sahne)
 
 1. ~~Bilyeler spiral merdivenden iner, her basamak nota çalar~~ (Video 3)

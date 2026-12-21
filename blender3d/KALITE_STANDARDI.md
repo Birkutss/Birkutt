@@ -103,6 +103,8 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 | D10 | Ülke bayraklı yarış (izleyici ilk 5: ID, US, IN, PH, BR) vs renkli yarış | Yayından 24 sa sonraki izlenme | Yorum sayısı |
 | D7 | Format dönüşümü: aynı format art arda en fazla 2 video | Yayından 24 sa sonraki izlenme | Yorum sayısı |
 
+**Durum (21 Ara haftalık rapor):** D1 kabul · D5 kabul · D4 ret (slot farkı yok, 20:47 kalır) · D8 ret (etki yok, kısa başlık kuralı zararsız olduğu için kalır) · D2, D3, D6, D7 ayrıştırılamadı · D9, D10 bekliyor. Ayrıntı: KANAL_3D.md "Rapor: 21 Ara 2026 (haftalık analiz)".
+
 ## 10. Format ağırlığı ve sonsuz döngü kuralları (v4, 21 Ara)
 
 - **Haftalık karışım (14 yayın):** 8 sorusuz yoğun sonsuz döngü (hipnotik v2), 3 "sığacak mı / boşluk", 2 şarkı veya yarış, 1 deney (D10 bayrak yarışı gibi).
