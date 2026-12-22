@@ -660,3 +660,23 @@ Kaynak: YouTube Analytics API (insightTrafficSourceType). Günlük veri 19 Ara'd
 **Dağıtım testleri**
 - **T1 (= D9):** Sorusuz yoğun döngü (Hiç dolmayan delik 22 Ara 02:47, Domino sarmalı 23 Ara 02:47). Birincil: ilk 48 sa Shorts akışı izlenmesi, karşılaştırma 18–20 Ara videoları (1,0–1,7 bin). Koruma: ort. izlenme ≥ %160.
 - **T2 (arama/keşif kelimeleri):** Kazanan rakiplerin ortak ifadesi "Satisfying 3D Loop" + #oddlysatisfying. Sorusuz döngülerin başlık sonuna "| Satisfying 3D Loop", açıklamaya "oddly satisfying 3D loop" eklenir. Birincil: video başına 7 günlük YT_SEARCH izlenmesi (şu an ~8/video). Koruma: Shorts akışı izlenmesi düşmemeli. **Uygulandı (22 Ara, kullanıcı onayı):** Halkalar ve Domino sarmalı kayıtlarında başlık + id/pt/es/vi başlıkları + açıklama (kayıtta `deney: T2`). Not: T2 videoları T1 ile çakışıyor; Hiç dolmayan delik (bzgfa3MtsZM) T2'siz kontrol olarak kalır.
+
+## Rapor: 22 Ara 2026 (sabah, video kohortu)
+
+Kaynak: Data API anlık sayaçlar (22 Ara ~07 UTC) + Analytics (13–19 Ara verisi, gecikmeli).
+
+| Video | Yayın | İzlenme (anlık) | Kalıp izleme % (engaged/views) | Ort. izlenme % |
+|---|---|---|---|---|
+| Sonsuz döngü (lyol) | 13 Ara | 40.8k | %37,7 | 185 |
+| Ode to Joy merdiven | 14 Ara | 34.1k | %32,7 | 194 |
+| Huni yarışı | 15 Ara | 26.8k | %36,5 | 178 |
+| Sığacak mı #1 | 15 Ara | 5.9k | %30,8 | 209 |
+| Fırlatma | 16 Ara | 6.9k | %37,5 | 198 |
+| Renk yarışı | 17 Ara | 4.0k | %35,1 | 154 |
+| 18–21 Ara 8 video | | 1,0–1,7k | %31–39 | 122–165 |
+| Hiç dolmayan delik (T1) | 22 Ara 02:50 | 1.258 (~7 sa) | veri yok | veri yok |
+
+- Kalma oranı (ilk saniyelerde kaydırmayan) hit'lerde ve son videolarda aynı (~%35). Fark tekrar izlemede: hit'ler 178–209, son videolar 122–165.
+- Ancak 198–209 alan iki video da 6–7k'da kaldı: tekrar izleme tek başına yetmiyor; ilk üç video yeni kanal testi + yoğun döngü avantajı aldı.
+- Son 8 videonun hepsi ilk gün ~1k'ya gelip duruyor: akış ilk test kümesinden sonra genişletmiyor.
+- Yorumlar: 25 başlık kontrol edildi, cevapsız izleyici yorumu yok.
