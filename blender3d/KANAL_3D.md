@@ -687,3 +687,9 @@ Kaynak: Data API anlık sayaçlar (22 Ara ~07 UTC) + Analytics (13–19 Ara veri
 - KALITE §11 (tekrar izletme kuralları) ve `blender3d/dongu_kontrol.py` eklendi; üretim görevi KALITE'yi okuduğu için sonraki videolara otomatik uygulanır.
 - Domino sarmalı ve Ksilofon kontrolden geçti (dikiş ve son hareket OK); değişiklik gerekmedi.
 - Ölçüm: Halkalar v2'nin ort. izlenme %'si (hedef ≥170) 24–25 Ara'da Analytics'te.
+
+## Video 21: Şeker Küre (22 Ara, yoğun sahne)
+
+- Amaç: görüntü yoğunluğu testi (KALITE §10 + §11). 320 parlak şeker bilye (8 renk), kum saati girdabında farklı hızlarda döner; alttan üste "tık tık" oturup gökkuşağı küreye dönüşür. Küre 7,65 sn'de tamamlanır (doruk son 0,35 sn), döngü başında patlar.
+- Betik: `blender3d/seker_kure.py` (denetimler: döngü kare-kare eşit, doruk son 0,3-0,6 sn, kürede bilye çakışması yok, en uzun sessizlik 22 kare).
+- Render: bulut CPU, `--carpan 0.75 --ornek 20`, ~24 sn/kare.
