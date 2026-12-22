@@ -1137,6 +1137,344 @@
      ]
     }
    ]
+  },
+  {
+   "id": "13-50-30-20",
+   "baslik": "Maaşını böyle böl: 50/30/20 kuralı 💰 #shorts #maaş",
+   "aciklama": "Maaşını üçe böl: yüzde 50 ihtiyaç, yüzde 30 istek, yüzde 20 birikim. 30.000 TL maaşla örnek hesap.\n\nSen maaşını nasıl bölüyorsun? Yorumla 👇\n\n#maaş #bütçe #birikim #para #kişiselfinans",
+   "etiketler": [
+    "50 30 20 kuralı",
+    "maaş",
+    "bütçe",
+    "birikim",
+    "para yönetimi",
+    "kişisel finans",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Maaşını **3'e böl**, ay sonu gelmesin",
+       "boyut": 104,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 6.6,
+     "ogeler": [
+      {
+       "tip": "metin",
+       "metin": "Örnek: 30.000 TL maaş",
+       "boyut": 56,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**%50 ihtiyaç**: kira, fatura, market = 15.000 TL",
+       "gecikme": 0.4
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "**%30 istek**: gezme, kıyafet = 9.000 TL",
+       "gecikme": 2.4
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "**%20 birikim**: ilk gün ayır = 6.000 TL",
+       "gecikme": 4.4
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Birikim **ilk gün** ayrılır",
+       "boyut": 92,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Kalanla yaşamayı öğren",
+       "boyut": 52,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "14-market-hileleri",
+   "baslik": "Markette seni fazla harcatan 3 hile 🛒 #shorts #market",
+   "aciklama": "Marketler daha çok harcaman için bazı düzenler kullanır. Bunları bilirsen sepetin hafifler.\n\nSen markette hangisine takılıyorsun? Yorumla 👇\n\n#market #tasarruf #alışveriş #para #bütçe",
+   "etiketler": [
+    "market",
+    "market alışverişi",
+    "tasarruf",
+    "alışveriş",
+    "bütçe",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Market seni **bu 3 hileyle** harcatıyor",
+       "boyut": 104,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 6.6,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "**Göz hizası** rafı genelde pahalı, alta bak",
+       "gecikme": 0.2
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "**Büyük araba** al, daha çok doldurursun",
+       "gecikme": 2.2
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "**Kasa önü** ürünleri plansız alınır",
+       "gecikme": 4.2
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "**Listeyle** gir, sepet al",
+       "boyut": 92,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Liste dışı ürün = gereksiz harcama",
+       "boyut": 50,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "15-hesap-kesim",
+   "baslik": "Kredi kartında hesap kesim tarihi hilesi 💳 #shorts #kredikartı",
+   "aciklama": "Büyük alışverişi hesap kesiminden hemen sonra yaparsan ödemeye kadar uzun süre kazanırsın. Ama kartı her ay tam ödemek şart.\n\nKartının hesap kesim tarihini biliyor musun? Yorumla 👇\n\n#kredikartı #hesapkesim #para #bütçe #faiz",
+   "etiketler": [
+    "kredi kartı",
+    "hesap kesim tarihi",
+    "son ödeme tarihi",
+    "bütçe",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Kartında **bu tarihi** bilmiyorsan para kaybediyorsun",
+       "boyut": 96,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 6.6,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Kartının **hesap kesim** gününü öğren",
+       "gecikme": 0.2
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Büyük alışverişi **kesimden hemen sonra** yap",
+       "gecikme": 2.2
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Ödemeye **40 güne kadar** süre kazanırsın",
+       "gecikme": 4.2
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Şart: borcu **her ay tam** öde",
+       "boyut": 92,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Asgari ödersen faiz işler",
+       "boyut": 52,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "16-zarf-yontemi",
+   "baslik": "Zarf yöntemi: harcamayı kendiliğinden durdur ✉️ #shorts #bütçe",
+   "aciklama": "Maaşın harcama kısmını zarflara böl. Zarf bitince o kalem için harcama da biter. Basit ama çok etkili.\n\nHangi kalemde en çok harcıyorsun? Yorumla 👇\n\n#bütçe #zarfyöntemi #tasarruf #para #birikim",
+   "etiketler": [
+    "zarf yöntemi",
+    "bütçe",
+    "tasarruf",
+    "harcama kontrolü",
+    "para",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Harcamayı durduran **en basit yöntem**",
+       "boyut": 104,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 6.6,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "Harcama parasını **4 zarfa** böl",
+       "gecikme": 0.2
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "**Market, ulaşım, eğlence, diğer**",
+       "gecikme": 2.2
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "Zarf biterse **o ay o kalem biter**",
+       "gecikme": 4.2
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Nakit yoksa **uygulamada** yap",
+       "boyut": 92,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Bankanda ayrı hesaplar aç",
+       "boyut": 52,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "17-kusurat-birikimi",
+   "baslik": "Küsurat birikimi: fark etmeden yılda 5.400 TL 🪙 #shorts #birikim",
+   "aciklama": "Her alışverişi bir üst 10 TL'ye yuvarla, farkı kenara at. Günde ortalama 15 TL'lik fark ayda 450 TL, yılda yaklaşık 5.400 TL eder.\n\nDeneyecek misin? Yorumla 👇\n\n#birikim #tasarruf #para #kumbara #bütçe",
+   "etiketler": [
+    "küsurat birikimi",
+    "para biriktirme",
+    "birikim",
+    "tasarruf",
+    "kumbara",
+    "shorts"
+   ],
+   "sahneler": [
+    {
+     "sure": 2.4,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Fark etmeden **yılda 5.400 TL** biriktir",
+       "boyut": 104,
+       "gecikme": 0.0
+      }
+     ]
+    },
+    {
+     "sure": 6.6,
+     "ogeler": [
+      {
+       "tip": "adim",
+       "no": 1,
+       "metin": "37 TL harcadın, **40'a yuvarla**, 3 TL ayır",
+       "gecikme": 0.2
+      },
+      {
+       "tip": "adim",
+       "no": 2,
+       "metin": "Günde ortalama **15 TL** fark = ayda **450 TL**",
+       "gecikme": 2.2
+      },
+      {
+       "tip": "adim",
+       "no": 3,
+       "metin": "**12 ayda yaklaşık 5.400 TL**",
+       "gecikme": 4.2
+      }
+     ]
+    },
+    {
+     "sure": 3.2,
+     "ogeler": [
+      {
+       "tip": "baslik",
+       "metin": "Bazı bankalarda **otomatik** var",
+       "boyut": 92,
+       "gecikme": 0.0
+      },
+      {
+       "tip": "metin",
+       "metin": "Uygulamanda yuvarlama özelliğine bak",
+       "boyut": 50,
+       "gecikme": 0.8
+      }
+     ]
+    }
+   ]
   }
  ]
 }
