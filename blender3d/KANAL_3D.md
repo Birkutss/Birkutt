@@ -693,3 +693,5 @@ Kaynak: Data API anlık sayaçlar (22 Ara ~07 UTC) + Analytics (13–19 Ara veri
 - Amaç: görüntü yoğunluğu testi (KALITE §10 + §11). 320 parlak şeker bilye (8 renk), kum saati girdabında farklı hızlarda döner; alttan üste "tık tık" oturup gökkuşağı küreye dönüşür. Küre 7,65 sn'de tamamlanır (doruk son 0,35 sn), döngü başında patlar.
 - Betik: `blender3d/seker_kure.py` (denetimler: döngü kare-kare eşit, doruk son 0,3-0,6 sn, kürede bilye çakışması yok, en uzun sessizlik 22 kare).
 - Render: bulut CPU, `--carpan 0.75 --ornek 20`, ~24 sn/kare.
+
+- Render tamamlandı (22 Ara): 240 kare, CPU ~78 dk. Montaj sonrası tepe -0,7 dBFS → limiter (0.80) ile -14,2 LUFS / -1,9 dBFS. dongu_kontrol: dikiş 0.869 ≥ ardışık min 0.656, son 1 sn hareketi OK. Kuyruğa eklendi (hipnotik, 4. sırada).
