@@ -641,3 +641,22 @@ Zapier bağlantısı (16 Ara 2026 yeniden bağlandı): YouTube connection_id 02c
   - Yorum görevi trig_01P4jZE7rbgiGXQXU2bLmFko: kullanıcı kalıcı yetki verdi, cevaplar onay beklemeden gönderiliyor. Kanalın kendi ipucu/soru yorumlarının altına gelen izleyici yanıtları da cevaplanıyor (o yanıttan sonra kanal cevabı yoksa).
   - Yükleme görevi trig_01RgPB8MR9hwUCC7bnD4SszA: çift yükleme koruması eklendi ve görev yeniden açıldı. Aynı başlık kanalda varsa yükleme yok, kayıt `yayinda` yapılır; son video 5 saatten yeniyse slot atlanır (6 değil: 20:47→02:47 tam 6 saat, 6 saat kuralı her gece 02:47'yi atlatırdı). Kuyruk kaydı yüklemeden hemen sonra push edilir. 21 Ara 02:47 slotu görev kapalıyken geçti.
   - Üretim görevi trig_01Vbt5UNQZgBBQMkJF2GRzUx: format önceliği, kuyruk sırası ve sahne kuralları artık bu dosyadaki EN SON "Format önceliği" notundan ve KALITE_STANDARDI.md bölüm 10'dan okunuyor; eski sabit öncelik ve "parametre değiştirip tekrar etme" yasağı kaldırıldı. Soru yazısı ve ipucu yorumu yalnızca soru formatlarında.
+
+## Trafik kaynağı analizi: 22 Ara 2026
+
+Kaynak: YouTube Analytics API (insightTrafficSourceType). Günlük veri 19 Ara'da bitiyor (2–3 gün gecikme); B dönemi yalnız 18–19 Ara.
+
+| Kaynak | A: 13–17 Ara (gün başı izlenme) | B: 18–19 Ara (gün başı) | Değişim | İzlenme süresi dk/gün A → B | Ort. izlenme % A → B |
+|---|---|---|---|---|---|
+| Shorts akışı | 25.654 | 2.839 | −%89 | 2.726 → 238 (−%91) | 181 → 137 |
+| YouTube arama | 521 | 61 | −%88 | 55 → 5 | 160 → 117 |
+| Kanal sayfası | 108 | 33 | −%70 | 36 → 5 | |
+| Diğer (oynatma listesi, abone, bildirim, ses sayfası, ilgili video) | 63 | 24 | | | |
+
+- Düşüşün tamamı Shorts akışı hacminde; kaynak karışımı değişmedi (akış payı %97,0 → %95,5).
+- İzleyici başına tekrar izleme de düştü (ort. izlenme %181 → %137): akış daha az gösteriyor, gösterdiğinde daha az tekrar izleniyor.
+- Arama terimleri nişle ilgisiz ve seyrek (her biri ≤14 izlenme: "bhoot", "hantu", "бабайка", "police car for kids"...); arama kanalı bir büyüme kaynağı değil, sonuç çıkarılmadı.
+
+**Dağıtım testleri**
+- **T1 (= D9):** Sorusuz yoğun döngü (Hiç dolmayan delik 22 Ara 02:47, Domino sarmalı 23 Ara 02:47). Birincil: ilk 48 sa Shorts akışı izlenmesi, karşılaştırma 18–20 Ara videoları (1,0–1,7 bin). Koruma: ort. izlenme ≥ %160.
+- **T2 (arama/keşif kelimeleri):** Kazanan rakiplerin ortak ifadesi "Satisfying 3D Loop" + #oddlysatisfying. Sorusuz döngülerin başlık sonuna "| Satisfying 3D Loop", açıklamaya "oddly satisfying 3D loop" eklenir. Birincil: video başına 7 günlük YT_SEARCH izlenmesi (şu an ~8/video). Koruma: Shorts akışı izlenmesi düşmemeli.
