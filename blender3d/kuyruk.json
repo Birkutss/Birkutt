@@ -539,7 +539,7 @@
       "dosya": "videolar/3d-06-halkalar.mp4",
       "format": "hipnotik",
       "baslik": "Wait for all 12 rings to line up 🌀 | Satisfying 3D Loop #satisfying #shorts",
-      "aciklama": "12 rings, 12 different speeds... and one perfect moment when they all line up. 🌀 Did you catch it? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #hypnotic #3danimation #blender #loop #shorts",
+      "aciklama": "12 rings, 12 different speeds... and one perfect moment when they all line up. 🌀 It only lasts a blink, did you catch it? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #hypnotic #3danimation #blender #loop #shorts",
       "etiketler": [
         "satisfying",
         "hypnotic",
@@ -551,7 +551,7 @@
         "relaxing",
         "shorts"
       ],
-      "kanal_yorumu": "At what second do they ALL line up? ⏱️👇",
+      "kanal_yorumu": "They line up for less than half a second 👀 Did you catch it on the first watch?",
       "durum": "bekliyor",
       "lokalizasyon": {
         "id": {
@@ -571,7 +571,8 @@
           "description": "Giây thứ mấy tất cả thẳng hàng? ⏱️👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
         }
       },
-      "deney": "T2"
+      "deney": "T2",
+      "surum": "v2: hizalanma sona alındı (22 Ara), -14 LUFS"
     },
     {
       "dosya": "videolar/3d-20-domino-sarmal.mp4",

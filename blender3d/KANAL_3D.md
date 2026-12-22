@@ -680,3 +680,10 @@ Kaynak: Data API anlık sayaçlar (22 Ara ~07 UTC) + Analytics (13–19 Ara veri
 - Ancak 198–209 alan iki video da 6–7k'da kaldı: tekrar izleme tek başına yetmiyor; ilk üç video yeni kanal testi + yoğun döngü avantajı aldı.
 - Son 8 videonun hepsi ilk gün ~1k'ya gelip duruyor: akış ilk test kümesinden sonra genişletmiyor.
 - Yorumlar: 25 başlık kontrol edildi, cevapsız izleyici yorumu yok.
+
+## Aksiyon: tekrar izletme (22 Ara)
+
+- Halkalar (bugün 20:47) yeniden kesildi: hizalanma 5,0 sn'deydi, ardından 3 sn dağılma vardı; şimdi son 0,5 sn'de, döngü hareketle başa bağlanıyor. Ses -16,6 → -14,0 LUFS, tepe -1,4 dBFS. Kanal yorumu: "They line up for less than half a second 👀 Did you catch it on the first watch?"
+- KALITE §11 (tekrar izletme kuralları) ve `blender3d/dongu_kontrol.py` eklendi; üretim görevi KALITE'yi okuduğu için sonraki videolara otomatik uygulanır.
+- Domino sarmalı ve Ksilofon kontrolden geçti (dikiş ve son hareket OK); değişiklik gerekmedi.
+- Ölçüm: Halkalar v2'nin ort. izlenme %'si (hedef ≥170) 24–25 Ara'da Analytics'te.

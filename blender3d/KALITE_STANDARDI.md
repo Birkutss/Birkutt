@@ -114,3 +114,15 @@ Kurallar kanalın kendi verisinden çıkarıldı (YouTube Analytics API, 13–14
 - **Süre:** 9–15 sn (hipnotik), soru formatı 8–10 sn.
 - **Ses:** nesne başına kısa, temiz ASMR tıkı (ahşap/cam/plastik); melodi şart değil.
 - **Varyant serisi serbest:** hit olan bir fikrin anlamlı varyantı (sayı, malzeme, geometri, kamera, ses değişir) yeni video sayılır; nişin liderleri de böyle çalışıyor. Yasak olan: aynı renderı ya da yalnızca renk değişmiş kopyayı yeniden yüklemek.
+
+## 11. Tekrar izletme kuralları (v5, 22 Ara)
+
+Kanıt: kalma oranı (engaged/views) hit'lerde ve son videolarda aynı (~%35); fark tekrar izlemede (hit'ler ort. izlenme %178–209, son 8 video %122–165). Sonuç anından sonra izleyici kayboluyor (§1). Zorunlu:
+
+1. **Doruk sonda.** Hizalanma, sığma, sonuç gibi "doruk an" videonun son 0,3–0,6 sn'sine denk gelir; video doruktan hemen sonra kesilir ve döngü hareketle başa bağlanır. Doruktan sonra 0,5 sn'den uzun kalan sahne olmaz. Döngülü sahnede bu, render gerektirmez: videoyu doruk+0,2 sn noktasından döndürerek kes (Halkalar v2 örneği, `trim`+`concat`).
+2. **Doruk kısa.** Doruk anı ≤0,5 sn sürer: izleyici "kaçırdım mı?" diye tekrar izler.
+3. **İlk kare hareket içinde**, sonuç görünmez halde.
+4. **Kanal yorumu tekrar izleme ister**: ilk izlemede cevaplanamayan soru (tam saniyeyi yakala, say, döngünün başladığı yeri bul). "Hangisini seçtin?" gibi tek izlemede biten sorular yerine.
+5. **Ekran yazısı bir görev verir** ("Wait for…", "Count…", "Find the loop") ve görevin cevabı son saniyededir.
+6. **Kontrol:** her video yüklemeden önce `python3 blender3d/dongu_kontrol.py videolar/X.mp4` geçer (dikiş SSIM ≥ ardışık kare min.; son 1 sn hareket ≥ genel ortalamanın %30'u, aksi uyarı).
+7. Ölçüm: ort. izlenme % ≥ 170 hedef; 48 sa sonunda Analytics'ten video bazında kontrol edilir.
