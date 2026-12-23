@@ -218,11 +218,13 @@ def draw_element(layer, el, y, t_local):
 def render_video(spec, out_path):
     scenes = list(spec["sahneler"])
     if spec.get("abone_sonu", True):
-        scenes.append({"sure": 2.2, "ogeler": [
-            {"tip": "metin", "metin": "Her gün **1 para ipucu**", "boyut": 62,
-             "renk": [255, 255, 255]},
+        yarin = spec.get("yarin")
+        ust = (f"Yarın: **{yarin}**" if yarin else "Her gün **1 para ipucu**")
+        scenes.append({"sure": 2.4, "ogeler": [
+            {"tip": "metin", "metin": ust, "boyut": 58, "renk": [255, 255, 255]},
             {"tip": "abone", "gecikme": 0.3},
-            {"tip": "metin", "metin": "Kaçırmamak için", "boyut": 50, "gecikme": 0.6},
+            {"tip": "metin", "metin": "Kaçırmamak için abone ol", "boyut": 50,
+             "gecikme": 0.6},
         ]})
     total = sum(s["sure"] for s in scenes)
     n_frames = int(total * FPS)
@@ -232,9 +234,34 @@ def render_video(spec, out_path):
     brand = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     bd = ImageDraw.Draw(brand)
     bf = font(F_XBOLD, 40)
-    name = spec.get("kanal", "CEBE PARA KALIR")
-    bd.text(((W - bf.getlength(name)) / 2, 170), name, font=bf,
+    name = spec.get("kanal", "@cebeparakalir")
+    bd.text(((W - bf.getlength(name)) / 2, 150), name, font=bf,
             fill=GREEN + (255,))
+    if spec.get("seri_no"):
+        sf = font(F_XBOLD, 34)
+        st_ = f"PARA İPUCU #{spec['seri_no']}"
+        sw = sf.getlength(st_) + 48
+        sx = (W - sw) / 2
+        bd.rounded_rectangle([sx, 212, sx + sw, 264], radius=26,
+                             fill=ACCENT + (255,))
+        bd.text((sx + 24, 219), st_, font=sf, fill=(20, 30, 20, 255))
+
+    # Video boyunca alt şerit: abone hatırlatma (son sahne hariç)
+    serit = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(serit)
+    tf = font(F_XBOLD, 40)
+    yazi = "ABONE OL  ·  her gün 1 para ipucu"
+    tw = tf.getlength(yazi)
+    pw, ph = tw + 56 + 64, 84
+    px, py = (W - pw) / 2, SAFE_BOT - ph + 40
+    sd.rounded_rectangle([px, py, px + pw, py + ph], radius=42,
+                         fill=(204, 24, 30, 235))
+    cx, cy = px + 48, py + ph / 2
+    sd.polygon([(cx - 12, cy - 16), (cx - 12, cy + 16), (cx + 16, cy)],
+               fill=(255, 255, 255, 255))
+    sd.text((px + 84, py + (ph - 48) / 2), yazi, font=tf,
+            fill=(255, 255, 255, 255))
+    SERIT_BAS = 2.0
 
     # Sahne başlangıç zamanları ve öğe yerleşimi
     starts, acc = [], 0.0
@@ -302,6 +329,16 @@ def render_video(spec, out_path):
             a = layer.getchannel("A").point(lambda v: int(v * fade_left / 0.2))
             layer.putalpha(a)
         frame.alpha_composite(layer)
+
+        if spec.get("serit", True) and t >= SERIT_BAS and not (
+                spec.get("abone_sonu", True) and si == len(scenes) - 1):
+            k = min(1.0, (t - SERIT_BAS) / 0.3)
+            if k < 1.0:
+                sl = serit.copy()
+                sl.putalpha(sl.getchannel("A").point(lambda v: int(v * k)))
+                frame.alpha_composite(sl)
+            else:
+                frame.alpha_composite(serit)
 
         # alt ilerleme çubuğu
         fd = ImageDraw.Draw(frame)
