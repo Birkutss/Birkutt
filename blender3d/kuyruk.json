@@ -595,7 +595,7 @@
     "shorts"
    ],
    "kanal_yorumu": "How long did you watch before you noticed it never ends? 🌀👇",
-   "durum": "bekliyor",
+   "durum": "zamanlandi",
    "lokalizasyon": {
     "id": {
      "title": "Spiral domino yang tak pernah berakhir 🌀 | Satisfying 3D Loop #satisfying #shorts",
@@ -614,7 +614,9 @@
      "description": "Bạn xem bao lâu mới nhận ra nó không bao giờ kết thúc? 🌀👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    },
-   "deney": "T2"
+   "deney": "T2",
+   "video_id": "Cma4QW8hs2g",
+   "slot": "2026-12-24T17:47:00Z"
   },
   {
    "dosya": "videolar/3d-17-halka-ksilofon.mp4",
@@ -635,7 +637,7 @@
    ],
    "kanal_yorumu": "Hint: it's over 140 years old and sneaks up on you like a troll 👹 Name it 👇",
    "cevap": "In the Hall of the Mountain King (Edvard Grieg, Peer Gynt, 1875)",
-   "durum": "bekliyor",
+   "durum": "zamanlandi",
    "lokalizasyon": {
     "id": {
      "title": "Bola memainkan lagu terkenal di xilofon cincin 🎵 #satisfying #shorts",
@@ -653,7 +655,9 @@
      "title": "Quả bóng chơi giai điệu nổi tiếng trên đàn xylophone vòng 🎵 #satisfying #shorts",
      "description": "Quả bóng phát sáng chạy một vòng quanh 26 phím xylophone, mỗi phím một nốt. 🎶 Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "0iKqpkksGaw",
+   "slot": "2026-12-24T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-21-seker-kure.mp4",
