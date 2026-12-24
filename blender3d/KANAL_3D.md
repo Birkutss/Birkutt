@@ -725,3 +725,9 @@ Deneyler (her biri tek değişiklik):
 - E2 Hipnotik başlığa soru: Domino (düz "Wait/Never Ends" başlık) vs Şeker Küre başlığı soru biçiminde ("Can 320 candy balls snap into one perfect sphere? 🌈"). Birincil: engaged/views ve 48 sa izlenme. Koruma: ort. izlenme %.
 - E3 Soğuk açılış: bir sonraki yeni sahnede ilk kare en yoğun an (montaj --baslangic ile doruk öncesi en kalabalık kareden başlat), içerik aynı. Birincil: engaged/views (hedef ≥%40). Koruma: ort. izlenme % ≥150, döngü dikişi.
 Üretim kuralı: hipnotik en fazla 4 videoda 1; sıradaki üretimler soru formatları (sarkiyi_bil, sigacak_mi, hangisi_kazanir).
+
+### E1 başladı (24 Ara, kullanıcı onayı)
+- Akşam slotu: 25, 27, 29 Ara → 16:47 TSİ; 26, 28, 30 Ara → 20:47 TSİ (24 Ara Domino da 20:47 kolu). Gece slotu 02:47 değişmedi. 31 Ara'dan itibaren 20:47'ye döner.
+- Otomasyon: trig_01GpWsyw81ep5duxUexJBHDu (cron 02,03,13,15,16,17,20,21 :47 TSİ). Kayıtların "deney" alanına "E1: 16:47 / 20:47" işlenir.
+- Değerlendirme (31 Ara–1 Oca): her kolun 48 sa izlenme medyanı (birincil); ort. izlenme %, engaged/views (koruma). Formatlar iki kolda dengelenmeli; stok buna göre üretilmeli.
+- Risk: stok. 24 Ara itibarıyla yalnızca Şeker Küre "bekliyor"; 26 Ara 02:47'den sonrası boş. Üretim otomasyonu (eski günlük üretim görevi) 22 Ara'da kapandı ve yeniden kurulmadı.
