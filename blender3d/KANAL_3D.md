@@ -696,3 +696,11 @@ Kaynak: Data API anlık sayaçlar (22 Ara ~07 UTC) + Analytics (13–19 Ara veri
 - Render: bulut CPU, `--carpan 0.75 --ornek 20`, ~24 sn/kare.
 
 - Render tamamlandı (22 Ara): 240 kare, CPU ~78 dk. Montaj sonrası tepe -0,7 dBFS → limiter (0.80) ile -14,2 LUFS / -1,9 dBFS. dongu_kontrol: dikiş 0.869 ≥ ardışık min 0.656, son 1 sn hareketi OK. Kuyruğa eklendi (hipnotik, 4. sırada).
+
+## Yükleme otomasyonu v3 (24 Ara)
+- Sorun: Zapier upload_video, TSİ ~02:00–09:00 arası 429/throttled (23 Ara 03:15, 08:43, 24 Ara 02:48 TSİ başarısız; 20:49, 22:33, 23:39, 18:00 TSİ başarılı). Paylaşılan kota ABD günü sonunda tükeniyor, 11:00 TSİ'de sıfırlanıyor. Okuma/küçük yazmalar gece de çalışıyor.
+- Çözüm: tek görev (trig_01GpWsyw81ep5duxUexJBHDu, her çalışmada yeni oturum, Zapier ekli), saate göre rol:
+  - 13:47 / 15:47 / 17:47 HAZIRLIK: bugünkü 20:47 ve yarınki 02:47 slotları için private + publish_at ile yükle, lokalizasyon ekle, kuyrukta durum "zamanlandi".
+  - 20:47 / 21:47 ve 02:47 / 03:47 YAYIN: video hâlâ private ise status=public yap (zamanlama desteklenmezse yedek), yoksa doğrudan yüklemeyi dene; kanal yorumu + oynatma listesi.
+  - Durum her çalışmada kanaldan (uploads listesi UU-lkG_GdAat1o-_ZIFX3loA) okunur; push başarısız olsa bile çift yükleme olmaz.
+- Bildirim yalnızca yükleme/yayın olduğunda veya son yedek de başarısızsa.
