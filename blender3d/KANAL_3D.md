@@ -704,3 +704,24 @@ Kaynak: Data API anlık sayaçlar (22 Ara ~07 UTC) + Analytics (13–19 Ara veri
   - 20:47 / 21:47 ve 02:47 / 03:47 YAYIN: video hâlâ private ise status=public yap (zamanlama desteklenmezse yedek), yoksa doğrudan yüklemeyi dene; kanal yorumu + oynatma listesi.
   - Durum her çalışmada kanaldan (uploads listesi UU-lkG_GdAat1o-_ZIFX3loA) okunur; push başarısız olsa bile çift yükleme olmaz.
 - Bildirim yalnızca yükleme/yayın olduğunda veya son yedek de başarısızsa.
+
+## Shorts performans kohortu (24 Ara, youtube-shorts-performance)
+Kaynak: YouTube Analytics API (dimensions=video, 1–24 Ara; veri ~21 Ara'ya kadar dolu) + Data API anlık izlenme. Videolar 1–2. günde doyuyor, bu yüzden ömür boyu izlenme ≥2 gün yaşındaki videolar için eşit-yaş vekili. "Stayed to watch" API'de yok; engagedViews/views oranı vekil. 2025'ten beri views her başlatma/tekrarı sayar.
+
+| Kohort | n | Medyan izlenme | Medyan engaged/views | Medyan ort. izlenme % | Abone/1k |
+|---|---|---|---|---|---|
+| A 13–16 Ara | 6 | 16.869 | %34,6 | 189,7 | 0,25 |
+| B 17 Ara | 2 | 7.855 | %35,4 | 156,2 | 0,32 |
+| C 18–22 Ara | 9 | 1.318 | %34,5 | 140,2 | 0,26 |
+
+Bulgular:
+1. Kaydırmadan kalma oranı (engaged/views) tüm kohortlarda ~%34 sabit; düşüş giriş kancasından değil.
+2. Ort. izlenme % ile izlenme orta düzey ilişkili (r=0,53, log izlenme) ama tek başına yetmiyor: EE3DoJNFCr8 (Bardak şarkı, 20 Ara) kanal rekoru %222 yaptı, yine de 1,45k'da kaldı. 18 Ara'dan beri her video 1,0–1,7k tavanında: kanal düzeyinde besleme hacmi sorunu, içerik kalitesi tek açıklama değil.
+3. Hipnotik format en zayıf: 8k0h (14 Ara, hit döneminde bile) 1,4k / %27 engaged / %89; bzgf %28 engaged. Halkalar v2 ~1 günde 805. Kuyrukta Domino ve Şeker Küre de hipnotik: risk.
+4. Yayın saati karışık: hit dönemi 16:47 TSİ (13:47 UTC) slotu 5 videoda 1,4k–40,8k; 18 Ara'dan sonra kullanılmadı (20:47'ye geçildi). Tarih etkisiyle karışık, test gerekiyor.
+
+Deneyler (her biri tek değişiklik):
+- E1 Yayın saati: 6 gün boyunca 20:47 slotu ile 16:47 slotu dönüşümlü (formatlar dengeli). Birincil: 48 sa izlenme. Koruma: ort. izlenme %, engaged/views. 16:47 aynı zamanda kotanın taze olduğu saat (429 riski yok).
+- E2 Hipnotik başlığa soru: Domino (düz "Wait/Never Ends" başlık) vs Şeker Küre başlığı soru biçiminde ("Can 320 candy balls snap into one perfect sphere? 🌈"). Birincil: engaged/views ve 48 sa izlenme. Koruma: ort. izlenme %.
+- E3 Soğuk açılış: bir sonraki yeni sahnede ilk kare en yoğun an (montaj --baslangic ile doruk öncesi en kalabalık kareden başlat), içerik aynı. Birincil: engaged/views (hedef ≥%40). Koruma: ort. izlenme % ≥150, döngü dikişi.
+Üretim kuralı: hipnotik en fazla 4 videoda 1; sıradaki üretimler soru formatları (sarkiyi_bil, sigacak_mi, hangisi_kazanir).
