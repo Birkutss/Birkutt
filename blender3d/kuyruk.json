@@ -658,7 +658,7 @@
   {
    "dosya": "videolar/3d-21-seker-kure.mp4",
    "format": "hipnotik",
-   "baslik": "320 Candy Balls Snap Into One Perfect Sphere 🌈 | Satisfying 3D Loop #satisfying #shorts",
+   "baslik": "Can 320 candy balls snap into one perfect sphere? 🌈 #satisfying #shorts",
    "aciklama": "320 candy balls explode, swirl through a vortex... and click back into one perfect rainbow sphere. 🌈 It only lasts a blink, did you catch it? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #hypnotic #3danimation #blender #loop #shorts",
    "etiketler": [
     "satisfying",
@@ -675,23 +675,23 @@
    "durum": "bekliyor",
    "lokalizasyon": {
     "id": {
-     "title": "320 bola permen jadi satu bola sempurna 🌈 | Satisfying 3D Loop #satisfying #shorts",
+     "title": "Bisakah 320 bola permen jadi satu bola sempurna? 🌈 #satisfying #shorts",
      "description": "Kamu lihat pelanginya utuh? 👀👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
     },
     "pt": {
-     "title": "320 balas formam uma esfera perfeita 🌈 | Satisfying 3D Loop #satisfying #shorts",
+     "title": "320 balas conseguem formar uma esfera perfeita? 🌈 #satisfying #shorts",
      "description": "Você viu o arco-íris completo? 👀👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
     },
     "es": {
-     "title": "320 caramelos forman una esfera perfecta 🌈 | Satisfying 3D Loop #satisfying #shorts",
+     "title": "¿Pueden 320 caramelos formar una esfera perfecta? 🌈 #satisfying #shorts",
      "description": "¿Viste el arcoíris completo? 👀👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
     },
     "vi": {
-     "title": "320 viên kẹo ghép thành quả cầu hoàn hảo 🌈 | Satisfying 3D Loop #satisfying #shorts",
+     "title": "320 viên kẹo có ghép thành quả cầu hoàn hảo không? 🌈 #satisfying #shorts",
      "description": "Bạn có thấy cầu vồng trọn vẹn không? 👀👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    },
-   "deney": "T2 + yoğun sahne (320 nesne)",
+   "deney": "E2 (soru başlık, hipnotik) + yoğun sahne (320 nesne)",
    "surum": "v1 (22 Ara), CPU 0.75x/20 örnek, -14 LUFS, dongu_kontrol OK"
   }
  ],
