@@ -1,708 +1,747 @@
 {
- "aciklama": "Pixel Drop yayın kuyruğu. Yükleme görevi her slotta durum=bekliyor olan İLK kaydı yükler, durum=yayinda + video_id + tarih yazar.",
- "kanal_id": "UC-lkG_GdAat1o-_ZIFX3loA",
- "zapier_baglanti": "02ce1665-1ad4-812b-8ef4-338d5ecd8f10",
- "video_url_kok": "https://raw.githubusercontent.com/Birkutss/birkutt/claude/determined-cray-a7t9pl/",
- "oynatma_listeleri": {
-  "sigacak_mi": "PLM8ekR8PVlI0",
-  "sarkiyi_bil": "PLeGMi6tflt-w",
-  "hangisi_kazanir": "PLW1syWCI7XXA",
-  "hipnotik": "PLTqwfbEhckPQ"
- },
- "kayitlar": [
-  {
-   "dosya": "videolar/3d-02-bosluk-topu.mp4",
-   "format": "sigacak_mi",
-   "baslik": "Will the ball hit the only gap? 🎯 #satisfying #shorts",
-   "durum": "yayinda",
-   "video_id": "lyolUHxaI78",
-   "tarih": "2026-12-13T13:47:20Z"
+  "aciklama": "Pixel Drop yayın kuyruğu. Yükleme görevi her slotta durum=bekliyor olan İLK kaydı yükler, durum=yayinda + video_id + tarih yazar.",
+  "kanal_id": "UC-lkG_GdAat1o-_ZIFX3loA",
+  "zapier_baglanti": "02ce1665-1ad4-812b-8ef4-338d5ecd8f10",
+  "video_url_kok": "https://raw.githubusercontent.com/Birkutss/birkutt/claude/determined-cray-a7t9pl/",
+  "oynatma_listeleri": {
+    "sigacak_mi": "PLM8ekR8PVlI0",
+    "sarkiyi_bil": "PLeGMi6tflt-w",
+    "hangisi_kazanir": "PLW1syWCI7XXA",
+    "hipnotik": "PLTqwfbEhckPQ"
   },
-  {
-   "dosya": "videolar/3d-01-dalga-topu.mp4",
-   "format": "hipnotik",
-   "baslik": "646 cubes react to one bouncing ball 🌀 #satisfying #shorts",
-   "durum": "yayinda",
-   "video_id": "8k0h_EPCcUc",
-   "tarih": "2026-12-14T13:47:59Z"
-  },
-  {
-   "dosya": "videolar/3d-03-spiral-merdiven.mp4",
-   "format": "sarkiyi_bil",
-   "baslik": "Can you name this song? 🎵 #satisfying #shorts",
-   "aciklama": "Every step plays one note. 🎵 Do you know the song? Answer in the comments 👇\n\nCoded in Python, animated in Blender. The music is generated from code, note by note.\n\n#satisfying #oddlysatisfying #3danimation #blender #loop #music #shorts",
-   "etiketler": [
-    "satisfying",
-    "oddly satisfying",
-    "3d animation",
-    "blender",
-    "perfect loop",
-    "satisfying music",
-    "marble music",
-    "relaxing"
-   ],
-   "kanal_yorumu": "Hint: it's over 200 years old 🎼 Name the song 👇",
-   "durum": "yayinda",
-   "video_id": "co_s7MfHgMY",
-   "tarih": "2026-12-14T23:48:15Z"
-  },
-  {
-   "dosya": "videolar/3d-04-jole-kupler.mp4",
-   "format": "sigacak_mi",
-   "baslik": "Will the big jelly fit? 😳 #satisfying #shorts",
-   "aciklama": "Three perfect fits... then the big one. 😳 Did you think it would fit?\n\nCoded in Python, animated in Blender. Every squish and sound is generated from code.\n\n#satisfying #oddlysatisfying #3danimation #blender #jelly #asmr #shorts",
-   "etiketler": [
-    "satisfying",
-    "oddly satisfying",
-    "3d animation",
-    "blender",
-    "jelly",
-    "squishy",
-    "perfect fit",
-    "asmr",
-    "relaxing"
-   ],
-   "kanal_yorumu": "Be honest: did you think it would fit? 👇 Yes or No",
-   "durum": "yayinda",
-   "video_id": "t04kyuPX7s4",
-   "tarih": "2026-12-15T13:48:46Z"
-  },
-  {
-   "dosya": "videolar/3d-05-bilye-yarisi.mp4",
-   "format": "hangisi_kazanir",
-   "baslik": "Which marble wins? Pick one before it starts 🏁 #satisfying #shorts",
-   "aciklama": "4 marbles, 4 lanes, one photo finish. 🏁 Which color did you pick?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "marble race",
-    "satisfying",
-    "which one wins",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "loop",
-    "marble run",
-    "shorts"
-   ],
-   "kanal_yorumu": "Pick your color BEFORE the gate opens 👇 🔵 🩷 💚 💛",
-   "durum": "yayinda",
-   "video_id": "gPkh2qyTyBU",
-   "tarih": "2026-12-15T23:48:31Z"
-  },
-  {
-   "dosya": "videolar/3d-07-halka-atma.mp4",
-   "format": "sigacak_mi",
-   "baslik": "Will the ring land on the peg? 🎯 Will it fit? #2 #satisfying #shorts",
-   "aciklama": "Three throws, one peg. 🎯 Which throw did you think would make it?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #ringtoss #willitfit #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "ring toss",
-    "will it fit",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Be honest: which throw did you bet on? 1️⃣ 2️⃣ or 3️⃣ 👇",
-   "durum": "yayinda",
-   "video_id": "4WTX8CAGUq8",
-   "tarih": "2026-12-16T13:48:47Z"
-  },
-  {
-   "dosya": "videolar/3d-08-domino-melodi.mp4",
-   "format": "sarkiyi_bil",
-   "baslik": "Can you name the song these dominoes play? 🎵 #satisfying #shorts",
-   "aciklama": "Every domino is one note. 🎹 Can you name the song before the loop ends?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #dominoes #namethesong #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "dominoes",
-    "name the song",
-    "guess the song",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Hint: a famous piano piece with a person's name in the title 🎹 Name it 👇",
-   "durum": "yayinda",
-   "video_id": "YhAQOP3mE4o",
-   "tarih": "2026-12-16T23:48:45Z",
-   "cevap": "Für Elise (Beethoven)"
-  },
-  {
-   "dosya": "videolar/3d-09-huni-yarisi.mp4",
-   "format": "hangisi_kazanir",
-   "baslik": "Which color falls in first? Pick one before it starts 🏁 #satisfying #shorts",
-   "aciklama": "Four balls, one funnel, one hole. 🏁 Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #funnel #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "funnel race",
-    "marble race",
-    "which one wins",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Pick your color BEFORE the gates open 👇 🔴 🟢 🔵 🟡",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Warna mana yang jatuh duluan? Pilih sebelum mulai 🏁 #satisfying #shorts",
-     "description": "Empat bola, satu corong, satu lubang. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+  "kayitlar": [
+    {
+      "dosya": "videolar/3d-02-bosluk-topu.mp4",
+      "format": "sigacak_mi",
+      "baslik": "Will the ball hit the only gap? 🎯 #satisfying #shorts",
+      "durum": "yayinda",
+      "video_id": "lyolUHxaI78",
+      "tarih": "2026-12-13T13:47:20Z"
     },
-    "pt": {
-     "title": "Qual cor cai primeiro? Escolha antes de começar 🏁 #satisfying #shorts",
-     "description": "Quatro bolas, um funil, um buraco. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    {
+      "dosya": "videolar/3d-01-dalga-topu.mp4",
+      "format": "hipnotik",
+      "baslik": "646 cubes react to one bouncing ball 🌀 #satisfying #shorts",
+      "durum": "yayinda",
+      "video_id": "8k0h_EPCcUc",
+      "tarih": "2026-12-14T13:47:59Z"
     },
-    "es": {
-     "title": "¿Qué color cae primero? Elige antes de empezar 🏁 #satisfying #shorts",
-     "description": "Cuatro bolas, un embudo, un agujero. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    {
+      "dosya": "videolar/3d-03-spiral-merdiven.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name this song? 🎵 #satisfying #shorts",
+      "aciklama": "Every step plays one note. 🎵 Do you know the song? Answer in the comments 👇\n\nCoded in Python, animated in Blender. The music is generated from code, note by note.\n\n#satisfying #oddlysatisfying #3danimation #blender #loop #music #shorts",
+      "etiketler": [
+        "satisfying",
+        "oddly satisfying",
+        "3d animation",
+        "blender",
+        "perfect loop",
+        "satisfying music",
+        "marble music",
+        "relaxing"
+      ],
+      "kanal_yorumu": "Hint: it's over 200 years old 🎼 Name the song 👇",
+      "durum": "yayinda",
+      "video_id": "co_s7MfHgMY",
+      "tarih": "2026-12-14T23:48:15Z"
     },
-    "vi": {
-     "title": "Màu nào rơi vào trước? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
-     "description": "Bốn quả bóng, một cái phễu, một cái lỗ. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    {
+      "dosya": "videolar/3d-04-jole-kupler.mp4",
+      "format": "sigacak_mi",
+      "baslik": "Will the big jelly fit? 😳 #satisfying #shorts",
+      "aciklama": "Three perfect fits... then the big one. 😳 Did you think it would fit?\n\nCoded in Python, animated in Blender. Every squish and sound is generated from code.\n\n#satisfying #oddlysatisfying #3danimation #blender #jelly #asmr #shorts",
+      "etiketler": [
+        "satisfying",
+        "oddly satisfying",
+        "3d animation",
+        "blender",
+        "jelly",
+        "squishy",
+        "perfect fit",
+        "asmr",
+        "relaxing"
+      ],
+      "kanal_yorumu": "Be honest: did you think it would fit? 👇 Yes or No",
+      "durum": "yayinda",
+      "video_id": "t04kyuPX7s4",
+      "tarih": "2026-12-15T13:48:46Z"
+    },
+    {
+      "dosya": "videolar/3d-05-bilye-yarisi.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "Which marble wins? Pick one before it starts 🏁 #satisfying #shorts",
+      "aciklama": "4 marbles, 4 lanes, one photo finish. 🏁 Which color did you pick?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "marble race",
+        "satisfying",
+        "which one wins",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "loop",
+        "marble run",
+        "shorts"
+      ],
+      "kanal_yorumu": "Pick your color BEFORE the gate opens 👇 🔵 🩷 💚 💛",
+      "durum": "yayinda",
+      "video_id": "gPkh2qyTyBU",
+      "tarih": "2026-12-15T23:48:31Z"
+    },
+    {
+      "dosya": "videolar/3d-07-halka-atma.mp4",
+      "format": "sigacak_mi",
+      "baslik": "Will the ring land on the peg? 🎯 Will it fit? #2 #satisfying #shorts",
+      "aciklama": "Three throws, one peg. 🎯 Which throw did you think would make it?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #ringtoss #willitfit #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "ring toss",
+        "will it fit",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Be honest: which throw did you bet on? 1️⃣ 2️⃣ or 3️⃣ 👇",
+      "durum": "yayinda",
+      "video_id": "4WTX8CAGUq8",
+      "tarih": "2026-12-16T13:48:47Z"
+    },
+    {
+      "dosya": "videolar/3d-08-domino-melodi.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name the song these dominoes play? 🎵 #satisfying #shorts",
+      "aciklama": "Every domino is one note. 🎹 Can you name the song before the loop ends?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #dominoes #namethesong #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "dominoes",
+        "name the song",
+        "guess the song",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: a famous piano piece with a person's name in the title 🎹 Name it 👇",
+      "durum": "yayinda",
+      "video_id": "YhAQOP3mE4o",
+      "tarih": "2026-12-16T23:48:45Z",
+      "cevap": "Für Elise (Beethoven)"
+    },
+    {
+      "dosya": "videolar/3d-09-huni-yarisi.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "Which color falls in first? Pick one before it starts 🏁 #satisfying #shorts",
+      "aciklama": "Four balls, one funnel, one hole. 🏁 Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #funnel #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "funnel race",
+        "marble race",
+        "which one wins",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Pick your color BEFORE the gates open 👇 🔴 🟢 🔵 🟡",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Warna mana yang jatuh duluan? Pilih sebelum mulai 🏁 #satisfying #shorts",
+          "description": "Empat bola, satu corong, satu lubang. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Qual cor cai primeiro? Escolha antes de começar 🏁 #satisfying #shorts",
+          "description": "Quatro bolas, um funil, um buraco. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Qué color cae primero? Elige antes de empezar 🏁 #satisfying #shorts",
+          "description": "Cuatro bolas, un embudo, un agujero. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Màu nào rơi vào trước? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
+          "description": "Bốn quả bóng, một cái phễu, một cái lỗ. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "jhYB3MuAICI",
+      "tarih": "2026-12-17T13:48:41Z"
+    },
+    {
+      "dosya": "videolar/3d-10-piyano-toplar.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name the song these balls play? 🎵 Name the song #3 #satisfying #shorts",
+      "aciklama": "Every ball hits one piano key. 🎹 Can you name the song before the last chord?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #piano #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "name the song",
+        "guess the song",
+        "piano",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: you'll hear this one a LOT this month ❄️ Name it 👇",
+      "cevap": "Jingle Bells (James Lord Pierpont, 1857)",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bisakah kamu tebak lagu yang dimainkan bola-bola ini? 🎵 #satisfying #shorts",
+          "description": "Setiap bola memukul satu tuts piano. 🎹 Tebak lagunya sebelum akor terakhir!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Você sabe que música essas bolas tocam? 🎵 #satisfying #shorts",
+          "description": "Cada bola toca uma tecla do piano. 🎹 Adivinhe a música antes do último acorde!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Sabes qué canción tocan estas bolas? 🎵 #satisfying #shorts",
+          "description": "Cada bola toca una tecla del piano. 🎹 ¡Adivina la canción antes del último acorde!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Bạn có đoán được bài hát mà những quả bóng này chơi? 🎵 #satisfying #shorts",
+          "description": "Mỗi quả bóng gõ một phím đàn piano. 🎹 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "yQn7Y4vJ3Sg",
+      "tarih": "2026-12-17T23:48:45Z"
+    },
+    {
+      "dosya": "videolar/3d-11-zigzag-yaris.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "4 towers, 4 zig-zags: which ball wins? Pick before it starts 🏁 #satisfying #shorts",
+      "aciklama": "Fewer ramps = steeper, but every turn costs speed. 🏁 Which tower is fastest? Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #whichonewins #physics #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "marble race",
+        "which one wins",
+        "zig zag",
+        "physics",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Pick your tower BEFORE the gates open 👇 🔴 🟡 🔵 🟢 (did the result surprise you?)",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "4 menara, 4 zig-zag: bola mana yang menang? Pilih sebelum mulai 🏁 #satisfying #shorts",
+          "description": "Lebih sedikit tanjakan = lebih curam, tapi setiap belokan memperlambat. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "4 torres, 4 zigue-zagues: qual bola vence? Escolha antes 🏁 #satisfying #shorts",
+          "description": "Menos rampas = mais inclinação, mas cada curva custa velocidade. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "4 torres, 4 zigzags: ¿qué bola gana? Elige antes de empezar 🏁 #satisfying #shorts",
+          "description": "Menos rampas = más pendiente, pero cada curva cuesta velocidad. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "4 tháp, 4 đường zig-zag: bóng nào thắng? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
+          "description": "Ít dốc hơn = dốc đứng hơn, nhưng mỗi khúc cua làm chậm lại. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "urq8uvzyzDM",
+      "tarih": "2026-12-18T17:48:59Z"
+    },
+    {
+      "dosya": "videolar/3d-12-muzik-kutusu.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name the song this music box plays? 🎵 Name the song #4 #satisfying #shorts",
+      "aciklama": "Golden pins pluck a steel comb, one note at a time. 🎶 Can you name the melody before the final chord?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #musicbox #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "name the song",
+        "guess the song",
+        "music box",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "relaxing",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: almost everyone has heard this as a baby 👶 Name it 👇",
+      "cevap": "Brahms' Lullaby (Wiegenlied, Johannes Brahms, 1868)",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bisakah kamu tebak lagu kotak musik ini? 🎵 #satisfying #shorts",
+          "description": "Pin emas memetik sisir baja, satu nada demi satu nada. 🎶 Tebak lagunya sebelum akor terakhir!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Você sabe que música essa caixinha toca? 🎵 #satisfying #shorts",
+          "description": "Pinos dourados tocam um pente de aço, nota por nota. 🎶 Adivinhe a música antes do último acorde!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Sabes qué canción toca esta caja de música? 🎵 #satisfying #shorts",
+          "description": "Pines dorados pulsan un peine de acero, nota a nota. 🎶 ¡Adivina la canción antes del último acorde!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Bạn có đoán được bài hát của hộp nhạc này? 🎵 #satisfying #shorts",
+          "description": "Những chiếc chốt vàng gảy lược thép, từng nốt một. 🎶 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "YuHM1hxSHKU",
+      "tarih": "2026-12-18T23:48:51Z"
+    },
+    {
+      "dosya": "videolar/3d-13-egri-yaris.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "Straight, curved or deep: which ramp wins? Pick before it starts 🏁 #satisfying #shorts",
+      "aciklama": "Same start, same finish, 4 different shapes. 🏁 The shortest path isn't always the fastest. Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #whichonewins #physics #brachistochrone #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "marble race",
+        "which one wins",
+        "brachistochrone",
+        "cycloid",
+        "physics",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Pick your ramp BEFORE the gates open 👇 🔴 🟡 🔵 🟢 (the straight one is NOT what you think)",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Lurus, melengkung atau dalam: lintasan mana yang menang? 🏁 #satisfying #shorts",
+          "description": "Start sama, finis sama, 4 bentuk berbeda. Jalur terpendek belum tentu tercepat. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Reta, curva ou funda: qual rampa vence? Escolha antes 🏁 #satisfying #shorts",
+          "description": "Mesma largada, mesma chegada, 4 formatos. O caminho mais curto nem sempre é o mais rápido. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "Recta, curva o profunda: ¿qué rampa gana? Elige antes 🏁 #satisfying #shorts",
+          "description": "Misma salida, misma meta, 4 formas. El camino más corto no siempre es el más rápido. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Thẳng, cong hay sâu: đường dốc nào thắng? Chọn trước 🏁 #satisfying #shorts",
+          "description": "Cùng xuất phát, cùng đích, 4 hình dạng. Đường ngắn nhất chưa chắc nhanh nhất. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "nFIElFabAdc",
+      "tarih": "2026-12-19T17:49:00Z"
+    },
+    {
+      "dosya": "videolar/3d-15-yildiz-delik.mp4",
+      "format": "sigacak_mi",
+      "baslik": "Will any of them fit through the star hole? ⭐ Will it fit? #3 #satisfying #shorts",
+      "aciklama": "A cube, a cylinder and a star take turns at the star-shaped hole. ⭐ Which one makes it into the bowl?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #willitfit #shapes #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "will it fit",
+        "shape sorter",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "star",
+        "relaxing",
+        "shorts"
+      ],
+      "kanal_yorumu": "Be honest: did you think the star would make it? ⭐ Yes or no 👇",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Apakah ada yang muat lewat lubang bintang? ⭐ #satisfying #shorts",
+          "description": "Kubus, silinder, dan bintang bergiliran mencoba lubang berbentuk bintang. ⭐ Mana yang berhasil masuk ke mangkuk?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Algum deles passa pelo buraco de estrela? ⭐ #satisfying #shorts",
+          "description": "Um cubo, um cilindro e uma estrela tentam o buraco em forma de estrela. ⭐ Qual chega até a tigela?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Alguno cabe por el agujero de estrella? ⭐ #satisfying #shorts",
+          "description": "Un cubo, un cilindro y una estrella prueban el agujero con forma de estrella. ⭐ ¿Cuál llega al cuenco?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Có khối nào lọt qua lỗ ngôi sao không? ⭐ #satisfying #shorts",
+          "description": "Khối lập phương, hình trụ và ngôi sao lần lượt thử lỗ hình ngôi sao. ⭐ Khối nào rơi được vào bát?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "UpR8TSz6I0c",
+      "tarih": "2026-12-19T23:48:45Z"
+    },
+    {
+      "dosya": "videolar/3d-14-bardak-melodi.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name the song these glasses play? 🎵 #satisfying #shorts",
+      "aciklama": "A glowing ball hops up a staircase of water glasses, one note per glass. 🎶 Can you name the melody before it loops?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #glassmusic #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "name the song",
+        "guess the song",
+        "water glasses",
+        "glass music",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: you probably sang this before you could read 🌙 Name it 👇",
+      "cevap": "Twinkle Twinkle Little Star (French folk tune \"Ah! vous dirai-je, maman\", 1761)",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bisakah kamu tebak lagu dari gelas-gelas ini? 🎵 #satisfying #shorts",
+          "description": "Bola bercahaya melompat menaiki tangga gelas air, satu nada per gelas. 🎶 Tebak lagunya sebelum berulang!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Você sabe que música esses copos tocam? 🎵 #satisfying #shorts",
+          "description": "Uma bola brilhante sobe uma escada de copos d'água, uma nota por copo. 🎶 Adivinhe a música antes de recomeçar!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Sabes qué canción tocan estos vasos? 🎵 #satisfying #shorts",
+          "description": "Una bola brillante sube una escalera de vasos de agua, una nota por vaso. 🎶 ¡Adivina la canción antes de que se repita!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Bạn có đoán được bài hát của những chiếc ly này? 🎵 #satisfying #shorts",
+          "description": "Quả bóng phát sáng nhảy lên cầu thang ly nước, mỗi ly một nốt. 🎶 Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "EE3DoJNFCr8",
+      "tarih": "2026-12-20T19:33:26Z"
+    },
+    {
+      "dosya": "videolar/3d-16-plinko-yaris.mp4",
+      "format": "hangisi_kazanir",
+      "baslik": "Which color wins? Pick one before it starts 🏁 #satisfying #shorts",
+      "aciklama": "Four balls, four lanes, ten rows of pegs. Every bounce can flip the lead. 🏁 Pick your color before they drop!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #plinko #marblerace #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "which one wins",
+        "marble race",
+        "plinko",
+        "color race",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "The lead changes 3 times 👀 Which color did you pick? 🔴🟡🔵🟢",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Warna mana yang sampai duluan? Pilih sebelum mulai 🏁 #satisfying #shorts",
+          "description": "Empat bola, empat jalur, sepuluh baris paku. Setiap pantulan bisa membalik posisi. 🏁 Pilih warnamu!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Qual cor chega primeiro? Escolha antes de começar 🏁 #satisfying #shorts",
+          "description": "Quatro bolas, quatro pistas, dez fileiras de pinos. Cada quique pode virar a liderança. 🏁 Escolha sua cor!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Qué color llega primero? Elige antes de que empiece 🏁 #satisfying #shorts",
+          "description": "Cuatro bolas, cuatro carriles, diez filas de clavos. Cada rebote puede cambiar al líder. 🏁 ¡Elige tu color!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Màu nào xuống đích trước? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
+          "description": "Bốn quả bóng, bốn làn, mười hàng đinh. Mỗi cú nảy có thể đổi người dẫn đầu. 🏁 Chọn màu của bạn!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "k3uk30HWQjM",
+      "tarih": "2026-12-20T20:39:22Z"
+    },
+    {
+      "dosya": "videolar/3d-18-halka-gecis.mp4",
+      "format": "sigacak_mi",
+      "baslik": "The ball never stops, but can it pass every gap? 🎯 #satisfying #shorts",
+      "aciklama": "Five spinning discs, one gap each. The ball has to wait for every gap to line up. 🎯 Will it make it before the shutter slams?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #willitfit #timing #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "will it fit",
+        "will it make it",
+        "only gap",
+        "timing puzzle",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Did you think it would make it on the first try? 😅 Watch the last disc 👀",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Akankah bola lolos semua celah? 🎯 #satisfying #shorts",
+          "description": "Lima cakram berputar, masing-masing satu celah. Bola harus menunggu semua celah sejajar. 🎯 Akankah lolos sebelum penutup terbanting?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "A bola vai passar por todas as frestas? 🎯 #satisfying #shorts",
+          "description": "Cinco discos girando, uma fresta em cada. A bola precisa esperar todas se alinharem. 🎯 Será que passa antes da trava fechar?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Logrará la bola pasar por todos los huecos? 🎯 #satisfying #shorts",
+          "description": "Cinco discos girando, un hueco en cada uno. La bola debe esperar a que todos se alineen. 🎯 ¿Pasará antes de que la compuerta se cierre?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Quả bóng có lọt qua mọi khe hở không? 🎯 #satisfying #shorts",
+          "description": "Năm đĩa quay, mỗi đĩa một khe. Quả bóng phải chờ mọi khe thẳng hàng. 🎯 Liệu nó có lọt qua trước khi cửa đóng sầm?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "Kw4ctQpScx8",
+      "tarih": "2026-12-21T17:49:46Z"
+    },
+    {
+      "dosya": "videolar/3d-19-delik-dolmaz.mp4",
+      "format": "hipnotik",
+      "baslik": "200 Marbles, One Hole That Never Fills 🕳️ #satisfying #shorts",
+      "aciklama": "200 glass marbles fill a honeycomb board ring by ring, from the outside in. Every cell gets one... except the hole in the middle. 🕳️ Where does the last marble go?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #marbles #asmr #perfectloop #3danimation #blender #shorts",
+      "etiketler": [
+        "marbles",
+        "glass marbles",
+        "marble asmr",
+        "one hole",
+        "never fills",
+        "honeycomb",
+        "satisfying",
+        "oddly satisfying",
+        "perfect loop",
+        "infinite loop",
+        "3d animation",
+        "blender",
+        "shorts"
+      ],
+      "kanal_yorumu": "How many boards deep do you think it goes? 🕳️ Guess below 👇",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "200 Kelereng, Satu Lubang yang Tak Pernah Penuh 🕳️ #satisfying #shorts",
+          "description": "200 kelereng kaca mengisi papan sarang lebah, cincin demi cincin dari luar ke dalam. Semua sel terisi... kecuali lubang di tengah. 🕳️ Ke mana kelereng terakhir pergi?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "200 Bolinhas de Gude, Um Buraco Que Nunca Enche 🕳️ #satisfying #shorts",
+          "description": "200 bolinhas de vidro enchem um tabuleiro de favo de mel, anel por anel, de fora para dentro. Todas as casas são preenchidas... menos o buraco do meio. 🕳️ Para onde vai a última bolinha?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "200 Canicas, Un Hoyo Que Nunca Se Llena 🕳️ #satisfying #shorts",
+          "description": "200 canicas de vidrio llenan un tablero de panal, anillo por anillo, de afuera hacia adentro. Todas las celdas se llenan... menos el hoyo del centro. 🕳️ ¿A dónde va la última canica?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "200 Viên Bi, Một Lỗ Không Bao Giờ Đầy 🕳️ #satisfying #shorts",
+          "description": "200 viên bi thủy tinh lấp đầy bàn tổ ong, từng vòng một từ ngoài vào trong. Ô nào cũng có bi... trừ cái lỗ ở giữa. 🕳️ Viên bi cuối cùng đi đâu?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "bzgfa3MtsZM",
+      "tarih": "2026-12-21T23:49:59Z"
+    },
+    {
+      "dosya": "videolar/3d-06-halkalar.mp4",
+      "format": "hipnotik",
+      "baslik": "Wait for all 12 rings to line up 🌀 | Satisfying 3D Loop #satisfying #shorts",
+      "aciklama": "12 rings, 12 different speeds... and one perfect moment when they all line up. 🌀 It only lasts a blink, did you catch it? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #hypnotic #3danimation #blender #loop #shorts",
+      "etiketler": [
+        "satisfying",
+        "hypnotic",
+        "pendulum wave",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "relaxing",
+        "shorts"
+      ],
+      "kanal_yorumu": "They line up for less than half a second 👀 Did you catch it on the first watch?",
+      "durum": "yayinda",
+      "lokalizasyon": {
+        "id": {
+          "title": "Tunggu sampai 12 cincin sejajar 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "Di detik ke berapa semuanya sejajar? ⏱️👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Espere os 12 anéis se alinharem 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "Em que segundo TODOS se alinham? ⏱️👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "Espera a que los 12 anillos se alineen 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "¿En qué segundo se alinean TODOS? ⏱️👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Chờ 12 chiếc vòng thẳng hàng 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "Giây thứ mấy tất cả thẳng hàng? ⏱️👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "deney": "T2",
+      "surum": "v2: hizalanma sona alındı (22 Ara), -14 LUFS",
+      "video_id": "B3bw5QMGFtk",
+      "tarih": "2026-12-23T15:00:38Z"
+    },
+    {
+      "dosya": "videolar/3d-20-domino-sarmal.mp4",
+      "format": "hipnotik",
+      "baslik": "The Domino Spiral That Never Ends 🌀 | Satisfying 3D Loop #satisfying #shorts",
+      "aciklama": "The dominoes keep falling... but the spiral never runs out. 🌀 Can you find where it loops? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #dominoes #hypnotic #3danimation #blender #loop #shorts",
+      "etiketler": [
+        "satisfying",
+        "dominoes",
+        "domino spiral",
+        "hypnotic",
+        "perfect loop",
+        "infinite loop",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "asmr",
+        "shorts"
+      ],
+      "kanal_yorumu": "How long did you watch before you noticed it never ends? 🌀👇",
+      "durum": "zamanlandi",
+      "lokalizasyon": {
+        "id": {
+          "title": "Spiral domino yang tak pernah berakhir 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "Berapa lama kamu menonton sebelum sadar ini tidak pernah berakhir? 🌀👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "A espiral de dominós que nunca termina 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "Quanto tempo você assistiu até perceber que nunca termina? 🌀👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "La espiral de dominós que nunca termina 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "¿Cuánto tiempo miraste antes de notar que nunca termina? 🌀👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Vòng xoắn domino không bao giờ kết thúc 🌀 | Satisfying 3D Loop #satisfying #shorts",
+          "description": "Bạn xem bao lâu mới nhận ra nó không bao giờ kết thúc? 🌀👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "deney": "T2",
+      "video_id": "Cma4QW8hs2g",
+      "slot": "2026-12-24T17:47:00Z"
+    },
+    {
+      "dosya": "videolar/3d-17-halka-ksilofon.mp4",
+      "format": "sarkiyi_bil",
+      "baslik": "Can you name the song this ring plays? 🎵 #satisfying #shorts",
+      "aciklama": "A glowing ball runs one lap around a ring of 26 xylophone bars, one note per bar. 🎶 Can you name the tune before it loops?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #xylophone #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "name the song",
+        "guess the song",
+        "xylophone",
+        "marble music",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "shorts"
+      ],
+      "kanal_yorumu": "Hint: it's over 140 years old and sneaks up on you like a troll 👹 Name it 👇",
+      "cevap": "In the Hall of the Mountain King (Edvard Grieg, Peer Gynt, 1875)",
+      "durum": "zamanlandi",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bola memainkan lagu terkenal di xilofon cincin 🎵 #satisfying #shorts",
+          "description": "Bola bercahaya berputar satu putaran di cincin 26 bilah xilofon, satu nada per bilah. 🎶 Tebak lagunya sebelum berulang!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "Uma bola toca uma música famosa num xilofone em anel 🎵 #satisfying #shorts",
+          "description": "Uma bola brilhante dá uma volta num anel de 26 teclas de xilofone, uma nota por tecla. 🎶 Adivinhe a música antes de recomeçar!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "Una bola toca una canción famosa en un xilófono en anillo 🎵 #satisfying #shorts",
+          "description": "Una bola brillante da una vuelta a un anillo de 26 láminas de xilófono, una nota por lámina. 🎶 ¡Adivina la canción antes de que se repita!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Quả bóng chơi giai điệu nổi tiếng trên đàn xylophone vòng 🎵 #satisfying #shorts",
+          "description": "Quả bóng phát sáng chạy một vòng quanh 26 phím xylophone, mỗi phím một nốt. 🎶 Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "video_id": "0iKqpkksGaw",
+      "slot": "2026-12-24T23:47:00Z"
+    },
+    {
+      "dosya": "videolar/3d-21-seker-kure.mp4",
+      "format": "hipnotik",
+      "baslik": "Can 320 candy balls snap into one perfect sphere? 🌈 #satisfying #shorts",
+      "aciklama": "320 candy balls explode, swirl through a vortex... and click back into one perfect rainbow sphere. 🌈 It only lasts a blink, did you catch it? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #hypnotic #3danimation #blender #loop #shorts",
+      "etiketler": [
+        "satisfying",
+        "oddly satisfying",
+        "candy",
+        "rainbow sphere",
+        "3d animation",
+        "blender",
+        "perfect loop",
+        "relaxing",
+        "shorts"
+      ],
+      "kanal_yorumu": "They snap together for less than half a second 👀 Did you see the full rainbow?",
+      "durum": "bekliyor",
+      "lokalizasyon": {
+        "id": {
+          "title": "Bisakah 320 bola permen jadi satu bola sempurna? 🌈 #satisfying #shorts",
+          "description": "Kamu lihat pelanginya utuh? 👀👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "320 balas conseguem formar uma esfera perfeita? 🌈 #satisfying #shorts",
+          "description": "Você viu o arco-íris completo? 👀👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Pueden 320 caramelos formar una esfera perfecta? 🌈 #satisfying #shorts",
+          "description": "¿Viste el arcoíris completo? 👀👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "320 viên kẹo có ghép thành quả cầu hoàn hảo không? 🌈 #satisfying #shorts",
+          "description": "Bạn có thấy cầu vồng trọn vẹn không? 👀👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      },
+      "deney": "E2 (soru başlık, hipnotik) + yoğun sahne (320 nesne)",
+      "surum": "v1 (22 Ara), CPU 0.75x/20 örnek, -14 LUFS, dongu_kontrol OK"
+    },
+    {
+      "dosya": "videolar/3d-22-son-kup.mp4",
+      "format": "sigacak_mi",
+      "baslik": "Will the last cube fit? 🧊 #satisfying #shorts",
+      "aciklama": "125 candy cubes, one box, one last gap. The golden cube comes in crooked... 🧊 Will it fit?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #willitfit #perfectfit #3danimation #blender #loop #oddlysatisfying #shorts",
+      "etiketler": [
+        "will it fit",
+        "perfect fit",
+        "last piece",
+        "satisfying",
+        "3d animation",
+        "blender",
+        "oddly satisfying",
+        "perfect loop",
+        "cubes",
+        "shorts"
+      ],
+      "kanal_yorumu": "It missed the first time 😬 Did you think it would make it? 👀",
+      "durum": "bekliyor",
+      "deney": "E3 (soğuk açılış: ilk kare dolu kutu)",
+      "lokalizasyon": {
+        "id": {
+          "title": "Apakah kubus terakhir muat? 🧊 #satisfying #shorts",
+          "description": "125 kubus permen, satu kotak, satu celah terakhir. Kubus emas datang miring... 🧊 Akankah muat?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "pt": {
+          "title": "O último cubo vai caber? 🧊 #satisfying #shorts",
+          "description": "125 cubos de bala, uma caixa, um último espaço. O cubo dourado vem torto... 🧊 Será que cabe?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "es": {
+          "title": "¿Cabrá el último cubo? 🧊 #satisfying #shorts",
+          "description": "125 cubos de caramelo, una caja, un último hueco. El cubo dorado llega torcido... 🧊 ¿Cabrá?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+        },
+        "vi": {
+          "title": "Khối cuối cùng có vừa không? 🧊 #satisfying #shorts",
+          "description": "125 khối kẹo, một hộp, một khe cuối cùng. Khối vàng rơi xuống bị lệch... 🧊 Liệu có vừa?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+        }
+      }
     }
-   },
-   "video_id": "jhYB3MuAICI",
-   "tarih": "2026-12-17T13:48:41Z"
-  },
-  {
-   "dosya": "videolar/3d-10-piyano-toplar.mp4",
-   "format": "sarkiyi_bil",
-   "baslik": "Can you name the song these balls play? 🎵 Name the song #3 #satisfying #shorts",
-   "aciklama": "Every ball hits one piano key. 🎹 Can you name the song before the last chord?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #piano #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "name the song",
-    "guess the song",
-    "piano",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Hint: you'll hear this one a LOT this month ❄️ Name it 👇",
-   "cevap": "Jingle Bells (James Lord Pierpont, 1857)",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Bisakah kamu tebak lagu yang dimainkan bola-bola ini? 🎵 #satisfying #shorts",
-     "description": "Setiap bola memukul satu tuts piano. 🎹 Tebak lagunya sebelum akor terakhir!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Você sabe que música essas bolas tocam? 🎵 #satisfying #shorts",
-     "description": "Cada bola toca uma tecla do piano. 🎹 Adivinhe a música antes do último acorde!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "¿Sabes qué canción tocan estas bolas? 🎵 #satisfying #shorts",
-     "description": "Cada bola toca una tecla del piano. 🎹 ¡Adivina la canción antes del último acorde!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Bạn có đoán được bài hát mà những quả bóng này chơi? 🎵 #satisfying #shorts",
-     "description": "Mỗi quả bóng gõ một phím đàn piano. 🎹 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "yQn7Y4vJ3Sg",
-   "tarih": "2026-12-17T23:48:45Z"
-  },
-  {
-   "dosya": "videolar/3d-11-zigzag-yaris.mp4",
-   "format": "hangisi_kazanir",
-   "baslik": "4 towers, 4 zig-zags: which ball wins? Pick before it starts 🏁 #satisfying #shorts",
-   "aciklama": "Fewer ramps = steeper, but every turn costs speed. 🏁 Which tower is fastest? Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #whichonewins #physics #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "marble race",
-    "which one wins",
-    "zig zag",
-    "physics",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Pick your tower BEFORE the gates open 👇 🔴 🟡 🔵 🟢 (did the result surprise you?)",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "4 menara, 4 zig-zag: bola mana yang menang? Pilih sebelum mulai 🏁 #satisfying #shorts",
-     "description": "Lebih sedikit tanjakan = lebih curam, tapi setiap belokan memperlambat. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "4 torres, 4 zigue-zagues: qual bola vence? Escolha antes 🏁 #satisfying #shorts",
-     "description": "Menos rampas = mais inclinação, mas cada curva custa velocidade. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "4 torres, 4 zigzags: ¿qué bola gana? Elige antes de empezar 🏁 #satisfying #shorts",
-     "description": "Menos rampas = más pendiente, pero cada curva cuesta velocidad. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "4 tháp, 4 đường zig-zag: bóng nào thắng? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
-     "description": "Ít dốc hơn = dốc đứng hơn, nhưng mỗi khúc cua làm chậm lại. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "urq8uvzyzDM",
-   "tarih": "2026-12-18T17:48:59Z"
-  },
-  {
-   "dosya": "videolar/3d-12-muzik-kutusu.mp4",
-   "format": "sarkiyi_bil",
-   "baslik": "Can you name the song this music box plays? 🎵 Name the song #4 #satisfying #shorts",
-   "aciklama": "Golden pins pluck a steel comb, one note at a time. 🎶 Can you name the melody before the final chord?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #musicbox #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "name the song",
-    "guess the song",
-    "music box",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "relaxing",
-    "shorts"
-   ],
-   "kanal_yorumu": "Hint: almost everyone has heard this as a baby 👶 Name it 👇",
-   "cevap": "Brahms' Lullaby (Wiegenlied, Johannes Brahms, 1868)",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Bisakah kamu tebak lagu kotak musik ini? 🎵 #satisfying #shorts",
-     "description": "Pin emas memetik sisir baja, satu nada demi satu nada. 🎶 Tebak lagunya sebelum akor terakhir!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Você sabe que música essa caixinha toca? 🎵 #satisfying #shorts",
-     "description": "Pinos dourados tocam um pente de aço, nota por nota. 🎶 Adivinhe a música antes do último acorde!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "¿Sabes qué canción toca esta caja de música? 🎵 #satisfying #shorts",
-     "description": "Pines dorados pulsan un peine de acero, nota a nota. 🎶 ¡Adivina la canción antes del último acorde!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Bạn có đoán được bài hát của hộp nhạc này? 🎵 #satisfying #shorts",
-     "description": "Những chiếc chốt vàng gảy lược thép, từng nốt một. 🎶 Đoán tên bài hát trước hợp âm cuối!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "YuHM1hxSHKU",
-   "tarih": "2026-12-18T23:48:51Z"
-  },
-  {
-   "dosya": "videolar/3d-13-egri-yaris.mp4",
-   "format": "hangisi_kazanir",
-   "baslik": "Straight, curved or deep: which ramp wins? Pick before it starts 🏁 #satisfying #shorts",
-   "aciklama": "Same start, same finish, 4 different shapes. 🏁 The shortest path isn't always the fastest. Pick your color before the gates open!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #marblerace #whichonewins #physics #brachistochrone #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "marble race",
-    "which one wins",
-    "brachistochrone",
-    "cycloid",
-    "physics",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Pick your ramp BEFORE the gates open 👇 🔴 🟡 🔵 🟢 (the straight one is NOT what you think)",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Lurus, melengkung atau dalam: lintasan mana yang menang? 🏁 #satisfying #shorts",
-     "description": "Start sama, finis sama, 4 bentuk berbeda. Jalur terpendek belum tentu tercepat. Pilih warnamu SEBELUM gerbang terbuka 👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Reta, curva ou funda: qual rampa vence? Escolha antes 🏁 #satisfying #shorts",
-     "description": "Mesma largada, mesma chegada, 4 formatos. O caminho mais curto nem sempre é o mais rápido. Escolha sua cor ANTES do portão abrir 👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "Recta, curva o profunda: ¿qué rampa gana? Elige antes 🏁 #satisfying #shorts",
-     "description": "Misma salida, misma meta, 4 formas. El camino más corto no siempre es el más rápido. Elige tu color ANTES de que se abra la puerta 👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Thẳng, cong hay sâu: đường dốc nào thắng? Chọn trước 🏁 #satisfying #shorts",
-     "description": "Cùng xuất phát, cùng đích, 4 hình dạng. Đường ngắn nhất chưa chắc nhanh nhất. Chọn màu TRƯỚC KHI cổng mở 👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "nFIElFabAdc",
-   "tarih": "2026-12-19T17:49:00Z"
-  },
-  {
-   "dosya": "videolar/3d-15-yildiz-delik.mp4",
-   "format": "sigacak_mi",
-   "baslik": "Will any of them fit through the star hole? ⭐ Will it fit? #3 #satisfying #shorts",
-   "aciklama": "A cube, a cylinder and a star take turns at the star-shaped hole. ⭐ Which one makes it into the bowl?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #willitfit #shapes #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "will it fit",
-    "shape sorter",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "star",
-    "relaxing",
-    "shorts"
-   ],
-   "kanal_yorumu": "Be honest: did you think the star would make it? ⭐ Yes or no 👇",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Apakah ada yang muat lewat lubang bintang? ⭐ #satisfying #shorts",
-     "description": "Kubus, silinder, dan bintang bergiliran mencoba lubang berbentuk bintang. ⭐ Mana yang berhasil masuk ke mangkuk?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Algum deles passa pelo buraco de estrela? ⭐ #satisfying #shorts",
-     "description": "Um cubo, um cilindro e uma estrela tentam o buraco em forma de estrela. ⭐ Qual chega até a tigela?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "¿Alguno cabe por el agujero de estrella? ⭐ #satisfying #shorts",
-     "description": "Un cubo, un cilindro y una estrella prueban el agujero con forma de estrella. ⭐ ¿Cuál llega al cuenco?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Có khối nào lọt qua lỗ ngôi sao không? ⭐ #satisfying #shorts",
-     "description": "Khối lập phương, hình trụ và ngôi sao lần lượt thử lỗ hình ngôi sao. ⭐ Khối nào rơi được vào bát?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "UpR8TSz6I0c",
-   "tarih": "2026-12-19T23:48:45Z"
-  },
-  {
-   "dosya": "videolar/3d-14-bardak-melodi.mp4",
-   "format": "sarkiyi_bil",
-   "baslik": "Can you name the song these glasses play? 🎵 #satisfying #shorts",
-   "aciklama": "A glowing ball hops up a staircase of water glasses, one note per glass. 🎶 Can you name the melody before it loops?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #glassmusic #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "name the song",
-    "guess the song",
-    "water glasses",
-    "glass music",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Hint: you probably sang this before you could read 🌙 Name it 👇",
-   "cevap": "Twinkle Twinkle Little Star (French folk tune \"Ah! vous dirai-je, maman\", 1761)",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Bisakah kamu tebak lagu dari gelas-gelas ini? 🎵 #satisfying #shorts",
-     "description": "Bola bercahaya melompat menaiki tangga gelas air, satu nada per gelas. 🎶 Tebak lagunya sebelum berulang!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Você sabe que música esses copos tocam? 🎵 #satisfying #shorts",
-     "description": "Uma bola brilhante sobe uma escada de copos d'água, uma nota por copo. 🎶 Adivinhe a música antes de recomeçar!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "¿Sabes qué canción tocan estos vasos? 🎵 #satisfying #shorts",
-     "description": "Una bola brillante sube una escalera de vasos de agua, una nota por vaso. 🎶 ¡Adivina la canción antes de que se repita!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Bạn có đoán được bài hát của những chiếc ly này? 🎵 #satisfying #shorts",
-     "description": "Quả bóng phát sáng nhảy lên cầu thang ly nước, mỗi ly một nốt. 🎶 Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "EE3DoJNFCr8",
-   "tarih": "2026-12-20T19:33:26Z"
-  },
-  {
-   "dosya": "videolar/3d-16-plinko-yaris.mp4",
-   "format": "hangisi_kazanir",
-   "baslik": "Which color wins? Pick one before it starts 🏁 #satisfying #shorts",
-   "aciklama": "Four balls, four lanes, ten rows of pegs. Every bounce can flip the lead. 🏁 Pick your color before they drop!\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #plinko #marblerace #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "which one wins",
-    "marble race",
-    "plinko",
-    "color race",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "The lead changes 3 times 👀 Which color did you pick? 🔴🟡🔵🟢",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Warna mana yang sampai duluan? Pilih sebelum mulai 🏁 #satisfying #shorts",
-     "description": "Empat bola, empat jalur, sepuluh baris paku. Setiap pantulan bisa membalik posisi. 🏁 Pilih warnamu!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Qual cor chega primeiro? Escolha antes de começar 🏁 #satisfying #shorts",
-     "description": "Quatro bolas, quatro pistas, dez fileiras de pinos. Cada quique pode virar a liderança. 🏁 Escolha sua cor!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "¿Qué color llega primero? Elige antes de que empiece 🏁 #satisfying #shorts",
-     "description": "Cuatro bolas, cuatro carriles, diez filas de clavos. Cada rebote puede cambiar al líder. 🏁 ¡Elige tu color!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Màu nào xuống đích trước? Chọn trước khi bắt đầu 🏁 #satisfying #shorts",
-     "description": "Bốn quả bóng, bốn làn, mười hàng đinh. Mỗi cú nảy có thể đổi người dẫn đầu. 🏁 Chọn màu của bạn!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "k3uk30HWQjM",
-   "tarih": "2026-12-20T20:39:22Z"
-  },
-  {
-   "dosya": "videolar/3d-18-halka-gecis.mp4",
-   "format": "sigacak_mi",
-   "baslik": "The ball never stops, but can it pass every gap? 🎯 #satisfying #shorts",
-   "aciklama": "Five spinning discs, one gap each. The ball has to wait for every gap to line up. 🎯 Will it make it before the shutter slams?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #willitfit #timing #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "will it fit",
-    "will it make it",
-    "only gap",
-    "timing puzzle",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Did you think it would make it on the first try? 😅 Watch the last disc 👀",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Akankah bola lolos semua celah? 🎯 #satisfying #shorts",
-     "description": "Lima cakram berputar, masing-masing satu celah. Bola harus menunggu semua celah sejajar. 🎯 Akankah lolos sebelum penutup terbanting?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "A bola vai passar por todas as frestas? 🎯 #satisfying #shorts",
-     "description": "Cinco discos girando, uma fresta em cada. A bola precisa esperar todas se alinharem. 🎯 Será que passa antes da trava fechar?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "¿Logrará la bola pasar por todos los huecos? 🎯 #satisfying #shorts",
-     "description": "Cinco discos girando, un hueco en cada uno. La bola debe esperar a que todos se alineen. 🎯 ¿Pasará antes de que la compuerta se cierre?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Quả bóng có lọt qua mọi khe hở không? 🎯 #satisfying #shorts",
-     "description": "Năm đĩa quay, mỗi đĩa một khe. Quả bóng phải chờ mọi khe thẳng hàng. 🎯 Liệu nó có lọt qua trước khi cửa đóng sầm?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "Kw4ctQpScx8",
-   "tarih": "2026-12-21T17:49:46Z"
-  },
-  {
-   "dosya": "videolar/3d-19-delik-dolmaz.mp4",
-   "format": "hipnotik",
-   "baslik": "200 Marbles, One Hole That Never Fills 🕳️ #satisfying #shorts",
-   "aciklama": "200 glass marbles fill a honeycomb board ring by ring, from the outside in. Every cell gets one... except the hole in the middle. 🕳️ Where does the last marble go?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #marbles #asmr #perfectloop #3danimation #blender #shorts",
-   "etiketler": [
-    "marbles",
-    "glass marbles",
-    "marble asmr",
-    "one hole",
-    "never fills",
-    "honeycomb",
-    "satisfying",
-    "oddly satisfying",
-    "perfect loop",
-    "infinite loop",
-    "3d animation",
-    "blender",
-    "shorts"
-   ],
-   "kanal_yorumu": "How many boards deep do you think it goes? 🕳️ Guess below 👇",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "200 Kelereng, Satu Lubang yang Tak Pernah Penuh 🕳️ #satisfying #shorts",
-     "description": "200 kelereng kaca mengisi papan sarang lebah, cincin demi cincin dari luar ke dalam. Semua sel terisi... kecuali lubang di tengah. 🕳️ Ke mana kelereng terakhir pergi?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "200 Bolinhas de Gude, Um Buraco Que Nunca Enche 🕳️ #satisfying #shorts",
-     "description": "200 bolinhas de vidro enchem um tabuleiro de favo de mel, anel por anel, de fora para dentro. Todas as casas são preenchidas... menos o buraco do meio. 🕳️ Para onde vai a última bolinha?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "200 Canicas, Un Hoyo Que Nunca Se Llena 🕳️ #satisfying #shorts",
-     "description": "200 canicas de vidrio llenan un tablero de panal, anillo por anillo, de afuera hacia adentro. Todas las celdas se llenan... menos el hoyo del centro. 🕳️ ¿A dónde va la última canica?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "200 Viên Bi, Một Lỗ Không Bao Giờ Đầy 🕳️ #satisfying #shorts",
-     "description": "200 viên bi thủy tinh lấp đầy bàn tổ ong, từng vòng một từ ngoài vào trong. Ô nào cũng có bi... trừ cái lỗ ở giữa. 🕳️ Viên bi cuối cùng đi đâu?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "bzgfa3MtsZM",
-   "tarih": "2026-12-21T23:49:59Z"
-  },
-  {
-   "dosya": "videolar/3d-06-halkalar.mp4",
-   "format": "hipnotik",
-   "baslik": "Wait for all 12 rings to line up 🌀 | Satisfying 3D Loop #satisfying #shorts",
-   "aciklama": "12 rings, 12 different speeds... and one perfect moment when they all line up. 🌀 It only lasts a blink, did you catch it? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #hypnotic #3danimation #blender #loop #shorts",
-   "etiketler": [
-    "satisfying",
-    "hypnotic",
-    "pendulum wave",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "relaxing",
-    "shorts"
-   ],
-   "kanal_yorumu": "They line up for less than half a second 👀 Did you catch it on the first watch?",
-   "durum": "yayinda",
-   "lokalizasyon": {
-    "id": {
-     "title": "Tunggu sampai 12 cincin sejajar 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "Di detik ke berapa semuanya sejajar? ⏱️👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Espere os 12 anéis se alinharem 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "Em que segundo TODOS se alinham? ⏱️👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "Espera a que los 12 anillos se alineen 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "¿En qué segundo se alinean TODOS? ⏱️👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Chờ 12 chiếc vòng thẳng hàng 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "Giây thứ mấy tất cả thẳng hàng? ⏱️👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "deney": "T2",
-   "surum": "v2: hizalanma sona alındı (22 Ara), -14 LUFS",
-   "video_id": "B3bw5QMGFtk",
-   "tarih": "2026-12-23T15:00:38Z"
-  },
-  {
-   "dosya": "videolar/3d-20-domino-sarmal.mp4",
-   "format": "hipnotik",
-   "baslik": "The Domino Spiral That Never Ends 🌀 | Satisfying 3D Loop #satisfying #shorts",
-   "aciklama": "The dominoes keep falling... but the spiral never runs out. 🌀 Can you find where it loops? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #dominoes #hypnotic #3danimation #blender #loop #shorts",
-   "etiketler": [
-    "satisfying",
-    "dominoes",
-    "domino spiral",
-    "hypnotic",
-    "perfect loop",
-    "infinite loop",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "asmr",
-    "shorts"
-   ],
-   "kanal_yorumu": "How long did you watch before you noticed it never ends? 🌀👇",
-   "durum": "zamanlandi",
-   "lokalizasyon": {
-    "id": {
-     "title": "Spiral domino yang tak pernah berakhir 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "Berapa lama kamu menonton sebelum sadar ini tidak pernah berakhir? 🌀👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "A espiral de dominós que nunca termina 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "Quanto tempo você assistiu até perceber que nunca termina? 🌀👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "La espiral de dominós que nunca termina 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "¿Cuánto tiempo miraste antes de notar que nunca termina? 🌀👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Vòng xoắn domino không bao giờ kết thúc 🌀 | Satisfying 3D Loop #satisfying #shorts",
-     "description": "Bạn xem bao lâu mới nhận ra nó không bao giờ kết thúc? 🌀👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "deney": "T2",
-   "video_id": "Cma4QW8hs2g",
-   "slot": "2026-12-24T17:47:00Z"
-  },
-  {
-   "dosya": "videolar/3d-17-halka-ksilofon.mp4",
-   "format": "sarkiyi_bil",
-   "baslik": "Can you name the song this ring plays? 🎵 #satisfying #shorts",
-   "aciklama": "A glowing ball runs one lap around a ring of 26 xylophone bars, one note per bar. 🎶 Can you name the tune before it loops?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #xylophone #3danimation #blender #loop #oddlysatisfying #shorts",
-   "etiketler": [
-    "name the song",
-    "guess the song",
-    "xylophone",
-    "marble music",
-    "satisfying",
-    "3d animation",
-    "blender",
-    "oddly satisfying",
-    "perfect loop",
-    "shorts"
-   ],
-   "kanal_yorumu": "Hint: it's over 140 years old and sneaks up on you like a troll 👹 Name it 👇",
-   "cevap": "In the Hall of the Mountain King (Edvard Grieg, Peer Gynt, 1875)",
-   "durum": "zamanlandi",
-   "lokalizasyon": {
-    "id": {
-     "title": "Bola memainkan lagu terkenal di xilofon cincin 🎵 #satisfying #shorts",
-     "description": "Bola bercahaya berputar satu putaran di cincin 26 bilah xilofon, satu nada per bilah. 🎶 Tebak lagunya sebelum berulang!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "Uma bola toca uma música famosa num xilofone em anel 🎵 #satisfying #shorts",
-     "description": "Uma bola brilhante dá uma volta num anel de 26 teclas de xilofone, uma nota por tecla. 🎶 Adivinhe a música antes de recomeçar!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "Una bola toca una canción famosa en un xilófono en anillo 🎵 #satisfying #shorts",
-     "description": "Una bola brillante da una vuelta a un anillo de 26 láminas de xilófono, una nota por lámina. 🎶 ¡Adivina la canción antes de que se repita!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "Quả bóng chơi giai điệu nổi tiếng trên đàn xylophone vòng 🎵 #satisfying #shorts",
-     "description": "Quả bóng phát sáng chạy một vòng quanh 26 phím xylophone, mỗi phím một nốt. 🎶 Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "video_id": "0iKqpkksGaw",
-   "slot": "2026-12-24T23:47:00Z"
-  },
-  {
-   "dosya": "videolar/3d-21-seker-kure.mp4",
-   "format": "hipnotik",
-   "baslik": "Can 320 candy balls snap into one perfect sphere? 🌈 #satisfying #shorts",
-   "aciklama": "320 candy balls explode, swirl through a vortex... and click back into one perfect rainbow sphere. 🌈 It only lasts a blink, did you catch it? An oddly satisfying 3D loop.\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #oddlysatisfying #hypnotic #3danimation #blender #loop #shorts",
-   "etiketler": [
-    "satisfying",
-    "oddly satisfying",
-    "candy",
-    "rainbow sphere",
-    "3d animation",
-    "blender",
-    "perfect loop",
-    "relaxing",
-    "shorts"
-   ],
-   "kanal_yorumu": "They snap together for less than half a second 👀 Did you see the full rainbow?",
-   "durum": "bekliyor",
-   "lokalizasyon": {
-    "id": {
-     "title": "Bisakah 320 bola permen jadi satu bola sempurna? 🌈 #satisfying #shorts",
-     "description": "Kamu lihat pelanginya utuh? 👀👇\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "pt": {
-     "title": "320 balas conseguem formar uma esfera perfeita? 🌈 #satisfying #shorts",
-     "description": "Você viu o arco-íris completo? 👀👇\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "es": {
-     "title": "¿Pueden 320 caramelos formar una esfera perfecta? 🌈 #satisfying #shorts",
-     "description": "¿Viste el arcoíris completo? 👀👇\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
-    },
-    "vi": {
-     "title": "320 viên kẹo có ghép thành quả cầu hoàn hảo không? 🌈 #satisfying #shorts",
-     "description": "Bạn có thấy cầu vồng trọn vẹn không? 👀👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
-    }
-   },
-   "deney": "E2 (soru başlık, hipnotik) + yoğun sahne (320 nesne)",
-   "surum": "v1 (22 Ara), CPU 0.75x/20 örnek, -14 LUFS, dongu_kontrol OK"
-  }
- ],
- "lokalizasyon_dilleri": [
-  "id",
-  "pt",
-  "es",
-  "vi"
- ]
+  ],
+  "lokalizasyon_dilleri": [
+    "id",
+    "pt",
+    "es",
+    "vi"
+  ]
 }
