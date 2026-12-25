@@ -770,3 +770,4 @@ E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–
 - **Yükleme + yorum:** trig_01GpWsyw81ep5duxUexJBHDu (Zapier ekli). Yükleme düzeni v3 ile aynı; 13:47 ve 21:47 çalışmaları ayrıca yorumları cevaplar ve 24 saati dolan şarkı cevaplarını açıklar.
 - **Günlük üretim (23:11):** trig_01PUJRDXzFu49UXeEXx13HYb; **haftalık analiz (Pzt 11:23):** trig_0161ZFPBpAEB1iTXuuD52xL5. İkisi de kalıcı üretim oturumuna bağlı: session_016oQn2W4RmgfsjE8N3jCPTR. **Bu oturum silinirse iki görev de durur** (22 Ara'da olan buydu).
 - Yorum sabitleme API'de yok; artık kullanıcıdan istenmiyor.
+- **Yarım kalırsa:** `taslak_kayitlar.json` içindeki videolar (3d-23 `renk_tupleri.py`, 3d-24 `diyafram.py`, 3d-25 `ziplama_yuzde.py`) ana oturumda render ediliyor. Dosyası `videolar/`de ya da kaydı kuyrukta yoksa günlük üretim önce onları render edip kontrol eder ve kuyruğa bu kayıtlarla ekler. 3d-25'in ışığı son haliyle önizlenmedi, ilk karelere bakılmalı.
