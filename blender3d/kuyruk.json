@@ -934,6 +934,45 @@
      "description": "3, 4, 6, 8, 12 góc... cùng một dốc, cùng một lực đẩy. Hình nào lăn được đến cuối đầu tiên? Hãy nhìn kỹ hình cuối cùng. 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    }
+  },
+  {
+   "dosya": "videolar/3d-28-kac-derece.mp4",
+   "format": "hangisi_kazanir",
+   "baslik": "Which one slides last? 🧊🪵🪨 Pick before it tilts #satisfying #shorts",
+   "aciklama": "Stone, ice, rubber, wood, steel... one board, tilting degree by degree. Which one holds on the longest? Pick before it starts. 👀\n\nEvery slide is calculated with real friction physics. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #physics #friction #3danimation #blender #oddlysatisfying #shorts",
+   "etiketler": [
+    "which one slides last",
+    "friction test",
+    "ice vs wood vs steel",
+    "physics simulation",
+    "satisfying",
+    "3d animation",
+    "blender",
+    "oddly satisfying",
+    "pick one",
+    "shorts"
+   ],
+   "kanal_yorumu": "One of these five never actually slides... did you catch which one? 👀👇",
+   "durum": "bekliyor",
+   "deney": "E1 (hangisi kazanır, soru + sürpriz son)",
+   "lokalizasyon": {
+    "id": {
+     "title": "Mana yang meluncur paling akhir? 🧊🪵🪨 #satisfying #shorts",
+     "description": "Batu, es, karet, kayu, baja... satu papan yang makin miring. Mana yang bertahan paling lama? Pilih sebelum mulai. 👀\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "Qual escorrega por último? 🧊🪵🪨 #satisfying #shorts",
+     "description": "Pedra, gelo, borracha, madeira, aço... uma tábua inclinando grau a grau. Qual aguenta mais tempo? Escolha antes de começar. 👀\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Cuál se desliza al final? 🧊🪵🪨 #satisfying #shorts",
+     "description": "Piedra, hielo, goma, madera, acero... una tabla que se inclina grado a grado. ¿Cuál aguanta más? Elige antes de que empiece. 👀\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Khối nào trượt cuối cùng? 🧊🪵🪨 #satisfying #shorts",
+     "description": "Đá, băng, cao su, gỗ, thép... một tấm ván nghiêng dần từng độ. Khối nào trụ được lâu nhất? Hãy chọn trước khi bắt đầu. 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
   }
  ],
  "lokalizasyon_dilleri": [
