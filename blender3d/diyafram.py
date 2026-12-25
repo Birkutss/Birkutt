@@ -11,7 +11,7 @@ iniş 4: 5,40 · alt diyafram 6,00'da kapanmaya başlar · aç 4: 7,10 · geçi�
 Kullanım:
     python3 blender3d/diyafram.py --cikti cikti/diyafram --onizleme --kareler 1,16,60,175,215,227,232
     python3 blender3d/diyafram.py --cikti cikti/diyafram --carpan 0.75 --ornek 20     (CPU)
-    python3 blender3d/montaj.py cikti/diyafram --video videolar/3d-24-diyafram.mp4 --yazi "WILL IT MAKE\\nIT THROUGH?"
+    python3 blender3d/montaj.py cikti/diyafram --video videolar/3d-24-diyafram.mp4 --yazi "WILL IT MAKE IT?"
 """
 import argparse
 import json
@@ -204,15 +204,15 @@ def sahne_kur(carpan, ornek):
 
     w = bpy.data.worlds.new("Dunya")
     w.use_nodes = True
-    w.node_tree.nodes["Background"].inputs[0].default_value = (0.035, 0.035, 0.06, 1)
+    w.node_tree.nodes["Background"].inputs[0].default_value = (0.06, 0.03, 0.16, 1)
     sc.world = w
 
-    renkler = [(1.0, 0.2, 0.3), (1.0, 0.55, 0.1), (0.2, 0.85, 0.45), (0.2, 0.55, 1.0), (0.95, 0.8, 0.3)]
+    renkler = [(1.0, 0.03, 0.10), (1.0, 0.26, 0.01), (0.02, 0.75, 0.16), (0.01, 0.30, 1.0), (1.0, 0.62, 0.01)]
     kasa = malz("Kasa", (0.05, 0.05, 0.07), 0.0, 0.35, 1.0)
     TT = zamanlar()
     for j, z in enumerate(ZD):
-        km = malz(f"Kanat{j}", renkler[j], 0.7, 0.3, 0.6)
-        km2 = malz(f"KanatKoyu{j}", tuple(0.75 * c for c in renkler[j]), 0.7, 0.36, 0.6)
+        km = malz(f"Kanat{j}", renkler[j], 0.1, 0.3, 0.6)
+        km2 = malz(f"KanatKoyu{j}", tuple(0.6 * c for c in renkler[j]), 0.1, 0.36, 0.6)
         piv = bpy.data.objects.new(f"Diyafram{j}", None)
         sc.collection.objects.link(piv)
         piv.location = (0, 0, z - KAL / 2)
@@ -243,17 +243,21 @@ def sahne_kur(carpan, ornek):
         h.data.materials.append(kasa)
         bpy.ops.object.shade_smooth()
 
-    # bilye: krom
+    # bilye
     bpy.ops.mesh.primitive_uv_sphere_add(radius=RB, segments=48, ring_count=24, location=(0, 0, 5))
     b = bpy.context.active_object
     bpy.ops.object.shade_smooth()
-    b.data.materials.append(malz("Krom", (0.95, 0.95, 0.97), 1.0, 0.05))
+    inci = malz("Inci", (1.0, 0.95, 0.88), 0.0, 0.12, 1.0)     # parlak inci: koyu zeminde de okunur
+    pb = inci.node_tree.nodes["Principled BSDF"]
+    pb.inputs["Emission Color"].default_value = (1.0, 0.85, 0.65, 1)
+    pb.inputs["Emission Strength"].default_value = 0.35
+    b.data.materials.append(inci)
     b.keyframe_insert("location", frame=1)
     doldur(b, "location", 2, [bilye_z(t) for t in TT])   # döngü sarması yok: kare dışı konumlar kadraj dışında
 
     for ad, en, boy, konum, rot, renk in [
-        ("Anahtar", 800, 4.0, (-4.0, -5.0, 5.0), (55, 0, -38), (1.0, 0.94, 0.88)),
-        ("Dolgu", 300, 5.0, (5.0, -4.0, 0.0), (85, 0, 50), (0.85, 0.9, 1.0)),
+        ("Anahtar", 1300, 4.0, (-4.0, -5.0, 5.0), (55, 0, -38), (1.0, 0.94, 0.88)),
+        ("Dolgu", 500, 5.0, (5.0, -4.0, 0.0), (85, 0, 50), (0.85, 0.9, 1.0)),
         ("Arka", 600, 4.0, (0.0, 5.0, 3.0), (-60, 0, 180), (0.7, 0.75, 1.0)),
         ("Alt", 200, 4.0, (0.0, -2.0, -5.0), (160, 0, 0), (1.0, 0.85, 0.75)),
     ]:
@@ -266,7 +270,7 @@ def sahne_kur(carpan, ornek):
         sc.collection.objects.link(lo)
 
     cam = bpy.data.cameras.new("Kamera")
-    cam.lens = 62
+    cam.lens = 55               # üstte tek satır yazıya boşluk kalır
     cam.sensor_fit = "VERTICAL"
     cam.sensor_height = 36
     co = bpy.data.objects.new("Kamera", cam)
