@@ -327,7 +327,7 @@ def olaylar():
                 o.append({"kare": round((BAS[i] + 0.15 * j) * FPS), "tur": "tik",
                           "nota": taban[i] * 2 ** ([0, 4, 7, 12, 16, 19, 24, 28, 31, 36][min(j - 1, 9)] / 12), "guc": 0.9})
         elif not gecti(i):            # rampa çekiliyor
-            o.append({"kare": round((BAS[i + 1] - BEKLE[i + 1] - 0.60) * FPS), "tur": "zip"})
+            o.append({"kare": round((BAS[i + 1] - BEKLE[i + 1] - 0.60) * FPS), "tur": "zip", "nota": 392.0})
     return sorted(o, key=lambda a: a["kare"])
 
 
