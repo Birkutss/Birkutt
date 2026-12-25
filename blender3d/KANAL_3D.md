@@ -731,3 +731,37 @@ Deneyler (her biri tek değişiklik):
 - Otomasyon: trig_01GpWsyw81ep5duxUexJBHDu (cron 02,03,13,15,16,17,20,21 :47 TSİ). Kayıtların "deney" alanına "E1: 16:47 / 20:47" işlenir.
 - Değerlendirme (31 Ara–1 Oca): her kolun 48 sa izlenme medyanı (birincil); ort. izlenme %, engaged/views (koruma). Formatlar iki kolda dengelenmeli; stok buna göre üretilmeli.
 - Risk: stok. 24 Ara itibarıyla yalnızca Şeker Küre "bekliyor"; 26 Ara 02:47'den sonrası boş. Üretim otomasyonu (eski günlük üretim görevi) 22 Ara'da kapandı ve yeniden kurulmadı.
+
+## Tam devir ve niş araştırması: 25 Ara 2026
+
+Kullanıcı kanalın bütün yönetimini devretti ("bana hiç iş bırakma"); yalnızca gelir tarafıyla ilgilenecek. Sonuç: kullanıcıdan
+rutin iş istenmez (yorum sabitleme hatırlatması kaldırıldı). İstisna: ödeme/hesap açma gibi yalnızca onun yapabileceği işler.
+
+**Kanal:** 144.375 izlenme, 37 abone, 20 Short + 1 uzun. 18 Ara'dan beri her Short 1,0–1,7 bin.
+
+**Yöntem:** YouTube Data API araması (3 sorgu, izlenmeye göre sıralı, 25 Kas sonrası), 55 kısa video + kanalları. Dikkat: izlenmeye
+göre sıralı örneklem yalnızca kazananları gösterir (hayatta kalan yanlılığı); süre–izlenme ilişkisi neden değil, hipotezdir.
+
+| Küçük / yeni kanal | Açılış | Abone | Çıkış yapan video | İzlenme | Süre |
+|---|---|---|---|---|---|
+| Simulated 3D | 9 Ara 2026 | 200 | "...at every viscosity, 0% to 100%" | 213 bin | 30 sn |
+| Simulation Kaka | 1 Ara 2026 | 1.480 | "Marbles Fill/Build X" serisi | 184–263 bin | 41–111 sn |
+| Cara3D | Kas 2026 | 593 | "0% vs 100% Softness" | 260 bin | 23 sn |
+| Satissfried | Kas 2026 | 481 | "What happens when the sphere hits 1,000kg?" | 319 bin | 23 sn |
+| Siju Clips | Kas 2026 | 9.030 | "When Does a Dice Become a Marble?" | 256 bin | 15 sn |
+
+- 100 bin+ alan videoların süresi 7–111 sn, çoğu 15–44 sn; bizimkilerin hepsi 7–8 sn.
+- Ortak yapı: tek değişken adım adım tırmanır (0→100%), her adım küçük bir sonuç verir, son adım merak edilir. Diğer yol: bir şey dolar/inşa edilir.
+- "Top halkalardan kaçıyor" türü doymuş (çok kanal, çoğu 3–40 bin): girmiyoruz.
+
+**E4 (yeni):** 15–25 sn, tırmanan karşılaştırma veya dolma/inşa sahnesi, sürpriz sonla. Birincil: 48 sa izlenme (kıyas: 18 Ara sonrası medyan ~1,3 bin).
+Koruma: ortalama izlenme süresi ≥ 14 sn (8 sn'lik videolarda 11–14 sn). Ortalama izlenme % kısa döngülerle KIYASLANMAZ (süre farklı).
+Karar: 4 E4 videosundan sonra medyan ≥ 2 kat ise üretimin çoğu E4 olur; değilse eski formatlara dönülür.
+E4 videoları E1 kıyasını bozmamak için 30 Ara'ya kadar yalnızca 02:47 slotuna konur (kayıt sırası buna göre).
+
+### Format önceliği (25 Ara, en güncel)
+1. E4: tırmanan karşılaştırma / dolma-inşa (15–25 sn). İlk örnek: `ziplama_yuzde.py` (Video 25).
+2. Sığacak mı, şarkıyı bil, hangisi kazanır (8–10 sn). Hipnotik en fazla 4 videoda 1.
+3. Fikirler (kendi tasarımımız olmalı, başka kanalın sahnesi/karakteri kopyalanmaz): "Kaç köşede yuvarlanır?" (kare→daire rampa),
+   "Kaç bilye köprüyü çökertir?" (1, 10, 100...), "Kaç derecede kayar?" (rampa eğimi 0→60°), şeker bilyelerle dolan saydam gitar/kalp/ev.
+E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–0,65 sn, ses boşluğu ≤1 sn ve §8 listesi aynen geçerli.
