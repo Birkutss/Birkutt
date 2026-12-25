@@ -777,6 +777,46 @@
      "description": "Bốn ống, bi rơi lệch nhịp, ai đủ 12 trước thắng. Chọn màu của bạn trước khi bắt đầu! 🔴🟢🔵🟡\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    }
+  },
+  {
+   "dosya": "videolar/3d-26-sonsuz-dusus.mp4",
+   "format": "sarkiyi_bil",
+   "baslik": "Can you name the song this falling ball plays? 🎵 #satisfying #shorts",
+   "aciklama": "One ball, 25 metal bars, and it never stops falling. 🎶 Every bounce is one note. Can you name the song before it loops?\n\nEvery bounce is calculated with real physics. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #namethesong #marblemusic #3danimation #blender #loop #oddlysatisfying #shorts",
+   "etiketler": [
+    "name the song",
+    "guess the song",
+    "marble music",
+    "bouncing ball",
+    "satisfying",
+    "3d animation",
+    "blender",
+    "oddly satisfying",
+    "perfect loop",
+    "shorts"
+   ],
+   "kanal_yorumu": "Hint: you hear this at least once every year 👀 At which bounce did you get it? 👇",
+   "cevap": "Happy Birthday to You (melody: \"Good Morning to All\", Mildred & Patty Hill, 1893)",
+   "durum": "bekliyor",
+   "deney": "E1",
+   "lokalizasyon": {
+    "id": {
+     "title": "Bisakah kamu tebak lagu dari bola jatuh ini? 🎵 #satisfying #shorts",
+     "description": "Satu bola, 25 bilah logam, dan ia tak pernah berhenti jatuh. 🎶 Setiap pantulan satu nada. Tebak lagunya sebelum berulang!\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "Você sabe que música essa bola toca ao cair? 🎵 #satisfying #shorts",
+     "description": "Uma bola, 25 barras de metal e uma queda que nunca acaba. 🎶 Cada quique é uma nota. Adivinhe a música antes de recomeçar!\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Sabes qué canción toca esta bola al caer? 🎵 #satisfying #shorts",
+     "description": "Una bola, 25 barras de metal y una caída que nunca termina. 🎶 Cada rebote es una nota. ¡Adivina la canción antes de que se repita!\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Bạn có đoán được bài hát mà quả bóng rơi này chơi? 🎵 #satisfying #shorts",
+     "description": "Một quả bóng, 25 thanh kim loại và cú rơi không bao giờ dừng. 🎶 Mỗi lần nảy là một nốt nhạc. Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
   }
  ],
  "lokalizasyon_dilleri": [

@@ -1,21 +1,17 @@
 """Döngü kontrolü (KALITE §11): python3 blender3d/dongu_kontrol.py videolar/x.mp4
 1) Dikiş: son kare -> ilk kare SSIM, videodaki ardışık kare SSIM minimumundan düşük olmamalı.
 2) Son 1 sn'de hareket olmalı (sonuçtan sonra donuk kare yok)."""
-import re, subprocess, sys, tempfile, os
-
-def ssim(a, b):
-    o = subprocess.run(["ffmpeg", "-i", a, "-i", b, "-lavfi", "ssim", "-f", "null", "-"], capture_output=True, text=True).stderr
-    return float(re.search(r"All:([0-9.]+)", o).group(1))
+import re, subprocess, sys
 
 def main(f):
-    t = tempfile.mkdtemp()
-    a, z = os.path.join(t, "a.png"), os.path.join(t, "z.png")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-frames:v", "1", a])
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.05", "-i", f, "-frames:v", "1", "-update", "1", z])
-    dikis = ssim(z, a)
-    o = subprocess.run(["ffmpeg", "-i", f, "-lavfi", "[0]split[a][b];[b]trim=start_frame=1,setpts=PTS-STARTPTS[c];[a][c]ssim=stats_file=-",
+    # Dikiş de ardışık kareler gibi videonun kendi renk biçiminde ölçülür: ilk kare sona eklenir,
+    # son değer dikiştir. (PNG/RGB üzerinden ölçmek aynı kareye ~0.12 daha düşük değer verir.)
+    o = subprocess.run(["ffmpeg", "-i", f, "-lavfi",
+                        "[0]split=3[a][b][i];[i]trim=end_frame=1,setpts=PTS-STARTPTS[i0];"
+                        "[b]trim=start_frame=1,setpts=PTS-STARTPTS[b1];[b1][i0]concat=n=2:v=1[c];[a][c]ssim=stats_file=-",
                         "-f", "null", "-"], capture_output=True, text=True).stdout
     vals = [float(x) for x in re.findall(r"All:([0-9.]+)", o)]
+    dikis = vals.pop()
     son = vals[-30:]
     hareket = 1 - sum(son) / len(son)
     ok1 = dikis >= min(vals) - 0.01
