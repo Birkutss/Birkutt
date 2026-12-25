@@ -856,6 +856,45 @@
      "description": "Một quả bóng, 25 thanh kim loại và cú rơi không bao giờ dừng. 🎶 Mỗi lần nảy là một nốt nhạc. Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    }
+  },
+  {
+   "dosya": "videolar/3d-24-diyafram.mp4",
+   "format": "sigacak_mi",
+   "baslik": "Will the ball make it through? 🫣 #satisfying #shorts",
+   "aciklama": "5 irises, one ball. The last one is already closing... 🫣 Will it make it through?\n\nCoded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #willitfit #closecall #3danimation #blender #loop #oddlysatisfying #shorts",
+   "etiketler": [
+    "will it fit",
+    "close call",
+    "iris",
+    "aperture",
+    "satisfying",
+    "3d animation",
+    "blender",
+    "oddly satisfying",
+    "perfect loop",
+    "shorts"
+   ],
+   "kanal_yorumu": "That was way too close 😅 Did you think it would make it? 👀",
+   "durum": "bekliyor",
+   "deney": "E1 (sığacak mı, son an kıl payı)",
+   "lokalizasyon": {
+    "id": {
+     "title": "Apakah bolanya bisa lolos? 🫣 #satisfying #shorts",
+     "description": "5 diafragma, satu bola. Yang terakhir sudah mulai menutup... 🫣 Akankah lolos?\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "A bola vai conseguir passar? 🫣 #satisfying #shorts",
+     "description": "5 diafragmas, uma bola. O último já está fechando... 🫣 Será que passa?\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Logrará pasar la bola? 🫣 #satisfying #shorts",
+     "description": "5 diafragmas, una bola. El último ya se está cerrando... 🫣 ¿Logrará pasar?\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Quả bóng có lọt qua không? 🫣 #satisfying #shorts",
+     "description": "5 màn trập, một quả bóng. Cái cuối cùng đang khép lại... 🫣 Liệu có lọt qua?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
   }
  ],
  "lokalizasyon_dilleri": [
