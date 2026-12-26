@@ -488,6 +488,7 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-16 02:48 TSİ | Which marble wins? 🏁 | https://www.youtube.com/shorts/gPkh2qyTyBU | Herkese açık |
 | 2026-12-16 16:47 TSİ | Wait for all 12 rings to line up 🌀 | | Kuyrukta (otomatik) |
 | 2026-12-17 02:47 TSİ | Will the ring land on the peg? 🎯 | | Kuyrukta (otomatik) |
+| 2026-12-26 20:47 TSİ | Will the last cube fit? 🧊 | https://www.youtube.com/shorts/mZSY_4wEne4 | Herkese açık |
 
 ### Ölçümler
 

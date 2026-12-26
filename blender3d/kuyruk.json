@@ -7,7 +7,9 @@
   "sigacak_mi": "PLM8ekR8PVlI0",
   "sarkiyi_bil": "PLeGMi6tflt-w",
   "hangisi_kazanir": "PLW1syWCI7XXA",
-  "hipnotik": "PLTqwfbEhckPQ"
+  "hipnotik": "PLTqwfbEhckPQ",
+  "karsilastirma": "PLW1syWCI7XXA",
+  "dolma_insa": "PLTqwfbEhckPQ"
  },
  "kayitlar": [
   {
@@ -720,7 +722,7 @@
     "shorts"
    ],
    "kanal_yorumu": "It missed the first time 😬 Did you think it would make it? 👀",
-   "durum": "bekliyor",
+   "durum": "yayinda",
    "deney": "E3 (soğuk açılış: ilk kare dolu kutu)",
    "lokalizasyon": {
     "id": {
@@ -739,7 +741,9 @@
      "title": "Khối cuối cùng có vừa không? 🧊 #satisfying #shorts",
      "description": "125 khối kẹo, một hộp, một khe cuối cùng. Khối vàng rơi xuống bị lệch... 🧊 Liệu có vừa?\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "mZSY_4wEne4",
+   "tarih": "2026-12-26T17:47:22Z"
   },
   {
    "dosya": "videolar/3d-23-renk-tupleri.mp4",
@@ -918,7 +922,7 @@
     "shorts"
    ],
    "kanal_yorumu": "The first shape and the last shape both have 3 corners... did you spot the difference? 👀👇",
-   "durum": "bekliyor",
+   "durum": "zamanlandi",
    "deney": "E4",
    "lokalizasyon": {
     "id": {
@@ -937,7 +941,9 @@
      "title": "Cần bao nhiêu góc thì mới lăn được? 🔺⚫ #satisfying #shorts",
      "description": "3, 4, 6, 8, 12 góc... cùng một dốc, cùng một lực đẩy. Hình nào lăn được đến cuối đầu tiên? Hãy nhìn kỹ hình cuối cùng. 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "HwX7IzaN7EQ",
+   "slot": "2026-12-26T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-28-kac-derece.mp4",
