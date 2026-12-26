@@ -768,7 +768,7 @@ E4 videoları E1 kıyasını bozmamak için 30 Ara'ya kadar yalnızca 02:47 slot
 E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–0,65 sn, ses boşluğu ≤1 sn ve §8 listesi aynen geçerli.
 
 ### Otomasyon v4 (25 Ara, tam devir)
-- **Yükleme + yorum:** trig_01GpWsyw81ep5duxUexJBHDu (Zapier ekli). Yükleme düzeni v3 ile aynı; 13:47 ve 21:47 çalışmaları ayrıca yorumları cevaplar ve 24 saati dolan şarkı cevaplarını açıklar.
+- **Yükleme + yorum:** trig_013qDjochA66AbG68nUfaXMg (26 Ara'dan beri; öncesi trig_01GpWsyw81ep5duxUexJBHDu, kapalı). Yükleme düzeni v3 ile aynı; 13:47 ve 21:47 çalışmaları ayrıca yorumları cevaplar ve 24 saati dolan şarkı cevaplarını açıklar.
 - **Günlük üretim (23:11):** trig_01PUJRDXzFu49UXeEXx13HYb; **haftalık analiz (Pzt 11:23):** trig_0161ZFPBpAEB1iTXuuD52xL5. İkisi de kalıcı üretim oturumuna bağlı: session_016oQn2W4RmgfsjE8N3jCPTR. **Bu oturum silinirse iki görev de durur** (22 Ara'da olan buydu).
 - Yorum sabitleme API'de yok; artık kullanıcıdan istenmiyor.
 - **Yarım kalırsa:** `taslak_kayitlar.json` içindeki videolar (3d-23 `renk_tupleri.py`, 3d-24 `diyafram.py`, 3d-25 `ziplama_yuzde.py`) ana oturumda render ediliyor. Dosyası `videolar/`de ya da kaydı kuyrukta yoksa günlük üretim önce onları render edip kontrol eder ve kuyruğa bu kayıtlarla ekler. 3d-25'in ışığı son haliyle önizlenmedi, ilk karelere bakılmalı.
@@ -778,3 +778,4 @@ E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–
 - **25 Ara 16:47** Video 21 Şeker Küre (KYqAgclIJ3U, E1 16:47): +15,5 saatte 7 izlenme. Ayarlar (herkese açık, çocuklara özel değil, işlendi) normal giden videolarla aynı; neden bilinmiyor. Yeniden yüklenmez, 48 saatte tekrar bakılır. E1 kıyasında aykırı değer olarak ayrıca belirtilir.
 - **26 Ara 02:47** Video 25 Yüzde Kaç Zıplak (TqrwhZtIfak, E4 #1): +5,5 saatte 1.265 izlenme, 13 beğeni (%1,03). Aynı yaşta 18 Ara sonrası: 884 / 1.067 / 1.124. Tek video, sonuç yok.
 - Yükleme görevi depoya push edemiyor (403, depo görevin kaynaklarında değil); kuyruk burada kanala göre eşitlendi.
+- **403 düzeltildi (26 Ara 21:02 TSİ):** eski görev her çalışmada deposuz yeni oturum açıyordu. Yerine trig_013qDjochA66AbG68nUfaXMg kuruldu: takvim ve yükleme/yorum kuralları aynı, depoya yazabilen kalıcı yükleme oturumuna bağlı (session_016oQn2Ysr7k4n5FkEfeeq3d). Deneme push'u geçti (6903347). Eski trig_01GpWsyw81ep5duxUexJBHDu kapalı, yedek olarak duruyor; **ikisi aynı anda açılmamalı** (çift yükleme). **Yükleme oturumu silinirse yayın durur**: o zaman eski görev yeniden açılır.
