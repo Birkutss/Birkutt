@@ -486,8 +486,24 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-15 02:48 TSİ | Can you name this song? 🎵 | https://www.youtube.com/shorts/co_s7MfHgMY | Herkese açık |
 | 2026-12-15 16:48 TSİ | Will the big jelly fit? 😳 | https://www.youtube.com/shorts/t04kyuPX7s4 | Herkese açık |
 | 2026-12-16 02:48 TSİ | Which marble wins? 🏁 | https://www.youtube.com/shorts/gPkh2qyTyBU | Herkese açık |
-| 2026-12-16 16:47 TSİ | Wait for all 12 rings to line up 🌀 | | Kuyrukta (otomatik) |
-| 2026-12-17 02:47 TSİ | Will the ring land on the peg? 🎯 | | Kuyrukta (otomatik) |
+| 2026-12-16 15:30 TSİ | Oddly Satisfying 3D Loops to Relax 🌀 (uzun video, 10 dk) | https://www.youtube.com/watch?v=BTO54Z93OH8 | Herkese açık |
+| 2026-12-16 16:48 TSİ | Will the ring land on the peg? 🎯 Will it fit? #2 | https://www.youtube.com/shorts/4WTX8CAGUq8 | Herkese açık |
+| 2026-12-17 02:48 TSİ | Can you name the song these dominoes play? 🎵 | https://www.youtube.com/shorts/YhAQOP3mE4o | Herkese açık |
+| 2026-12-17 16:48 TSİ | Which color falls in first? Pick one before it starts 🏁 | https://www.youtube.com/shorts/jhYB3MuAICI | Herkese açık |
+| 2026-12-18 02:48 TSİ | Can you name the song these balls play? 🎵 Name the song #3 | https://www.youtube.com/shorts/yQn7Y4vJ3Sg | Herkese açık |
+| 2026-12-18 20:48 TSİ | 4 towers, 4 zig-zags: which ball wins? Pick before it starts 🏁 | https://www.youtube.com/shorts/urq8uvzyzDM | Herkese açık |
+| 2026-12-19 02:48 TSİ | Can you name the song this music box plays? 🎵 Name the song #4 | https://www.youtube.com/shorts/YuHM1hxSHKU | Herkese açık |
+| 2026-12-19 20:49 TSİ | Straight, curved or deep: which ramp wins? Pick before it starts 🏁 | https://www.youtube.com/shorts/nFIElFabAdc | Herkese açık |
+| 2026-12-20 02:48 TSİ | Will any of them fit through the star hole? ⭐ Will it fit? #3 | https://www.youtube.com/shorts/UpR8TSz6I0c | Herkese açık |
+| 2026-12-20 22:33 TSİ | Can you name the song these glasses play? 🎵 | https://www.youtube.com/shorts/EE3DoJNFCr8 | Herkese açık |
+| 2026-12-20 23:39 TSİ | Which color wins? Pick one before it starts 🏁 | https://www.youtube.com/shorts/k3uk30HWQjM | Herkese açık |
+| 2026-12-21 20:49 TSİ | The ball never stops, but can it pass every gap? 🎯 | https://www.youtube.com/shorts/Kw4ctQpScx8 | Herkese açık |
+| 2026-12-22 02:49 TSİ | 200 Marbles, One Hole That Never Fills 🕳️ | https://www.youtube.com/shorts/bzgfa3MtsZM | Herkese açık |
+| 2026-12-23 18:00 TSİ | Wait for all 12 rings to line up 🌀 · Satisfying 3D Loop | https://www.youtube.com/shorts/B3bw5QMGFtk | Herkese açık |
+| 2026-12-24 20:47 TSİ | The Domino Spiral That Never Ends 🌀 · Satisfying 3D Loop | https://www.youtube.com/shorts/Cma4QW8hs2g | Herkese açık |
+| 2026-12-25 02:47 TSİ | Can you name the song this ring plays? 🎵 | https://www.youtube.com/shorts/0iKqpkksGaw | Herkese açık |
+| 2026-12-25 16:47 TSİ | Can 320 candy balls snap into one perfect sphere? 🌈 | https://www.youtube.com/shorts/KYqAgclIJ3U | Herkese açık |
+| 2026-12-26 02:47 TSİ | 0% to 100% Bouncy: Which Ball Lands in the Cup? 🏀 | https://www.youtube.com/shorts/TqrwhZtIfak | Herkese açık |
 | 2026-12-26 20:47 TSİ | Will the last cube fit? 🧊 | https://www.youtube.com/shorts/mZSY_4wEne4 | Herkese açık |
 
 ### Ölçümler
