@@ -771,3 +771,9 @@ E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–
 - **Günlük üretim (23:11):** trig_01PUJRDXzFu49UXeEXx13HYb; **haftalık analiz (Pzt 11:23):** trig_0161ZFPBpAEB1iTXuuD52xL5. İkisi de kalıcı üretim oturumuna bağlı: session_016oQn2W4RmgfsjE8N3jCPTR. **Bu oturum silinirse iki görev de durur** (22 Ara'da olan buydu).
 - Yorum sabitleme API'de yok; artık kullanıcıdan istenmiyor.
 - **Yarım kalırsa:** `taslak_kayitlar.json` içindeki videolar (3d-23 `renk_tupleri.py`, 3d-24 `diyafram.py`, 3d-25 `ziplama_yuzde.py`) ana oturumda render ediliyor. Dosyası `videolar/`de ya da kaydı kuyrukta yoksa günlük üretim önce onları render edip kontrol eder ve kuyruğa bu kayıtlarla ekler. 3d-25'in ışığı son haliyle önizlenmedi, ilk karelere bakılmalı.
+
+## Rapor: 26 Ara 2026 (08:20 TSİ)
+- Kanal: 147.144 izlenme, 39 abone, 23 video.
+- **25 Ara 16:47** Video 21 Şeker Küre (KYqAgclIJ3U, E1 16:47): +15,5 saatte 7 izlenme. Ayarlar (herkese açık, çocuklara özel değil, işlendi) normal giden videolarla aynı; neden bilinmiyor. Yeniden yüklenmez, 48 saatte tekrar bakılır. E1 kıyasında aykırı değer olarak ayrıca belirtilir.
+- **26 Ara 02:47** Video 25 Yüzde Kaç Zıplak (TqrwhZtIfak, E4 #1): +5,5 saatte 1.265 izlenme, 13 beğeni (%1,03). Aynı yaşta 18 Ara sonrası: 884 / 1.067 / 1.124. Tek video, sonuç yok.
+- Yükleme görevi depoya push edemiyor (403, depo görevin kaynaklarında değil); kuyruk burada kanala göre eşitlendi.

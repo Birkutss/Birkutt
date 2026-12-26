@@ -678,7 +678,7 @@
     "shorts"
    ],
    "kanal_yorumu": "They snap together for less than half a second 👀 Did you see the full rainbow?",
-   "durum": "bekliyor",
+   "durum": "yayinda",
    "lokalizasyon": {
     "id": {
      "title": "Bisakah 320 bola permen jadi satu bola sempurna? 🌈 #satisfying #shorts",
@@ -697,8 +697,10 @@
      "description": "Bạn có thấy cầu vồng trọn vẹn không? 👀👇\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    },
-   "deney": "E2 (soru başlık, hipnotik) + yoğun sahne (320 nesne)",
-   "surum": "v1 (22 Ara), CPU 0.75x/20 örnek, -14 LUFS, dongu_kontrol OK"
+   "deney": "E1: 16:47 · E2 (soru başlık, hipnotik) + yoğun sahne (320 nesne)",
+   "surum": "v1 (22 Ara), CPU 0.75x/20 örnek, -14 LUFS, dongu_kontrol OK",
+   "video_id": "KYqAgclIJ3U",
+   "tarih": "2026-12-25T13:47:10Z"
   },
   {
    "dosya": "videolar/3d-22-son-kup.mp4",
@@ -796,7 +798,7 @@
     "shorts"
    ],
    "kanal_yorumu": "100% was NOT the answer 😳 What number would you have picked?",
-   "durum": "bekliyor",
+   "durum": "yayinda",
    "deney": "E4 (15 sn, tırmanan karşılaştırma, sürpriz son)",
    "lokalizasyon": {
     "id": {
@@ -815,7 +817,9 @@
      "title": "Độ nảy 0% đến 100%: bóng nào rơi vào cốc? 🏀 #satisfying #shorts",
      "description": "Cùng quả bóng, cùng độ cao, chỉ độ nảy thay đổi. Quả nào rơi vào cốc?\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "TqrwhZtIfak",
+   "tarih": "2026-12-25T23:47:25Z"
   },
   {
    "dosya": "videolar/3d-26-sonsuz-dusus.mp4",
