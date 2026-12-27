@@ -218,7 +218,7 @@ def olaylar():
     for n, nota in ((10, 523.25), (25, 587.33), (50, 659.25), (75, 783.99)):
         if n < ADET:
             o.append({"kare": next(k for k in range(KARE) if sayac(k) >= n), "tur": "cam", "nota": nota, "uzunluk": 0.5})
-    o += [{"kare": ONKALK - F0, "tur": "sikis"}, {"kare": ONKALK - F0 + 3, "tur": "jole", "guc": 1.0}]
+    o += [{"kare": ONKALK - F0, "tur": "sikis"}, {"kare": ONKALK - F0 + 3, "tur": "jole", "nota": 196.0}]
     o += [{"kare": K_KALK, "tur": "final"}, {"kare": K_KALK + 8, "tur": "firlat"}]
     return sorted(o, key=lambda a: a["kare"])
 
