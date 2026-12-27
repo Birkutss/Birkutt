@@ -798,3 +798,11 @@ E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–
 - **26 Ara 02:47** Video 25 Yüzde Kaç Zıplak (TqrwhZtIfak, E4 #1): +5,5 saatte 1.265 izlenme, 13 beğeni (%1,03). Aynı yaşta 18 Ara sonrası: 884 / 1.067 / 1.124. Tek video, sonuç yok.
 - Yükleme görevi depoya push edemiyor (403, depo görevin kaynaklarında değil); kuyruk burada kanala göre eşitlendi.
 - **403 düzeltildi (26 Ara 21:02 TSİ):** eski görev her çalışmada deposuz yeni oturum açıyordu. Yerine trig_013qDjochA66AbG68nUfaXMg kuruldu: takvim ve yükleme/yorum kuralları aynı, depoya yazabilen kalıcı yükleme oturumuna bağlı (session_016oQn2Ysr7k4n5FkEfeeq3d). Deneme push'u geçti (6903347). Eski trig_01GpWsyw81ep5duxUexJBHDu kapalı, yedek olarak duruyor; **ikisi aynı anda açılmamalı** (çift yükleme). **Yükleme oturumu silinirse yayın durur**: o zaman eski görev yeniden açılır.
+
+## Rapor: 27 Ara 2026 (21:44 TSİ)
+- Kanal: 154.663 izlenme (+7.519 / 37 saat), 39 abone (değişmedi).
+- E4 #2 Kaç Köşe (HwX7IzaN7EQ): +19 saatte 7.248. E4 #1 Yüzde Kaç Zıplak (TqrwhZtIfak): +43 saatte 2.469. 17 Ara'dan beri en iyi iki sonuç Kaç Köşe ve Son Küp.
+- E3 Son Küp (mZSY_4wEne4, 8 sn, E1 20:47): +25 saatte 6.001. Yükseliş yalnızca E4'e bağlanamaz.
+- Renk Tüpleri (EIaGC-bA4_0, E1 16:47): +5 saatte 1.263.
+- Şeker Küre (KYqAgclIJ3U): +53 saatte 10. Dağıtım almadı, neden bilinmiyor; yeniden yüklenmez, E1 kıyasında aykırı değer.
+- E4 kararı 4 videodan sonra (sıradakiler: 3d-29, 3d-30, 3d-31).
