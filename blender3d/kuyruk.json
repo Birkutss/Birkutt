@@ -1062,6 +1062,45 @@
      "description": "Bắt đầu từ quân domino 5 mm. Mỗi quân chỉ lớn hơn quân trước 1,5 lần. Hãy xem quân thứ 26. 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    }
+  },
+  {
+   "dosya": "videolar/3d-31-seker-kalp.mp4",
+   "format": "dolma_insa",
+   "baslik": "How many candies fill the heart? 💖 #satisfying #shorts",
+   "aciklama": "Red, orange, yellow, green... The heart fills up one candy at a time. Guess the number before the last one drops in. 👀\n\nEvery candy falls, rolls and settles with calculated physics. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #candy #rainbow #3danimation #blender #oddlysatisfying #shorts",
+   "etiketler": [
+    "candy heart",
+    "fill the heart",
+    "rainbow candy",
+    "how many candies",
+    "guess the number",
+    "satisfying",
+    "oddly satisfying",
+    "3d animation",
+    "blender",
+    "shorts"
+   ],
+   "kanal_yorumu": "What number did you guess? 👀 Can you catch the exact last candy?",
+   "durum": "bekliyor",
+   "deney": "E4",
+   "lokalizasyon": {
+    "id": {
+     "title": "Berapa permen untuk mengisi hati ini? 💖 #satisfying #shorts",
+     "description": "Merah, oranye, kuning, hijau... Hatinya terisi satu per satu. Tebak angkanya sebelum permen terakhir jatuh. 👀\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "Quantos doces enchem o coração? 💖 #satisfying #shorts",
+     "description": "Vermelho, laranja, amarelo, verde... O coração enche doce por doce. Adivinhe o número antes do último cair. 👀\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Cuántos caramelos llenan el corazón? 💖 #satisfying #shorts",
+     "description": "Rojo, naranja, amarillo, verde... El corazón se llena caramelo a caramelo. Adivina el número antes de que caiga el último. 👀\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Bao nhiêu viên kẹo thì đầy trái tim? 💖 #satisfying #shorts",
+     "description": "Đỏ, cam, vàng, xanh... Trái tim đầy dần từng viên kẹo. Hãy đoán con số trước khi viên cuối rơi xuống. 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
   }
  ],
  "lokalizasyon_dilleri": [
