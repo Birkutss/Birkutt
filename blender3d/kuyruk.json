@@ -763,7 +763,7 @@
     "shorts"
    ],
    "kanal_yorumu": "Three tubes at 11 at the same time 😱 Which color did you pick?",
-   "durum": "zamanlandi",
+   "durum": "yayinda",
    "deney": "E1: 16:47 · soğuk açılış (dolu tüpler) + yorum sorusu",
    "lokalizasyon": {
     "id": {
@@ -784,7 +784,8 @@
     }
    },
    "video_id": "EIaGC-bA4_0",
-   "slot": "2026-12-27T13:47:00Z"
+   "slot": "2026-12-27T13:47:00Z",
+   "tarih": "2026-12-27T13:47:06Z"
   },
   {
    "dosya": "videolar/3d-25-ziplama-yuzde.mp4",
