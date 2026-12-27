@@ -763,8 +763,8 @@
     "shorts"
    ],
    "kanal_yorumu": "Three tubes at 11 at the same time 😱 Which color did you pick?",
-   "durum": "bekliyor",
-   "deney": "soğuk açılış (dolu tüpler) + yorum sorusu",
+   "durum": "zamanlandi",
+   "deney": "E1: 16:47 · soğuk açılış (dolu tüpler) + yorum sorusu",
    "lokalizasyon": {
     "id": {
      "title": "Warna mana yang penuh duluan? 🔴🟢🔵🟡 #satisfying #shorts",
@@ -782,7 +782,9 @@
      "title": "Màu nào lấp đầy ống trước? 🔴🟢🔵🟡 #satisfying #shorts",
      "description": "Bốn ống, bi rơi lệch nhịp, ai đủ 12 trước thắng. Chọn màu của bạn trước khi bắt đầu! 🔴🟢🔵🟡\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "EIaGC-bA4_0",
+   "slot": "2026-12-27T13:47:00Z"
   },
   {
    "dosya": "videolar/3d-25-ziplama-yuzde.mp4",
@@ -1003,7 +1005,7 @@
     "shorts"
    ],
    "kanal_yorumu": "What was your guess before it snapped? Be honest 👀👇",
-   "durum": "bekliyor",
+   "durum": "zamanlandi",
    "deney": "E4",
    "lokalizasyon": {
     "id": {
@@ -1022,7 +1024,9 @@
      "title": "Bao nhiêu viên bi thì cầu đứt? 🌉 #satisfying #shorts",
      "description": "Một viên bi. Mười viên. Một trăm viên... Cầu võng xuống, đỏ rực lên mà vẫn trụ được. Hãy đoán con số trước khi cầu đứt. 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "hgPwrCgYCII",
+   "slot": "2026-12-27T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-30-dev-domino.mp4",
