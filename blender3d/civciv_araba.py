@@ -94,6 +94,42 @@ def olaylar():
     return sorted(o, key=lambda a: a["kare"])
 
 
+def dikensiz(o, kal):
+    """Yazı eğrisini ağa çevirir; 8'in belinde pahın taştığı sivri uçları çevreye geri çeker."""
+    from mathutils import Vector
+    c = o.data
+    ex, c.extrude, c.bevel_depth = c.extrude, 0.0, 0.0
+    bpy.context.view_layer.update()
+    duz = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    say = {}
+    for f in duz.polygons:
+        for e in f.edge_keys:
+            say[e] = say.get(e, 0) + 1
+    kenar = [(duz.vertices[i].co.xy, duz.vertices[j].co.xy) for (i, j), q in say.items() if q == 1]
+    c.extrude, c.bevel_depth = ex, kal
+    bpy.context.view_layer.update()
+    ag = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    duzelen = 0
+    for v in ag.vertices:
+        p, en = v.co.xy, None
+        for a, b in kenar:
+            ab = b - a
+            t = max(0.0, min(1.0, (p - a).dot(ab) / max(ab.length_squared, 1e-12)))
+            h = a + ab * t
+            if en is None or (p - h).length < (p - en).length:
+                en = h
+        u = (p - en).length
+        if u > kal * 1.15:
+            y = en + (p - en) * (kal / u)
+            v.co = Vector((y.x, y.y, v.co.z))
+            duzelen += 1
+    print("8 dikeni: düzeltilen köşe", duzelen, "/", len(ag.vertices), "kenar", len(kenar))
+    yeni = bpy.data.objects.new("Dis8", ag)
+    bpy.context.scene.collection.objects.link(yeni)
+    bpy.data.objects.remove(o)
+    return yeni
+
+
 def cokgen(n):
     n = abs(n)
     return [(-R * math.sin(2 * math.pi * k / n), -R * math.cos(2 * math.pi * k / n)) for k in range(n)][::-1]
@@ -377,6 +413,8 @@ def sahne_kur(carpan, ornek):
             c.materials.append(mat)
             o = bpy.data.objects.new(ad, c)
             sc.collection.objects.link(o)
+            if ad == "Dis" and n == 8:
+                o = dikensiz(o, kal)
             o.rotation_euler = (math.radians(90), 0, 0)
             o.location = (0, y, 3.12)
             b, s = round(XB[i] / V * FPS), round(XB[i + 1] / V * FPS)
