@@ -944,3 +944,8 @@ E1 (saat) deneyi formatlar değiştiği için sonuçsuz kapatıldı; saatler ayn
 2. F3: gözlü pankek kulesine dökülen bal, %0 taş gibi durur, %100 bütün katları kaplar (önce kısa fizik önizlemesi).
 3. F4: 6 ördek, 5 kişilik kayık.
 4. F2: jöle ahtapot kavanozdan çıkar. 5. F6: gözlü makarna/marşmelov kulesi. 6. F7: 60+ sn oyuncak yarışı, her turda biri elenir.
+
+**Her üretim turunda (bu önceliğin parçası):**
+- Önce kazanan kontrolü: son 14 günün videolarının izlenmesi (videos.list, yalnız okuma) "Format avı" eşikleriyle kıyaslanır, tablodaki "Bizde durum" sütunu sayı ve yaşla güncellenir. Tur özetinde aday veya tutan format ilk satırda yazılır.
+- Bir format aday olduysa ya da tuttuysa o formattan üretilir ve kuyrukta öne konur. Kullanıcının 28 Ara kararı gereği tutan formatta "art arda en fazla 2" sınırı uygulanmaz.
+- Stok sayımında yalnız "bekliyor" kayıtlar sayılır. "deney" alanına F kodu yazılır.
