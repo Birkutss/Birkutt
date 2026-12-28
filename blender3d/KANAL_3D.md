@@ -786,6 +786,7 @@ E4 videoları E1 kıyasını bozmamak için 30 Ara'ya kadar yalnızca 02:47 slot
    "Kaç bilye köprüyü çökertir?" (1, 10, 100...) ✅ 3d-29, "Kaç derecede kayar?" (rampa eğimi 0→60°) ✅ 3d-28, şeker bilyelerle dolan saydam gitar/kalp/ev (kalp ✅ 3d-31).
    "Küçük domino devi devirir mi?" (5 mm → 126 m, x1,5) ✅ 3d-30.
    "Fili kaç balon kaldırır?" (108 balon, sakız kopar) ✅ 3d-32.
+   "Engelin altından kim geçer?" (ördek, domuz, fil, limbo yapan zürafa; sigacak_mi) ✅ 3d-33.
 E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–0,65 sn, ses boşluğu ≤1 sn ve §8 listesi aynen geçerli.
 
 ### Otomasyon v4 (25 Ara, tam devir)
