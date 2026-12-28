@@ -847,8 +847,8 @@
    ],
    "kanal_yorumu": "Hint: you hear this at least once every year 👀 At which bounce did you get it? 👇",
    "cevap": "Happy Birthday to You (melody: \"Good Morning to All\", Mildred & Patty Hill, 1893)",
-   "durum": "bekliyor",
-   "deney": "E1",
+   "durum": "zamanlandi",
+   "deney": "E1: 20:47",
    "lokalizasyon": {
     "id": {
      "title": "Bisakah kamu tebak lagu dari bola jatuh ini? 🎵 #satisfying #shorts",
@@ -866,7 +866,9 @@
      "title": "Bạn có đoán được bài hát mà quả bóng rơi này chơi? 🎵 #satisfying #shorts",
      "description": "Một quả bóng, 25 thanh kim loại và cú rơi không bao giờ dừng. 🎶 Mỗi lần nảy là một nốt nhạc. Đoán tên bài hát trước khi lặp lại!\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "Fhhdiz_ahuA",
+   "slot": "2026-12-28T17:47:00Z"
   },
   {
    "dosya": "videolar/3d-24-diyafram.mp4",
@@ -1048,7 +1050,7 @@
     "shorts"
    ],
    "kanal_yorumu": "75% was SO close 😭 Watch its little drip and tell me: how far down did it get? 🍩",
-   "durum": "bekliyor",
+   "durum": "zamanlandi",
    "deney": "E4 yuvası (yalnız gece), deney: E5 yumuşaklık",
    "lokalizasyon": {
     "id": {
@@ -1067,7 +1069,9 @@
      "title": "Mềm 0% đến 100%: thạch nào lọt qua 3 bánh donut? 🍩 #satisfying #shorts",
      "description": "Cùng một viên thạch, năm mức độ mềm, ba chiếc donut. Chỉ một viên rơi vào cốc. Bạn chọn viên nào? 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "-Rw4ntnrwF4",
+   "slot": "2026-12-28T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-30-dev-domino.mp4",
