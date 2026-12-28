@@ -843,3 +843,8 @@ Her video farklı sahne + farklı fikir olmalı. YouTube'un para kazanma kuralı
 **Shorts hakkında YouTube'un söyledikleri:** sıralama ağırlıkları yayımlanmıyor. Yayın saati, günlük sayı ve hashtag "sır" değil; silip yeniden yükleme spam riski (Todd Sherman, 2023). 1 Eki 2026'dan beri özgün içerik öne çıkarılıyor, başkasından alınan içerik geri itiliyor (üçüncü taraf aktarımı).
 
 **Gelir eşiği:** Bugün 1.000 abone + 10 M nitelikli Shorts izlenmesi/90 gün. 1 Şub 2027'den itibaren yeni başvuruda 20 M/90 gün veya 8.000 saat/365 gün; Shorts reklam payı için ayrıca 90 günde 10 M.
+
+### 3d-34 Jöle Donut hazır (28 Ara, ilk E5)
+- 13,57 sn, 407 kare; dikiş ve son saniye hareketi OK; −13,9 LUFS, tepe −2,6 dBFS (ilk montaj −0,2 idi, alimiter 0.72 ile düzeltildi).
+- Kuyrukta E4'lerin önünde; hedef 29 Ara 02:47. "deney" alanı "E4 yuvası" ile başlıyor ki E1 bitene (30 Ara) kadar yükleme görevi onu akşam slotuna koymasın. **Değerlendirmede E5 sayılır, E4 medyanına katılmaz.**
+- Süre 13,6 sn olduğu için ≥ 14 sn ortalama izlenme koruması bu videoda ancak tekrar izletmeyle geçilir; burada ortalama izlenme yüzdesine (≥ %100) bakılır.
