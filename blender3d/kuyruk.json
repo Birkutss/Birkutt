@@ -1114,6 +1114,45 @@
    "slot": "2026-12-28T23:47:00Z"
   },
   {
+   "dosya": "videolar/3d-35-civciv-araba.mp4",
+   "format": "karsilastirma",
+   "baslik": "How many corners until the chick stays on? 🐥 #satisfying #shorts",
+   "aciklama": "Triangle wheels: goodbye chick. Square: still no. 6, 8, 12 corners... and then square wheels come back on a very strange road. 👀\n\nThe ride is a real physics simulation: every bump comes from the wheel's shape. Square wheels really do roll smoothly on that road. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #physics #chick #squarewheels #3danimation #blender #oddlysatisfying #shorts",
+   "etiketler": [
+    "square wheels",
+    "how many corners",
+    "cute chick",
+    "physics simulation",
+    "satisfying",
+    "polygon wheels",
+    "3d animation",
+    "blender",
+    "catenary road",
+    "shorts"
+   ],
+   "kanal_yorumu": "Square wheels fail at the start and win at the end 🤯 What changed? Watch the road and tell me 👀",
+   "durum": "bekliyor",
+   "deney": "F1 şekil merdiveni (doğrulama 1)",
+   "lokalizasyon": {
+    "id": {
+     "title": "Berapa sudut agar anak ayam tidak jatuh? 🐥 #satisfying #shorts",
+     "description": "Roda segitiga: anak ayam jatuh. Roda persegi: masih jatuh. Lalu roda persegi kembali di jalan yang aneh... 👀\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "Quantos cantos até o pintinho não cair? 🐥 #satisfying #shorts",
+     "description": "Rodas triangulares: tchau, pintinho. Quadradas: ainda não. Depois as quadradas voltam numa estrada bem estranha... 👀\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Cuántas esquinas para que el pollito no se caiga? 🐥 #satisfying #shorts",
+     "description": "Ruedas triangulares: adiós, pollito. Cuadradas: tampoco. Luego las cuadradas vuelven en un camino muy raro... 👀\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Bao nhiêu góc thì gà con không ngã? 🐥 #satisfying #shorts",
+     "description": "Bánh xe tam giác: tạm biệt gà con. Bánh vuông: vẫn ngã. Rồi bánh vuông quay lại trên con đường rất lạ... 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
+  },
+  {
    "dosya": "videolar/3d-31-seker-kalp.mp4",
    "format": "dolma_insa",
    "baslik": "How many candies fill the heart? 💖 #satisfying #shorts",
