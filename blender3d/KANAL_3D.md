@@ -508,6 +508,7 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-27 02:47 TSİ | How many corners until it rolls? 🔺⚫ | https://www.youtube.com/shorts/HwX7IzaN7EQ | Herkese açık (zamanlama) |
 | 2026-12-27 16:47 TSİ | Which color fills its tube first? 🔴🟢🔵🟡 | https://www.youtube.com/shorts/EIaGC-bA4_0 | Herkese açık (zamanlama, E1 16:47) |
 | 2026-12-28 02:47 TSİ | How many marbles until the bridge breaks? 🌉 | https://www.youtube.com/shorts/hgPwrCgYCII | Herkese açık (zamanlama) |
+| 2026-12-28 20:47 TSİ | 0% to 100% soft: which jelly fits all 3 donuts? 🍩 | https://www.youtube.com/shorts/-Rw4ntnrwF4 | Herkese açık (zamanlama, akşam 20:47, F2) |
 
 ### Ölçümler
 
