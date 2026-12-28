@@ -85,3 +85,9 @@ tubefilter.com/2026/07/13 (inauthentic content), support.google.com/youtube/answ
 | "Hangisi kazanır" yükselen format | Bilye yarışı 24 saatte 11.660 (beğeni %0,58); Halka Atma %0,75 beğeni | Format önceliği: Şarkıyı bil = Hangisi kazanır > Sığacak mı |
 | Shorts gecikmeli itme alıyor | Jöle 24. saatte 2.184 → 34. saatte 4.776 | Videolar 48 saat dolmadan "başarısız" sayılmaz |
 | Abone dönüşümü hâlâ düşük | 22 / 94 bin = %0,023; ilk gün 13 kazanılan / 5 kaybedilen | Şarkı cevapları 24 saat sonra yorumda açıklanıyor (geri dönüş sebebi); seri numaraları |
+
+## 9. Durum: 28 Aralık 2026
+
+- 164.706 izlenme, 38 abone. Bölüm 6'daki 31 Aralık hedefi (150 abone, 500 bin) tutmayacak.
+- 1 Şubat 2027 sonrası Shorts yolu 20 M/90 gün (günde ~222 bin). Uzun video yolu 8.000 saat/365 gün.
+- Kıyas: nişte 1–2 milyonluk tek hit bile 1–2 bin abone getiriyor (KidoPop, Breaking Point 3D). Eşik tek hitle değil tutarlı formatla geçilir.

@@ -809,3 +809,37 @@ E4 için §10–11'in "8 sn döngü" süresi uygulanmaz; doruk sonda, son 0,3–
 - Renk Tüpleri (EIaGC-bA4_0, E1 16:47): +5 saatte 1.263.
 - Şeker Küre (KYqAgclIJ3U): +53 saatte 10. Dağıtım almadı, neden bilinmiyor; yeniden yüklenmez, E1 kıyasında aykırı değer.
 - E4 kararı 4 videodan sonra (sıradakiler: 3d-29, 3d-30, 3d-31).
+
+## Niş taraması ve E5 kararı: 28 Ara 2026 (kullanıcı isteği: "hangi videolar patlamış, o tarz üret")
+
+**Yöntem:** Data API, 4 arama (28 Kas sonrası, kısa, izlenmeye göre), 86 videonun sayacı + 13 kanalın bilgisi + 5 kanalın son yüklemeleri.
+Arama sonuçları yalnız kazananları gösterir; bu yüzden formatın tutarlılığı kanalın SON videolarının tamamına bakılarak ölçüldü.
+Rakiplerin para kazanıp kazanmadığı dışarıdan GÖRÜLEMEZ; yalnızca boyutları biliniyor.
+
+| Kanal (açılış) | Abone / toplam izlenme | Format, süre | Son videolar |
+|---|---|---|---|
+| Bouncelegant (Mar 2026) | 146 bin / 319 M | %0 vs %100 yumuşaklık, 22–27 sn | 11 son video: 45–298 bin, **hepsi 45 bin üstü** |
+| Bounce Theory (Eki 2026) | 119 bin / 305 M | yumuşak kule, 15 sn | 1 örnek: 444 bin |
+| Square Derby (Ağu 2026) | 11 bin / 26,8 M | renk yarışı, 85 sn | 2 örnek: 109–165 bin |
+| KidoPop (6 Ara 2026) | 957 / 3,3 M | "8 bilye 7 koltuk, kim kaçırır?" 30 sn | 1 hit 2,8 M; koltuk/araç serisinin devamı 1–76 bin (çoğu 10–19 bin) |
+| Breaking Point 3D (29 Kas 2026) | 1.790 / 2,7 M | zincirleme cam/bilye | 2 hit ~1 M+, kalan 11 video 2–12 bin |
+| Kinetic Turnip (16 Ara 2026) | 2.050 / 2,7 M | "How many sides until...", 60 sn | 1–284 bin, çok dalgalı |
+
+- **Tek tutarlı format yumuşaklık karşılaştırması.** Küçük kanallarda da çalışıyor ama garanti değil (Automa 60 bin, Satisfy Labs 40 bin, Mango Sims 37 bin; Mrrr Beasto 3,6 bin, Data Gyaan 2 bin).
+- "Kaç X olunca" formatı bizde de çalışıyor (Kaç Köşe +28 saatte 9,4 bin) ama nişte dalgalı.
+- Uzun derleme (Simulation Kaka, 5–15 dk): 0,5–5,5 bin izlenme; Shorts'tan uzun videoya geçiş zayıf.
+
+**E5 (yeni): yumuşaklık karşılaştırması.** Fizik motoru `jole_fizik.py` (dörtyüzlü sonlu eleman, tekrar kullanılabilir), ilk video `jole_donut.py` (3d-34).
+Birincil: 48 sa izlenme, kıyas E4 ile aynı (medyan ~1,3 bin). Koruma: ort. izlenme süresi ≥ 14 sn. Karar 4 E5 videosundan sonra; ≥ 2 kat ise haftanın yarısı E5.
+**Bizim imzamız (kopya değil):** gözlü jöle karakterler, yiyecek/oyuncak sahneleri, 5 basamaklı merdiven, sonda tek kazanan. Altın kapsül + mermer görünümü, başka kanalın sahnesi, adı veya karakteri kullanılmaz.
+Fikirler: jöle ayı merdivenden iner; jöle dişlilerin arasından; jöle kedi kavanoza sığar mı; jöle balık file; jöle top merdaneden geçer.
+
+### Format önceliği (28 Ara, EN GÜNCEL; 25 Ara listesinin yerine geçer)
+1. **E5 yumuşaklık** ve **E4 tırmanan "kaç tane / kaç derece"**: yeni üretimlerin 4'te 3'ü, dönüşümlü.
+2. "Kim dışarıda kalır?" (N karakter, N-1 yer; ör. ördekler ve kayık) ayda birkaç deneme: tek hitte tavanı yüksek, ortalaması düşük.
+3. Sığacak mı, şarkıyı bil, hangisi kazanır (8–10 sn): kalan yerler.
+Her video farklı sahne + farklı fikir olmalı. YouTube'un para kazanma kuralı "minimal variation across videos" ve şablon içeriği dışlıyor (support.google.com/youtube/answer/1311392); aynı sahnede yalnız parametre değiştirmek yasak.
+
+**Shorts hakkında YouTube'un söyledikleri:** sıralama ağırlıkları yayımlanmıyor. Yayın saati, günlük sayı ve hashtag "sır" değil; silip yeniden yükleme spam riski (Todd Sherman, 2023). 1 Eki 2026'dan beri özgün içerik öne çıkarılıyor, başkasından alınan içerik geri itiliyor (üçüncü taraf aktarımı).
+
+**Gelir eşiği:** Bugün 1.000 abone + 10 M nitelikli Shorts izlenmesi/90 gün. 1 Şub 2027'den itibaren yeni başvuruda 20 M/90 gün veya 8.000 saat/365 gün; Shorts reklam payı için ayrıca 90 günde 10 M.

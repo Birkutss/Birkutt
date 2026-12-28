@@ -126,3 +126,12 @@ Kanıt: kalma oranı (engaged/views) hit'lerde ve son videolarda aynı (~%35); f
 5. **Ekran yazısı bir görev verir** ("Wait for…", "Count…", "Find the loop") ve görevin cevabı son saniyededir.
 6. **Kontrol:** her video yüklemeden önce `python3 blender3d/dongu_kontrol.py videolar/X.mp4` geçer (dikiş SSIM ≥ ardışık kare min.; son 1 sn hareket ≥ genel ortalamanın %30'u, aksi uyarı).
 7. Ölçüm: ort. izlenme % ≥ 170 hedef; 48 sa sonunda Analytics'ten video bazında kontrol edilir.
+
+## 12. E5: yumuşaklık karşılaştırması kuralları (28 Ara)
+
+1. Fizik `jole_fizik.py` ile hesaplanır; kimin nerede takıldığı elle yazılmaz, `denetle()` beklenen sırayı doğrular.
+2. İçi dolu model şart: yalnız yüzey hesaplayan jöle buruşuk naylon gibi görünür (3d-34 ilk denemesi bu yüzden elendi).
+3. 4–5 basamak, her basamak bir engel daha ileri; %75 "az kalsın" anı olur; yalnız son basamak başarır (doruk son 0,3–0,65 sn).
+4. Yüzde rozeti jölenin renginde, durduğu anda yüzü kapatmaz. Süre 13–25 sn.
+5. Karakter gözlü ve yüzü kameraya dönük; sahne yiyecek/oyuncak temalı ve her videoda farklı.
+Not: numba yeni kapsayıcıda kurulu olmayabilir (`pip install numba`).
