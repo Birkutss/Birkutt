@@ -949,3 +949,5 @@ E1 (saat) deneyi formatlar değiştiği için sonuçsuz kapatıldı; saatler ayn
 - Önce kazanan kontrolü: son 14 günün videolarının izlenmesi (videos.list, yalnız okuma) "Format avı" eşikleriyle kıyaslanır, tablodaki "Bizde durum" sütunu sayı ve yaşla güncellenir. Tur özetinde aday veya tutan format ilk satırda yazılır.
 - Bir format aday olduysa ya da tuttuysa o formattan üretilir ve kuyrukta öne konur. Kullanıcının 28 Ara kararı gereği tutan formatta "art arda en fazla 2" sınırı uygulanmaz.
 - Stok sayımında yalnız "bekliyor" kayıtlar sayılır. "deney" alanına F kodu yazılır.
+
+**NUMARA AYRILDI: 3d-35** = F1 doğrulama 1, `civciv_araba.py` (köşeli tekerlekli araba, civciv; ana oturumda render ediliyor, kuyruğa oradan eklenecek). Yeni üretim 3d-36'dan başlar: F1 doğrulama 2 (tırtıl ve dişler), sonra F3 bal/pankek.
