@@ -135,3 +135,9 @@ Kanıt: kalma oranı (engaged/views) hit'lerde ve son videolarda aynı (~%35); f
 4. Yüzde rozeti jölenin renginde, durduğu anda yüzü kapatmaz. Süre 13–25 sn.
 5. Karakter gözlü ve yüzü kameraya dönük; sahne yiyecek/oyuncak temalı ve her videoda farklı.
 Not: numba yeni kapsayıcıda kurulu olmayabilir (`pip install numba`).
+
+## 13. E4 değişken seçimi (28 Ara haftalık rapor)
+
+1. Basamaklarda nesnenin şekli veya özelliği değişsin (köşe, diş, eğrilik, yelken boyu); yalnızca daha çok bilye/top ekleyen sahne son tercih.
+   Dayanak zayıf (24 videoluk arama + kendi tek örneğimiz Kaç Köşe); E4'ün 4 videosu olgunlaşınca yeniden bakılır.
+2. Deney durumu: D9 ret, E2 ölçülemedi (kapalı), T2 etki yok. Yeni hipnotik üretilmez; §10'daki haftalık karışım yerine KANAL_3D.md'deki en son "Format önceliği" geçerlidir.

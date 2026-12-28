@@ -848,3 +848,67 @@ Her video farklı sahne + farklı fikir olmalı. YouTube'un para kazanma kuralı
 - 13,57 sn, 407 kare; dikiş ve son saniye hareketi OK; −13,9 LUFS, tepe −2,6 dBFS (ilk montaj −0,2 idi, alimiter 0.72 ile düzeltildi).
 - Kuyrukta E4'lerin önünde; hedef 29 Ara 02:47. "deney" alanı "E4 yuvası" ile başlıyor ki E1 bitene (30 Ara) kadar yükleme görevi onu akşam slotuna koymasın. **Değerlendirmede E5 sayılır, E4 medyanına katılmaz.**
 - Süre 13,6 sn olduğu için ≥ 14 sn ortalama izlenme koruması bu videoda ancak tekrar izletmeyle geçilir; burada ortalama izlenme yüzdesine (≥ %100) bakılır.
+
+## Rapor: 28 Ara 2026 (haftalık analiz, 11:25 TSİ)
+
+**Kaynak.** Data API (anlık) + Analytics API (günlük veri 25 Ara'da bitiyor). Yaşlar yayın saatine göredir; 48 saati dolmayan videolara hüküm verilmez.
+
+| Gösterge | 21 Ara 11:30 | 28 Ara 11:25 | Değişim |
+|---|---|---|---|
+| Toplam izlenme | 137.710 | 166.272 | +28.562 (~4,1 bin/gün; önceki hafta ~93,5 bin) |
+| Abone | 35 | 38 | +3 (26–27 Ara'da 39'du) |
+| Video | 16 | 27 | +11 |
+
+- 26 Ara 08:20'den beri 51 saatte +19.128 (~9 bin/gün). Bunun ~16 bini iki videodan: Kaç Köşe ve Son Küp.
+- Trafik (21–25 Ara): Shorts akışı %96,4, arama %2,5. Akışta engaged %34, ort. izlenme %127 (28 günlük: %35, %175).
+
+**Haftanın videoları**
+
+| Video | Yaş | İzlenme | Deney |
+|---|---|---|---|
+| Kaç Köşe | 33 sa | 9.875 | E4 (erken) |
+| Son Küp | 39 sa | 6.209 | E3, E1 20:47 (erken) |
+| Yüzde Kaç Zıplak | 57 sa | 2.500 | E4 |
+| Hiç dolmayan delik | 6 gün | 1.687 | D9/T1 |
+| Domino Sarmalı | 87 sa | 1.376 | T2, E1 20:47 |
+| Halka Ksilofon | 81 sa | 1.366 | gece |
+| Renk Tüpleri | 19 sa | 1.281 | E1 16:47 (erken) |
+| Halka Geçiş | 6,6 gün | 1.171 | |
+| Halkalar v2 | 5 gün | 990 | T2 |
+| Köprü Bilye | 9 sa | 898 | E4 (erken) |
+| Şeker Küre | 67 sa | 11 | E1 16:47, E2 (dağıtım almadı) |
+
+**Deneyler**
+- **E1 (saat): sonuç yok.** 48 saati dolan yalnızca birer video var, 16:47 kolundaki de hiç dağıtım almayan Şeker Küre. Değerlendirme 1 Oca sonrası.
+- **E2 (hipnotik soru başlığı): ölçülemedi.** Şeker Küre 11 izlenmede kaldı; başlıkla ilgisi gösterilemez. Kapatıldı.
+- **E3 (soğuk açılış): sonuç yok.** Tek video, 39 saatlik, Analytics verisi henüz yok. İlk sayı iyi (6,2 bin).
+- **E4: karar için erken.** 48 saati dolan tek video 2.500 (kıyas medyanı ~1,3 bin, 1,9 kat); ort. izlenme 14 sn, koruma sınırında. Karar 4 video olgunlaşınca.
+- **D9/T1 (sorusuz yoğun döngü): ret.** 1.687 izlenme, 1,0–1,7 bin bandının içinde; ort. izlenme %126, koruma %160'tı.
+- **T2 ("Satisfying 3D Loop" başlığı): etki görülmedi.** İki video 990 ve 1.376. Hipnotik yeni üretim durdu.
+
+**Niş taraması (3 arama, 14–28 Ara, izlenmeye göre sıralı; yalnız kazananları gösterir)**
+- "Kaç X olunca" araması: ilk 24 sonucun medyanı ~3 bin. En iyi üçünde nesnenin **şekli** değişiyor (kenar sayısı → yuvarlanma 39–41 bin, sivri uç → kesme 27 bin).
+  Nesne **sayısını** artıranların (bilye, top, lastik) çoğu 1–5 bin (istisna: "kaç inci" 27 bin). Bizde de Kaç Köşe önde; Köprü Bilye henüz erken. Hipotez, kanıt değil.
+- Yumuşaklık araması: yeni sonuçların baktığımız hepsi 49 bin üstü; 516 aboneli kanal bile 50 bin. E5 kararını destekliyor.
+- **İkinci tutarlı format: akışkanlık merdiveni.** BlendRealm 3D (Eyl 2026, 7,6 bin abone): son 13 Short'un hepsi 23 bin üstü, medyan ~86 bin, 19–29 sn, yiyecek temalı.
+- Satisfy-Lab37 (Kas 2026, 4 bin abone): son 15 video 1,5 bin – 3,3 M, medyan ~42 bin; çok dalgalı, hitleri şekil dönüşümü ve "deliğini bulamayan şekil".
+- PulseCore (13 Ara 2026): 3,1 M izlenmenin 3,0 M'si tek video. Tek hit örneği, format kanıtı sayılmaz.
+
+**Hedefe mesafe.** 31 Ara hedefleri (150 abone, 500 bin) tutmayacak: %25 ve %33.
+- Alt seviye: 38/500 abone; 3 M/90 gün = günde ~33 bin (bizde haftalık ort. 4,1 bin, son iki gün ~9 bin).
+- Tam YPP (1 Şub sonrası): 38/1.000 abone; 20 M/90 gün = günde ~222 bin, yani son iki günün ~25 katı. Bugünkü hızla gerçekçi değil.
+
+### Format önceliği (28 Ara haftalık rapor, EN GÜNCEL; aynı günün sabah listesini sürdürür)
+1. **E5 yumuşaklık** ve **E4 tırmanan karşılaştırma**: yeni üretimlerin 4'te 3'ü, dönüşümlü. E4'te artan şey nesne sayısı değil, nesnenin **şekli veya özelliği** olsun.
+2. **Akışkanlık merdiveni** (%0 → %100, yiyecek/oyuncak temalı): 1 deneme; önce fizik ve görüntü kısa önizlemeyle sınanır, inandırıcı değilse yapılmaz.
+3. "Kim dışarıda kalır?" (N karakter, N-1 yer): ayda birkaç deneme.
+4. Sığacak mı, şarkıyı bil, hangisi kazanır (8–10 sn): kalan yerler. Yeni hipnotik yok.
+
+**Yeni özgün fikirler**
+- E4: "Kaç dişte tutunur?" Dişli gözlü oyuncak tırtıl eğik peynir rampasını tırmanır; diş 0 → 3 → 6 → 12 → 24, yalnız sonuncusu tepeye varır.
+- E4: "Ne kadar eğri olunca su dökülmez?" Kaşık düz tahtadan kepçeye 5 adımda bükülür, her adımda aynı renkli boncukları taşır.
+- E4: "Yelken ne kadar büyük?" Fındık kabuğu tekne, aynı rüzgâr; yelken büyür, son boy adaya ulaşır.
+- E5: jöle ahtapot kavanoz ağzından çıkar; %0 takılır, %75 son kolu kalır, %100 çıkar.
+- E5: jöle ayı salyangoz kabuğu biçimli kaydıraktan iner; dar kıvrımda sertler sıkışır.
+- Akışkanlık: gözlü pankek kulesine dökülen bal, %0 taş gibi durur, %100 bütün katları kaplar.
+- Kim dışarıda kalır: 6 ördek, 5 kişilik kayık; son ördek kürek olur.
