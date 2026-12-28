@@ -29,8 +29,9 @@ from ziplama_yuzde import sabitle  # noqa: E402
 
 FPS = 30
 P = 9.0                                   # kuleler arası uzaklık
-ROZET_Z = 3.45
-ON = 9                                    # kamera savrulurken geçen kare: yeni jöle bu sırada düşmeye başlar
+ROZET_Z = 3.2
+SAV = 9                                   # kameranın yeni kuleye savrulma süresi (kare)
+ON = 15                                   # tur başında jöle bu kadar karedir düşüyor: ilk karede yüzü görünür
 DONUT = np.array([[2.6, 1.27, 0.42], [0.2, 1.20, 0.50], [-2.2, 1.13, 0.57]])   # z, büyük yarıçap, kalınlık
 BARDAK = np.array([1.72, -5.6, -4.05])      # iç yarıçap, taban, ağız
 Z0, VZ0, G = 7.4, -3.0, 18.0
@@ -73,7 +74,7 @@ def kam_z(i, f):
 def kamera(k):
     i = tur_no(min(k, KARE - 1))
     x, z = i * P, kam_z(i, k - BAS[i] + ON)
-    u = (k - (BAS[i + 1] - ON)) / ON
+    u = (k - (BAS[i + 1] - SAV)) / SAV
     if u > 0:
         u = u * u * (3 - 2 * u)
         x, z = (i + u) * P, z + (kam_z(0, ON) - z) * u
@@ -109,7 +110,7 @@ def olaylar():
             k = BAS[i] + f - ON
             if BAS[i] <= k < BAS[i + 1]:
                 o.append({"kare": k, **d})
-        o.append({"kare": BAS[i + 1] - ON, "tur": "firlat"})
+        o.append({"kare": BAS[i + 1] - SAV, "tur": "firlat"})
         o.append({"kare": BAS[i], "tur": "cam", "nota": nota[i], "uzunluk": 0.3})
         for d in range(3):
             f = ilk_temas(i, d)
@@ -118,6 +119,7 @@ def olaylar():
             if i == 0:
                 ekle(f, tur="bonk")
                 ekle(f + 20, tur="tik", nota=392.0, guc=1.2)
+                ekle(f + 34, tur="tik", nota=330.0, guc=1.2)
             else:
                 ekle(f, tur="jole", nota=150.0 + 45 * d + 12 * i)
                 ekle(f + 5, tur="sikis")
@@ -245,6 +247,28 @@ def sahne_kur(carpan, ornek):
         tane.append(me)
     sek = [(halka_ag(f"Hamur{d}", R_, r, hamur), halka_ag(f"KremaAg{d}", R_, r + 0.035, krema[d], math.radians(8), math.radians(172), 0.13))
            for d, (_z, R_, r) in enumerate(DONUT)]
+    def birlestir(d, R_, r):
+        rng = random.Random(7 + d)
+        don = nesne("Sus", sek[d][1])
+        parca = [don]
+        for _ in range(70):
+            fi, te = rng.uniform(0, 6.283), rng.uniform(0.6, 2.54)
+            rr = r + 0.05
+            nor = Vector((math.cos(te) * math.cos(fi), math.cos(te) * math.sin(fi), math.sin(te)))
+            t = nesne("Tane", rng.choice(tane), Vector((R_ * math.cos(fi), R_ * math.sin(fi), 0)) + nor * rr)
+            parca.append(t)
+            t.scale = (0.085, 0.030, 0.030)
+            t.rotation_mode = "QUATERNION"
+            t.rotation_quaternion = nor.to_track_quat("Z", "Y") @ Vector((math.cos(rng.uniform(0, 6)), 1, 0)).to_track_quat("X", "Z")
+        for t in parca[1:]:
+            t.data = t.data.copy()
+        bpy.context.view_layer.update()
+        with bpy.context.temp_override(active_object=don, object=don, selected_objects=parca, selected_editable_objects=parca):
+            bpy.ops.object.join()
+        me = don.data
+        bpy.data.objects.remove(don)
+        return me
+    sek = [(sek[d][0], birlestir(d, R_, r)) for d, (_z, R_, r) in enumerate(DONUT)]
     direk_m = malzeme("Direk", (0.95, 0.95, 1.0), rough=0.2, coat=1.0)
     direk = ag(bpy.ops.mesh.primitive_cylinder_add, direk_m, radius=0.10, depth=26, vertices=24)
     cam = cam_mat()
@@ -267,20 +291,11 @@ def sahne_kur(carpan, ornek):
     tasiyici = nesne("TasiyiciZ", None)                      # etiketler kamerayla yükselip alçalır
     for i in range(len(TUR) + 1):
         kok = nesne(f"Kule{i}", None, (i * P, 0, 0))
-        rng = random.Random(7)
-        for d, (z, R_, r) in enumerate(DONUT):
+        for d, (z, _R, _r) in enumerate(DONUT):
             don = nesne(f"D{i}_{d}", None, (0, 0, z), kok)
             don.rotation_euler = (0, 0, d * 1.1)
             for me in sek[d]:
                 nesne("Halka", me, (0, 0, 0), don)
-            for _ in range(70):
-                fi, te = rng.uniform(0, 6.283), rng.uniform(0.6, 2.54)
-                rr = r + 0.05
-                nor = Vector((math.cos(te) * math.cos(fi), math.cos(te) * math.sin(fi), math.sin(te)))
-                t = nesne("Tane", rng.choice(tane), Vector((R_ * math.cos(fi), R_ * math.sin(fi), 0)) + nor * rr, don)
-                t.scale = (0.085, 0.030, 0.030)
-                t.rotation_mode = "QUATERNION"
-                t.rotation_quaternion = nor.to_track_quat("Z", "Y") @ Vector((math.cos(rng.uniform(0, 6)), 1, 0)).to_track_quat("X", "Z")
         for sg in (-1, 1):
             nesne("Direk", direk, (sg * 1.18, 0.62, 7.0), kok)
         nesne("Bardak", bme, (0, 0, 0), kok)
