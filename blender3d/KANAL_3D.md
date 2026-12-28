@@ -912,3 +912,35 @@ Her video farklı sahne + farklı fikir olmalı. YouTube'un para kazanma kuralı
 - E5: jöle ayı salyangoz kabuğu biçimli kaydıraktan iner; dar kıvrımda sertler sıkışır.
 - Akışkanlık: gözlü pankek kulesine dökülen bal, %0 taş gibi durur, %100 bütün katları kaplar.
 - Kim dışarıda kalır: 6 ördek, 5 kişilik kayık; son ördek kürek olur.
+
+## Format avı: 28 Ara 2026 akşam (KULLANICI KARARI, önceki deney ve önceliklerin yerine geçer)
+Kullanıcı: "Patlayan formatı bulana kadar sadece nişteki diğer kanalların patlayan formatlarını dene, patlayan formatı yakaladığında üretime o tarzdan devam et."
+
+**Ders:** Bizim ilk haftada tek videosu patlayan formatlar tekrarlanınca düştü: "tek boşluk" 40,8 bin, "şarkıyı bil" 34,1 bin, "hangi bilye kazanır" 26,8 bin; aynı formatların sonraki videoları çoğunlukla 1–2 bin. Bu yüzden tek hit yetmez, ikinci video şart.
+
+| Kod | Niş formatı (nerede patladı) | Bizde durum |
+|---|---|---|
+| **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 38 saatte 10.779. Doğrulama videosu EN ÖNCE üretilir |
+| **F2** | Yumuşaklık %0 → %100 (Bouncelegant 45–298 bin) | 3d-34, 28 Ara 20:47 |
+| **F3** | Akışkanlık %0 → %100, yiyecek (BlendRealm 3D medyan ~86 bin) | denenmedi |
+| **F4** | "Kim dışarıda kalır?" N karakter, N-1 yer (KidoPop 2,8 M) | denenmedi |
+| **F5** | Zincirleme / dolma (Breaking Point 3D ~1 M, Simulation Kaka 269 bin) | Köprü 960 (14 sa); 3d-30, 31, 32 sırada |
+| **F6** | Yumuşak kule çöküşü, 15 sn (Bounce Theory 444 bin) | denenmedi |
+| **F7** | Uzun renk yarışı, 60–85 sn, tur tur elenme (Square Derby 109–165 bin) | denenmedi (kısa yarışlarımız bu format değil) |
+
+**Kurallar**
+1. Bu tablo dışında format üretilmez ve yayınlanmaz. 3d-24, 26, 28, 33 "yedek" oldu. Stok biterse slot boş kalır, format dışı video konmaz.
+2. Aday: 48 saatte ≥ 10.000 izlenme (son dönem medyanımız ~1,3 bin). Aday çıkınca sıradaki 2 üretim o formattan, farklı sahne ve fikirle.
+3. **Tuttu:** adayın sonraki 2 videosundan en az biri 48 saatte ≥ 5.000. O andan sonra bütün üretim o formattan.
+4. Eleme: aynı formatın 2 videosu da 48 saatte < 2.000 ise format bırakılır.
+5. Tutan format da izlenir: art arda 3 video < 2.000 olursa ava dönülür, tabloya yeni niş formatı eklenir.
+6. Aday yokken sıra: F1 doğrulama, F3, F4, F2, F6, F7. 48 saati dolmayan videoya "elendi" denmez (eşiği erken geçen aday olabilir).
+7. Format alınır; başka kanalın sahnesi, karakteri, adı, görüntüsü alınmaz. Sahne her videoda farklı olur (YouTube para kazanma kuralı: şablon içerik).
+
+E1 (saat) deneyi formatlar değiştiği için sonuçsuz kapatıldı; saatler aynı kalır. E4/E5 adları yerine F kodları kullanılır.
+
+### Format önceliği (28 Ara akşam, EN GÜNCEL)
+1. F1 doğrulama, 2 video: "Kaç dişte tutunur?" (gözlü tırtıl eğik peynir rampasında, diş 0 → 3 → 6 → 12 → 24) ve "Kaç kollu anahtar kapıyı çevirir?" türünde başka bir **şekil** fikri. Sahne Kaç Köşe'den belirgin farklı.
+2. F3: gözlü pankek kulesine dökülen bal, %0 taş gibi durur, %100 bütün katları kaplar (önce kısa fizik önizlemesi).
+3. F4: 6 ördek, 5 kişilik kayık.
+4. F2: jöle ahtapot kavanozdan çıkar. 5. F6: gözlü makarna/marşmelov kulesi. 6. F7: 60+ sn oyuncak yarışı, her turda biri elenir.

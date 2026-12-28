@@ -1,5 +1,5 @@
 {
- "aciklama": "Pixel Drop yayın kuyruğu. Yükleme görevi her slotta durum=bekliyor olan İLK kaydı yükler, durum=yayinda + video_id + tarih yazar.",
+ "aciklama": "Pixel Drop yayın kuyruğu. Yükleme görevi her slotta durum=bekliyor olan İLK kaydı yükler, durum=yayinda + video_id + tarih yazar. durum=yedek: niş formatı değil, YAYINLANMAZ (28 Ara kullanıcı kararı, bkz. KANAL_3D.md \"Format avı\"); kanalda private dursa bile zamanlandi yapılmaz.",
  "kanal_id": "UC-lkG_GdAat1o-_ZIFX3loA",
  "zapier_baglanti": "02ce1665-1ad4-812b-8ef4-338d5ecd8f10",
  "video_url_kok": "https://raw.githubusercontent.com/Birkutss/birkutt/claude/determined-cray-a7t9pl/",
