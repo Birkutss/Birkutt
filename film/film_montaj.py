@@ -68,14 +68,18 @@ def ses(sure, an, gecici):
     yuks = suzgec_gurultu(n, 500, 5000, 2) * (np.clip(1 - (an - t) / 0.9, 0, 1) ** 3 * (t < an))[:, None] * 0.25
     x = 0.75 * m + dalga + 0.75 * darbe + yuks
     x *= np.minimum(1, (sure - t) / 0.25)[:, None]
+    return bitir(x, f"{gecici}-son.wav")
+
+
+def bitir(x, yol):
+    """Son ses işlemi: kompresör, -14 LUFS (YouTube hedefi), tepe -2 dB'yi geçmesin."""
     x = Pedalboard([Compressor(threshold_db=-16, ratio=2.5, attack_ms=8, release_ms=160)])(x.astype(np.float32).T, SR).T
-    # YouTube hedefi -14 LUFS; tepe -2 dB'yi geçmesin
     olcer, tavan = pyloudnorm.Meter(SR), 10 ** (-2 / 20)
     for _ in range(4):
         x = x * 10 ** ((-14 - olcer.integrated_loudness(x.astype(float))) / 20)
         x = np.where(np.abs(x) > 0.6, np.sign(x) * (0.6 + (tavan - 0.6) * np.tanh((np.abs(x) - 0.6) / (tavan - 0.6))), x)
-    sf.write(f"{gecici}-son.wav", x, SR)
-    return f"{gecici}-son.wav"
+    sf.write(yol, x, SR)
+    return yol
 
 
 def main():
@@ -83,16 +87,17 @@ def main():
     p.add_argument("kareler")
     p.add_argument("--video", required=True)
     p.add_argument("--an", type=float, default=2.58)
+    p.add_argument("--ses", help="hazır ses dosyası; verilirse müzik üretilmez")
     a = p.parse_args()
     adet = len(glob.glob(f"{a.kareler}/k*.png"))
-    wav = ses(adet / FPS, a.an, f"{a.kareler}/ses")
+    wav = a.ses or ses(adet / FPS, a.an, f"{a.kareler}/ses")
     # Parıltı (parlak yerler bulanıklaşıp eklenir), sıcak ışık/soğuk gölge, köşe karartma, gren
     suz = ("[0:v]format=gbrp,scale=1080:1920:flags=lanczos,split[a][b];"
            "[b]curves=all='0/0 0.6/0 1/1',gblur=sigma=26[p];"
            "[a][p]blend=all_mode=screen:all_opacity=0.55,"
            "colorbalance=rs=-0.03:bs=0.05:rh=0.05:bh=-0.04,"
            "curves=all='0/0.012 0.25/0.23 0.75/0.79 1/1',vignette=PI/5,"
-           "unsharp=5:5:0.4,noise=alls=4:allf=t,format=yuv420p[v]")
+           "unsharp=5:5:0.4,tpad=stop_mode=clone:stop_duration=3,noise=alls=4:allf=t,format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", str(FPS), "-i", f"{a.kareler}/k%04d.png", "-i", wav,
                     "-filter_complex", suz, "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-crf", "22", "-maxrate", "18M", "-bufsize", "24M", "-preset", "medium",
                     "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", a.video], check=True)

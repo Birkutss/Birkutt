@@ -39,7 +39,7 @@ Ubuntu/Debian ve [uv](https://docs.astral.sh/uv/) ister.
 | Remotion, HyperFrames, Manim | Yazı/grafik ağırlıklı videolar için; film görünümünü Blender veriyor |
 | yt-dlp | Üretimde başkasının videosu kullanılmıyor |
 
-## Kullanım
+## Kullanım (Kâğıt Tekne örneği)
 
 ```bash
 P=/opt/studyo/ortam/bin/python
