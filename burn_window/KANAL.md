@@ -1,6 +1,8 @@
 # Burn Window
 
 **Fikir:** Aksiyon ve bilim kurgu kısa filmleri. Her bölüm bağımsız, yeni karakterli, yeni dünyalı ve sonunda ters köşe var.
+> Güncelleme: Biçim ve ilk film önerisi [ANALIZ.md](ANALIZ.md) ile değişti (yatay kısa film + Shorts fragmanı, ilk film Last Magazine). Çelişen yerde o geçerli.
+
 *Burn window*: uzay uçuşunda motoru ateşlemek için kalan kısacık süre. Her filmde birinin tek bir şansı ve çok az vakti var.
 
 ## Neden bu konu? (vidIQ, 29 Aralık 2026)
