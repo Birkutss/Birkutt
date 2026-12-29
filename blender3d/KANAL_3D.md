@@ -923,11 +923,12 @@ Kullanıcı: "Patlayan formatı bulana kadar sadece nişteki diğer kanalların 
 
 | Kod | Niş formatı (nerede patladı) | Bizde durum |
 |---|---|---|
-| **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 58 saatte 11.328 (29 Ara 12:50 TSİ). Doğrulama: 3d-35 (kuyrukta), 3d-36 (kuyrukta) |
+| **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 58 saatte 11.328 (29 Ara 12:50 TSİ). Doğrulama: 3d-35 civciv 4,8 saatte 979 (akşam slotu); 3d-36 tırtıl 30 Ara 02:47'ye zamanlandı |
 | **F2** | Yumuşaklık %0 → %100 (Bouncelegant 45–298 bin) | 3d-34: 16 saatte 1.295 (48 saat 30 Ara 20:47'de dolar) |
 | **F3** | Akışkanlık %0 → %100, yiyecek (BlendRealm 3D medyan ~86 bin) | 3d-37 kuyrukta (bal/pankek, fizik önizlemesi inandırıcı) |
 | **F4** | "Kim dışarıda kalır?" N karakter, N-1 yer (KidoPop 2,8 M) | denenmedi |
-| **F5** | Zincirleme / dolma (Breaking Point 3D ~1 M, Simulation Kaka 269 bin) | **3d-30 domino 10 saatte 4.813, hızlı başladı** (48 saat 31 Ara 02:47'de dolar); Köprü 34 saatte 1.125; 3d-31, 32 sırada |
+| **F5a** | Küçükten deve zincirleme (Breaking Point 3D ~1 M) | **ADAY, EN GÜÇLÜ:** 3d-30 domino 18,8 saatte **33.860** (29 Ara 21:37 TSİ). Doğrulama: 3d-38, 3d-39 |
+| **F5b** | Dolma / yük bindirme (Simulation Kaka 269 bin) | Köprü 43 saatte 1.148 (zayıf); 3d-31, 32 sırada |
 | **F6** | Yumuşak kule çöküşü, 15 sn (Bounce Theory 444 bin) | denenmedi |
 | **F7** | Uzun renk yarışı, 60–85 sn, tur tur elenme (Square Derby 109–165 bin) | denenmedi (kısa yarışlarımız bu format değil) |
 
@@ -942,7 +943,7 @@ Kullanıcı: "Patlayan formatı bulana kadar sadece nişteki diğer kanalların 
 
 E1 (saat) deneyi formatlar değiştiği için sonuçsuz kapatıldı; saatler aynı kalır. E4/E5 adları yerine F kodları kullanılır.
 
-### Format önceliği (28 Ara akşam, EN GÜNCEL)
+### Format önceliği (28 Ara akşam; yerini 29 Ara bölümü aldı, her tur yapılacak kontroller geçerli)
 1. F1 doğrulama, 2 video: "Kaç dişte tutunur?" (gözlü tırtıl eğik peynir rampasında, diş 0 → 3 → 6 → 12 → 24) ve "Kaç kollu anahtar kapıyı çevirir?" türünde başka bir **şekil** fikri. Sahne Kaç Köşe'den belirgin farklı.
 2. F3: gözlü pankek kulesine dökülen bal, %0 taş gibi durur, %100 bütün katları kaplar (önce kısa fizik önizlemesi).
 3. F4: 6 ördek, 5 kişilik kayık.
@@ -954,3 +955,21 @@ E1 (saat) deneyi formatlar değiştiği için sonuçsuz kapatıldı; saatler ayn
 - Stok sayımında yalnız "bekliyor" kayıtlar sayılır. "deney" alanına F kodu yazılır.
 
 **NUMARA AYRILDI: 3d-35** = F1 doğrulama 1, `civciv_araba.py` (köşeli tekerlekli araba, civciv; ana oturumda render ediliyor, kuyruğa oradan eklenecek). Yeni üretim 3d-36'dan başlar: F1 doğrulama 2 (tırtıl ve dişler), sonra F3 bal/pankek.
+
+## Analiz: 29 Ara 2026 21:37 TSİ
+Kanal 178.120 izlenme, 51 abone. Domino 18,8 saatte 33.860: tüm zamanların 3. videosu, 18 Ara'dan beri açık ara en iyisi.
+
+- **F5 ikiye ayrıldı.** Domino ile köprü aynı kodu taşıyordu ama aynı format değil. Dominoda her adım bir öncekinin 1,5 katı, kamera uzaklaşıyor ve sonda dev var; köprüde yalnız nesne sayısı artıyor.
+- **Saat (ipucu, kanıt değil):** 02:47 TSİ (ABD doğu 18:47) videolarının 5/12'si 10 binin üstünde, medyan ~2,2 bin; akşam slotlarının 1/16'sı, medyan ~1,4 bin (civciv hariç). 18 Ara sonrası 2/8'e karşı 0/11. Karıştıran etken: E4 kayıtları özellikle geceye kondu. Bu yüzden aday formatın doğrulamaları **02:47** slotuna konur; akşam slotunda düşük kalan doğrulama tek başına eleme sebebi sayılmaz, format bir kez de gece denenir.
+- **Kapanış (izlenme eğrisi):** Zıplak'ta %94–95'te 0,73 → 0,50; Son Küp'te %89–90'da 1,69 → 1,35: sonuç belli olunca izleyici çıkıyor. Kaç Köşe'de böyle bir düşüş yok. Kural: sonuç videonun son ~%5'inde görülür ve doğrudan başa bağlanır; sonrasında bekleme yok.
+- **Ortalama izlenme yüzdesi dağıtımı tek başına açıklamıyor:** Bardaklar %221 ile 1,5 bin, Kaç Köşe %115 ile 11 bin. Formatlar yalnız bu sayıyla seçilmez.
+- Domino'nun izlenme eğrisi 31 Ara–1 Oca'da gelir; gelince buraya yazılır.
+
+### Format önceliği (29 Ara 21:40 TSİ, EN GÜNCEL)
+1. **F5a, sıradaki 2 üretim (3d-38, 3d-39):** küçücük bir şey adım adım büyüyen bir zincir başlatır, sonda dev olur. Ortak yapı: ilk 0,5 sn'de hareket; her halka öncekinden belirgin büyük (~1,5 kat); kamera uzaklaşır, tanıdık nesneler ölçek verir; dev an son ~%5'te, sonra kusursuz döngü; 14–16 sn. **Yeni bir domino dizisi yapılmaz**, sahne ve mekanizma farklı olur (şablon içerik kuralı).
+   - 3d-38: "Bir damla havuzu doldurur mu?" Damla yüksüğü devirir, yüksük fincanı, fincan kovayı, kova fıçıyı... sonda dev kazan dökülür. Akışkan inandırıcı olmazsa su yerine renkli boncuk.
+   - 3d-39: "Bezelye kadar bilye gülleyi oynatır mı?" Her bilye kendinden 1,5 kat büyüğünü yuvasından iter, sonda dev bilye oyuncak kaleyi yıkar.
+   - Yedek fikirler: balık balığı yutar (küçükten balinaya); fındık kadar kartopu yamaçta büyür.
+2. F1: 3d-36 sonucu beklenir, yeni F1 üretilmez. 3. Sonra F4, F2 (jöle ahtapot), F6, F7.
+- **F5a tuttu** sayılır: 3d-38 veya 3d-39 48 saatte ≥ 5.000. O zaman bütün üretim F5a.
+- **Kuyruk sırası (bekliyor kayıtları):** 3d-31, **3d-38**, 3d-37, **3d-39**, 3d-32. Böylece F5a videoları 31 Ara 02:47 ve 1 Oca 02:47'ye düşer (hazırlık turu önce akşam, sonra gece slotunu doldurur). 3d-38 30 Ara 13:47 TSİ'den önce kuyrukta olmalı; yalnız biri yetişirse o öne alınır.
