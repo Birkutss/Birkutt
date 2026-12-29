@@ -8,9 +8,9 @@
   "sarkiyi_bil": "PLeGMi6tflt-w",
   "hangisi_kazanir": "PLW1syWCI7XXA",
   "hipnotik": "PLTqwfbEhckPQ",
-  "karsilastirma": "PLW1syWCI7XXA",
-  "dolma_insa": "PLTqwfbEhckPQ",
-  "tirmanan_karsilastirma": "PLW1syWCI7XXA"
+  "karsilastirma": "PLEUiKR-Pas5Y",
+  "dolma_insa": "PLEUiKR-Pas5Y",
+  "tirmanan_karsilastirma": "PLEUiKR-Pas5Y"
  },
  "kayitlar": [
   {
@@ -1203,7 +1203,7 @@
    "dosya": "videolar/3d-31-seker-kalp.mp4",
    "format": "dolma_insa",
    "baslik": "How many candies fill the heart? 💖 #satisfying #shorts",
-   "aciklama": "Red, orange, yellow, green... The heart fills up one candy at a time. Guess the number before the last one drops in. 👀\n\nEvery candy falls, rolls and settles with calculated physics. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #candy #rainbow #3danimation #blender #oddlysatisfying #shorts",
+   "aciklama": "Red, orange, yellow, green... The heart fills up one candy at a time. Guess the number before the last one drops in. 👀\n\nEvery candy falls, rolls and settles with calculated physics; the slow parts are sped up. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #candy #rainbow #3danimation #blender #oddlysatisfying #shorts",
    "etiketler": [
     "candy heart",
     "fill the heart",
@@ -1218,7 +1218,7 @@
    ],
    "kanal_yorumu": "What number did you guess? 👀 Can you catch the exact last candy?",
    "durum": "bekliyor",
-   "deney": "F5 dolma",
+   "deney": "F5 dolma · tempo kesimi (16,4 -> 12,6 sn: ilk 4 sn ve son dolma 2x)",
    "lokalizasyon": {
     "id": {
      "title": "Berapa permen untuk mengisi hati ini? 💖 #satisfying #shorts",

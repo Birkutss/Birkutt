@@ -973,3 +973,37 @@ Kanal 178.120 izlenme, 51 abone. Domino 18,8 saatte 33.860: tüm zamanların 3. 
 2. F1: 3d-36 sonucu beklenir, yeni F1 üretilmez. 3. Sonra F4, F2 (jöle ahtapot), F6, F7.
 - **F5a tuttu** sayılır: 3d-38 veya 3d-39 48 saatte ≥ 5.000. O zaman bütün üretim F5a.
 - **Kuyruk sırası (bekliyor kayıtları):** 3d-31, **3d-38**, 3d-37, **3d-39**, 3d-32. Böylece F5a videoları 31 Ara 02:47 ve 1 Oca 02:47'ye düşer (hazırlık turu önce akşam, sonra gece slotunu doldurur). 3d-38 30 Ara 13:47 TSİ'den önce kuyrukta olmalı; yalnız biri yetişirse o öne alınır.
+
+## Analiz ve kanal güncellemesi: 30 Ara 2026 01:10 TSİ (kullanıcı isteği)
+Kaynak: YouTube Analytics API (13–27 Ara dolu; domino ve sonrası henüz yok) + Data API anlık sayaçlar.
+
+**Bulgular**
+1. **Tekrar eden sabit kare izleyiciyi kaçırıyor.** Köprü'de eğri videonun %26–45'inde (4,0–6,9 sn) 1,37 → 1,02; Zıplak'ta %26–45'te 1,16 → 0,92. Aynı aralıkta Kaç Köşe 1,32 → 1,18, belirgin kırılma yok. Köprü'nün o saniyelerinde kamera sabit, yalnız sayaç artıyor. 3 video, güçlü ipucu ama kanıt değil.
+2. **Kapanış:** Zıplak'ta %94 → %95'te 0,72 → 0,50 (sonuçtan sonra bekleme). 29 Ara kuralı aynen geçerli.
+3. İlk saniyede kalma (engaged/views): Kaç Köşe %44, Zıplak %45, Köprü %36; kısa videolar %22–42. Kalma oranı da tek başına dağıtımı açıklamıyor (Zıplak 2,6 bin).
+4. İzlenmenin %97'si Shorts akışı, arama %2, kanal sayfası %0,5. Kanal sayfası düzenlemesi izlenmeyi büyütmez, amacı gelen kişiyi aboneye çevirmek. Büyüme videodan gelir.
+5. ABD en büyük ülke (31,9 bin), sonra Endonezya, Hindistan, Filipinler, Vietnam, Brezilya. Çeviri dilleri (id, pt, es, vi) doğru.
+6. Abone: 13–27 Ara'da 51 kazanıldı, 13 kaybedildi. Kazancın 39'u ilk 5 günde.
+
+**Yeni üretim kuralı (F5a dahil her video):** 4.–7. saniye arasında yeni bir şey olur (kamera açısı/uzaklığı, nesne türü veya ölçek değişir). Yalnız sayaç artan sabit kare 3 sn'den uzun sürmez. Son dolma/bekleme bölümü 2 sn'yi geçmez.
+
+**Yapılanlar**
+- 3d-31 Şeker Kalp yeniden kesildi: 16,43 → 12,57 sn. İlk 4 sn ve 170–187. şeker arası 2x, orta bölüm aynı. Ses olaylardan yeniden üretildi (-14,4 LUFS, -1,6 dBTP), dongu_kontrol OK. Eski kesim git geçmişinde (62b9d4b).
+- Yeni oynatma listesi "Tiny to giant & how many until? 💥" (PLEUiKR-Pas5Y), 6 video. kuyruk.json'da karsilastirma, tirmanan_karsilastirma ve dolma_insa artık bu listeye gider (hipnotik listesine ek ekleme aynı).
+- Kanal ana sayfasına 4 bölüm: yeni liste, Will it fit, Which one wins, Name the song (önceden hiç yoktu).
+- Kanal açıklaması ve anahtar kelimeler güncel formatlara çevrildi. Başlık, görsel, ülke, dil değişmedi.
+- GitHub: AgriciDaniel/claude-youtube, pauling-ai/youtube-mcp-server ve benzerleri incelendi (yalnız tanım düzeyinde); eldeki analiz araçlarının tekrarı oldukları için kurulmadı.
+
+**Ölçüm:** Şeker Kalp 48 sa izlenme + %26–45 aralığındaki düşüş (kıyas: Köprü 1,1 bin, 0,35). Farklı sahne olduğu için tempo etkisi tek başına ayrılamaz.
+
+**Geri alma (eski kanal metni):**
+```
+Coded in Python, animated in Blender: endless satisfying 3D loops. 🌀
+
+Every scene is built from scratch. No templates, no stock footage, no copyrighted music; even the sound is generated from code.
+
+Series: 🏁 Which one wins? · 🎵 Name the song · 🎯 Will it fit? · 🌀 Endless loops
+
+New loops every day. Pick your answer in the comments, then subscribe and drop in. 🎯
+```
+Eski anahtar kelimeler: "oddly satisfying" satisfying "3d animation" blender "marble race" "which one wins" "name the song" "guess the song" "perfect loop" "satisfying loops" relaxing physics shorts
