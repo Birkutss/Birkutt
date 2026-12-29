@@ -9,7 +9,8 @@
   "hangisi_kazanir": "PLW1syWCI7XXA",
   "hipnotik": "PLTqwfbEhckPQ",
   "karsilastirma": "PLW1syWCI7XXA",
-  "dolma_insa": "PLTqwfbEhckPQ"
+  "dolma_insa": "PLTqwfbEhckPQ",
+  "tirmanan_karsilastirma": "PLW1syWCI7XXA"
  },
  "kayitlar": [
   {
@@ -1133,8 +1134,8 @@
     "shorts"
    ],
    "kanal_yorumu": "Square wheels fail at the start and win at the end 🤯 What changed? Watch the road and tell me 👀",
-   "durum": "bekliyor",
-   "deney": "F1 şekil merdiveni (doğrulama 1)",
+   "durum": "zamanlandi",
+   "deney": "F1 şekil merdiveni (doğrulama 1); E1: 16:47",
    "lokalizasyon": {
     "id": {
      "title": "Berapa sudut agar anak ayam tidak jatuh? 🐥 #satisfying #shorts",
@@ -1152,7 +1153,9 @@
      "title": "Bao nhiêu góc thì gà con không ngã? 🐥 #satisfying #shorts",
      "description": "Bánh xe tam giác: tạm biệt gà con. Bánh vuông: vẫn ngã. Rồi bánh vuông quay lại trên con đường rất lạ... 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "imUWxZpEQSI",
+   "slot": "2026-12-29T13:47:00Z"
   },
   {
    "dosya": "videolar/3d-36-tirtil-bacak.mp4",
@@ -1172,7 +1175,7 @@
     "shorts"
    ],
    "kanal_yorumu": "Be honest: did you think 8 legs would make it? 🐛👀",
-   "durum": "bekliyor",
+   "durum": "zamanlandi",
    "deney": "F1 (şekil merdiveni, doğrulama 2)",
    "lokalizasyon": {
     "id": {
@@ -1191,7 +1194,9 @@
      "title": "Cần bao nhiêu chân để leo miếng phô mai? 🐛🧀 #satisfying #shorts",
      "description": "0 chân? Không. 2 chân? Không. 8 chân... suýt được! 🍓 Vẫn chú sâu đó, vẫn bức tường phô mai đó, chỉ thêm chân mỗi lần.\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "xZIo8fAhz94",
+   "slot": "2026-12-29T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-31-seker-kalp.mp4",
