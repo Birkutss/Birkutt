@@ -1176,7 +1176,7 @@
     "shorts"
    ],
    "kanal_yorumu": "Be honest: did you think 8 legs would make it? 🐛👀",
-   "durum": "zamanlandi",
+   "durum": "yayinda",
    "deney": "F1 (şekil merdiveni, doğrulama 2)",
    "lokalizasyon": {
     "id": {
@@ -1197,7 +1197,8 @@
     }
    },
    "video_id": "xZIo8fAhz94",
-   "slot": "2026-12-29T23:47:00Z"
+   "slot": "2026-12-29T23:47:00Z",
+   "tarih": "2026-12-29T23:47:32Z"
   },
   {
    "dosya": "videolar/3d-31-seker-kalp.mp4",
