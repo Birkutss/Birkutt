@@ -200,6 +200,16 @@ KENAR = 0.44                             # basamağın sağ kenarı (kap birimi)
 ON_Y = -1.0                              # basamağın ön yüzü
 KAM_YER = (3.2, -5.6, 0.75)
 KAM_HEDEF = (2.26, 0.0, -2.56)
+GOK = (0.10, 0.72, 0.80, 1)
+SIS = (170, 225)                        # zeminin gök renginden yeşile geçtiği kareler
+ORTA = (np.array([2.3, 0.9, 1.5]), np.array([0.0, 0.0, 0.15]))   # 4.-7. sn: kamera yana döner (yer, hedef kayması)
+
+
+def orta(k):
+    """4.-7. saniyede kadraj değişsin diye 0 -> 1 -> 0 geçiş."""
+    a, b = (min(1.0, max(0.0, x)) for x in ((k - 112) / 34, (222 - k) / 38))
+    a = min(a, b)
+    return a * a * a * (a * (6 * a - 15) + 10)
 
 
 class Sahne:
@@ -227,7 +237,7 @@ class Sahne:
         nt.links.new(ayir.outputs["Z"], ramp.inputs["Fac"])
         nt.links.new(ramp.outputs["Color"], nt.nodes["Background"].inputs[0])
         e = ramp.color_ramp.elements
-        e[0].color, e[1].color, e[1].position = (0.10, 0.72, 0.80, 1), (0.02, 0.30, 0.72, 1), 0.6
+        e[0].color, e[1].color, e[1].position = GOK, (0.02, 0.30, 0.72, 1), 0.6
         nt.nodes["Background"].inputs[1].default_value = 0.8
         sc.world = w
         M = {k: malzeme(k, *a) for k, a in {
@@ -382,7 +392,15 @@ class Sahne:
 
     def havuz(self):
         M, (x0, x1, yy, z0, z1) = self.M, F.HAV
-        kn = (lambda k: (self.taban(N - 1), boy(N - 1), None))
+        kn = (lambda k: (self.taban(N - 1), boy(N - 1), None) if k >= SIS[0] else None)
+        nt = M["zemin"].node_tree                           # uzaktaki zemin gök renginden yeşile yumuşak geçer
+        ck = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+        ye = ck.inputs["Surface"].links[0].from_socket
+        gk, self.sis = nt.nodes.new("ShaderNodeEmission"), nt.nodes.new("ShaderNodeMixShader")
+        gk.inputs["Color"].default_value, gk.inputs["Strength"].default_value = GOK, 0.8
+        nt.links.new(gk.outputs[0], self.sis.inputs[1])
+        nt.links.new(ye, self.sis.inputs[2])
+        nt.links.new(self.sis.outputs[0], ck.inputs["Surface"])
         b, d = 40.0, 3.0
         zem = [duz((b, yy * 2, d), (x0 - b / 2, 0, z1 - d / 2), M["zemin"]), duz((b, yy * 2, d), (x1 + b / 2, 0, z1 - d / 2), M["zemin"])]
         zem += [duz((2 * b, b, d), (0, sg * (yy + b / 2), z1 - d / 2), M["zemin"]) for sg in (-1, 1)]
@@ -470,7 +488,10 @@ class Sahne:
         kk = k if k < KES else k - KARE
         s = olcek(max(kk, 0))
         u = min(1.0, max(0.0, (kk - BAS[-1] - 2) / 20))
-        self.kam.location = np.array(KAM_YER) + np.array([0.50, 0, 0.18]) * (u * u * (3 - 2 * u))
+        self.kam.location = np.array(KAM_YER) + np.array([0.50, 0, 0.18]) * (u * u * (3 - 2 * u)) + ORTA[0] * orta(kk)
+        self.kam.rotation_euler = (Vector(np.array(KAM_HEDEF) + ORTA[1] * orta(kk)) - Vector(np.array(KAM_YER) + ORTA[0] * orta(kk))).to_track_quat("-Z", "Y").to_euler()
+        a = min(1.0, max(0.0, (kk - SIS[0]) / (SIS[1] - SIS[0])))
+        self.sis.inputs[0].default_value = a * a * (3 - 2 * a)
         d = k - DORUK
         if d >= 0:                                         # çarpma sarsıntısı
             s *= 1 + 0.018 * math.cos(2.4 * d) * math.exp(-d / 3)
@@ -482,7 +503,7 @@ class Sahne:
             yer, olc, D = r
             p = np.asarray(yer) / s
             uz = float(np.abs(p).max())
-            o.hide_render = uz > 60 or (olc / s < 0.004 and uz < 0.05)
+            o.hide_render = (uz > 60 and o.name != "Havuz") or (olc / s < 0.004 and uz < 0.05)
             o.matrix_world = Matrix.Translation(p) @ (D.to_4x4() if D is not None else Matrix.Identity(4)) @ Matrix.Scale(olc / s, 4)
         n, f, _ = tur_an(max(kk, 0))
         X = self.sim[f"{n}_{min(f, (TUR + [SON_TUR[0]])[n] - 1)}"].astype(float)

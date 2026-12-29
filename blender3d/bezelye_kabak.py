@@ -139,6 +139,16 @@ def denetle():
 KAM_YER = np.array([2.1, -13.0, 3.1])
 KAM_HEDEF = np.array([-0.12, -5.75, -2.30])
 KAM_LENS = 42
+ORTA = (np.array([-4.8, 1.0, -1.5]), np.array([0.75, 0.15, 0.1]))   # 4.-7. sn: kamera öbür yana, alçağa iner
+
+
+def orta(k):
+    """4.-7. saniyede kadraj değişsin diye 0 -> 1 -> 0 geçiş."""
+    a, b = (min(1.0, max(0.0, x)) for x in ((k - 112) / 34, (222 - k) / 38))
+    a = min(a, b)
+    return a * a * a * (a * (6 * a - 15) + 10)
+
+
 YUZ = (KAM_YER - L * 6) / np.linalg.norm(KAM_YER - L * 6)       # yüzün baktığı yön
 YUZ = np.array([YUZ[0], YUZ[1], YUZ[2] * 0.55])
 YUZ /= np.linalg.norm(YUZ)
@@ -503,6 +513,7 @@ class Sahne:
         u = min(1.0, max(0.0, (kk - VUR[-1]) / 34))
         u = u * u * (3 - 2 * u)
         y, h = KAM_YER + SON_KAY[0] * u, KAM_HEDEF + SON_KAY[1] * u
+        y, h = y + ORTA[0] * orta(kk), h + ORTA[1] * orta(kk)
         d = k - DORUK
         if 0 <= d:
             y = y + np.array([0, 0, 0.10 * math.cos(2.4 * d) * math.exp(-d / 2.5)])
