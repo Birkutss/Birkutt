@@ -1155,6 +1155,45 @@
    }
   },
   {
+   "dosya": "videolar/3d-36-tirtil-bacak.mp4",
+   "format": "tirmanan_karsilastirma",
+   "baslik": "How many legs to climb the cheese? 🐛🧀 #satisfying #shorts",
+   "aciklama": "0 legs? Nope. 2 legs? Nope. 8 legs... SO close. 🍓 Same caterpillar, same cheese wall, just more legs every time.\n\nEvery slip comes from a grip simulation, nothing is scripted. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #caterpillar #howmany #3danimation #blender #oddlysatisfying #shorts",
+   "etiketler": [
+    "how many legs",
+    "caterpillar",
+    "cheese",
+    "climbing",
+    "simulation",
+    "cute animals",
+    "satisfying",
+    "3d animation",
+    "blender",
+    "shorts"
+   ],
+   "kanal_yorumu": "Be honest: did you think 8 legs would make it? 🐛👀",
+   "durum": "bekliyor",
+   "deney": "F1 (şekil merdiveni, doğrulama 2)",
+   "lokalizasyon": {
+    "id": {
+     "title": "Butuh berapa kaki untuk memanjat keju? 🐛🧀 #satisfying #shorts",
+     "description": "0 kaki? Gagal. 2 kaki? Gagal. 8 kaki... nyaris! 🍓 Ulat yang sama, dinding keju yang sama, kakinya terus bertambah.\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "Quantas pernas para escalar o queijo? 🐛🧀 #satisfying #shorts",
+     "description": "0 pernas? Não. 2 pernas? Não. 8 pernas... quase! 🍓 A mesma lagarta, a mesma parede de queijo, só mais pernas a cada vez.\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Cuántas patas para escalar el queso? 🐛🧀 #satisfying #shorts",
+     "description": "¿0 patas? No. ¿2 patas? No. 8 patas... ¡casi! 🍓 La misma oruga, la misma pared de queso, solo más patas cada vez.\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Cần bao nhiêu chân để leo miếng phô mai? 🐛🧀 #satisfying #shorts",
+     "description": "0 chân? Không. 2 chân? Không. 8 chân... suýt được! 🍓 Vẫn chú sâu đó, vẫn bức tường phô mai đó, chỉ thêm chân mỗi lần.\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
+  },
+  {
    "dosya": "videolar/3d-31-seker-kalp.mp4",
    "format": "dolma_insa",
    "baslik": "How many candies fill the heart? 💖 #satisfying #shorts",

@@ -907,7 +907,7 @@ Her video farklı sahne + farklı fikir olmalı. YouTube'un para kazanma kuralı
 4. Sığacak mı, şarkıyı bil, hangisi kazanır (8–10 sn): kalan yerler. Yeni hipnotik yok.
 
 **Yeni özgün fikirler**
-- E4: "Kaç dişte tutunur?" Dişli gözlü oyuncak tırtıl eğik peynir rampasını tırmanır; diş 0 → 3 → 6 → 12 → 24, yalnız sonuncusu tepeye varır.
+- E4: "Kaç dişte tutunur?" Dişli gözlü oyuncak tırtıl eğik peynir rampasını tırmanır; diş 0 → 3 → 6 → 12 → 24, yalnız sonuncusu tepeye varır. ✅ 3d-36 (diş yerine bacak: 0, 2, 4, 8, 16).
 - E4: "Ne kadar eğri olunca su dökülmez?" Kaşık düz tahtadan kepçeye 5 adımda bükülür, her adımda aynı renkli boncukları taşır.
 - E4: "Yelken ne kadar büyük?" Fındık kabuğu tekne, aynı rüzgâr; yelken büyür, son boy adaya ulaşır.
 - E5: jöle ahtapot kavanoz ağzından çıkar; %0 takılır, %75 son kolu kalır, %100 çıkar.
@@ -922,7 +922,7 @@ Kullanıcı: "Patlayan formatı bulana kadar sadece nişteki diğer kanalların 
 
 | Kod | Niş formatı (nerede patladı) | Bizde durum |
 |---|---|---|
-| **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 44 saatte 11.085 (28 Ara 23:13 TSİ). Doğrulama: 3d-35 (kuyrukta), 3d-36 (üretimde) |
+| **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 44 saatte 11.085 (28 Ara 23:13 TSİ). Doğrulama: 3d-35 (kuyrukta), 3d-36 (kuyrukta) |
 | **F2** | Yumuşaklık %0 → %100 (Bouncelegant 45–298 bin) | 3d-34: 2,4 saatte 856 (48 saat dolmadı) |
 | **F3** | Akışkanlık %0 → %100, yiyecek (BlendRealm 3D medyan ~86 bin) | 3d-37 üretimde (bal/pankek, fizik önizlemesi inandırıcı) |
 | **F4** | "Kim dışarıda kalır?" N karakter, N-1 yer (KidoPop 2,8 M) | denenmedi |
