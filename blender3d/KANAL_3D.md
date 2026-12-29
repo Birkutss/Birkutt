@@ -922,11 +922,11 @@ Kullanıcı: "Patlayan formatı bulana kadar sadece nişteki diğer kanalların 
 
 | Kod | Niş formatı (nerede patladı) | Bizde durum |
 |---|---|---|
-| **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 44 saatte 11.085 (28 Ara 23:13 TSİ). Doğrulama: 3d-35 (kuyrukta), 3d-36 (kuyrukta) |
-| **F2** | Yumuşaklık %0 → %100 (Bouncelegant 45–298 bin) | 3d-34: 2,4 saatte 856 (48 saat dolmadı) |
+| **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 58 saatte 11.328 (29 Ara 12:50 TSİ). Doğrulama: 3d-35 (kuyrukta), 3d-36 (kuyrukta) |
+| **F2** | Yumuşaklık %0 → %100 (Bouncelegant 45–298 bin) | 3d-34: 16 saatte 1.295 (48 saat 30 Ara 20:47'de dolar) |
 | **F3** | Akışkanlık %0 → %100, yiyecek (BlendRealm 3D medyan ~86 bin) | 3d-37 kuyrukta (bal/pankek, fizik önizlemesi inandırıcı) |
 | **F4** | "Kim dışarıda kalır?" N karakter, N-1 yer (KidoPop 2,8 M) | denenmedi |
-| **F5** | Zincirleme / dolma (Breaking Point 3D ~1 M, Simulation Kaka 269 bin) | Köprü 20 saatte 962; 3d-30, 31, 32 sırada |
+| **F5** | Zincirleme / dolma (Breaking Point 3D ~1 M, Simulation Kaka 269 bin) | **3d-30 domino 10 saatte 4.813, hızlı başladı** (48 saat 31 Ara 02:47'de dolar); Köprü 34 saatte 1.125; 3d-31, 32 sırada |
 | **F6** | Yumuşak kule çöküşü, 15 sn (Bounce Theory 444 bin) | denenmedi |
 | **F7** | Uzun renk yarışı, 60–85 sn, tur tur elenme (Square Derby 109–165 bin) | denenmedi (kısa yarışlarımız bu format değil) |
 
