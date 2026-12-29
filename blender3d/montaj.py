@@ -143,6 +143,32 @@ def cam_tik(frek, sure=0.35):
     return (s + g) * np.minimum(t / 0.0007, 1.0)
 
 
+def damla_sesi(frek, sure=0.35):
+    """Suya düşen damla: hızla tizleşen kabarcık sesi."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    f = frek * (0.75 + 0.9 * (1 - np.exp(-t / 0.05)))
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * zarf(n, 0.002, 0.06)
+
+
+def su_sesi(frek, sure=0.6):
+    """Dökülen su: süzülmüş gürültü + rastgele kabarcıklar; frek küçüldükçe kütle büyür."""
+    n = int(SR * (sure + 0.35))
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(int(frek))
+    X = np.fft.rfft(rng.standard_normal(n))
+    fr = np.fft.rfftfreq(n, 1 / SR)
+    g = np.fft.irfft(X / (1 + (fr / (frek * 2.2)) ** 2) * (fr / (fr + 0.3 * frek)), n)
+    g /= np.max(np.abs(g)) + 1e-9
+    s = 0.8 * g * np.minimum(t / 0.03, 1) * np.exp(-np.maximum(t - 0.4 * sure, 0) / (0.35 * sure))
+    for _ in range(int(16 * sure) + 6):
+        b = damla_sesi(frek * rng.uniform(0.5, 1.6), 0.2)
+        i = int(rng.uniform(0, sure) * SR)
+        b = b[:n - i]
+        s[i:i + len(b)] += 0.35 * rng.uniform(0.3, 1) * b
+    return s
+
+
 def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
     d = json.load(open(darbe_yolu))
     fps, kare = d["fps"], d["kare"]
@@ -193,6 +219,10 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
                 ekle(boing(o["nota"]), o["kare"], 0.55)
             elif o["tur"] == "sikis":
                 ekle(gicirti(), o["kare"], 0.4)
+            elif o["tur"] == "damla":
+                ekle(damla_sesi(o["nota"]), o["kare"], 0.3 * o.get("guc", 1.0))
+            elif o["tur"] == "su":
+                ekle(su_sesi(o["nota"], o.get("uzunluk", 0.6)), o["kare"], 0.4 * o.get("guc", 1.0))
             elif o["tur"] == "firlat":
                 ekle(vuus(), o["kare"], 0.35)
     else:
