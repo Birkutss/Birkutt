@@ -199,7 +199,7 @@ DIK = (math.pi / 2, 0, 0)
 KENAR = 0.44                             # basamağın sağ kenarı (kap birimi)
 ON_Y = -1.0                              # basamağın ön yüzü
 KAM_YER = (3.2, -5.6, 0.75)
-KAM_HEDEF = (2.26, 0.0, -2.72)
+KAM_HEDEF = (2.26, 0.0, -2.56)
 
 
 class Sahne:
