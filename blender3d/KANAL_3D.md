@@ -912,7 +912,7 @@ Her video farklı sahne + farklı fikir olmalı. YouTube'un para kazanma kuralı
 - E4: "Yelken ne kadar büyük?" Fındık kabuğu tekne, aynı rüzgâr; yelken büyür, son boy adaya ulaşır.
 - E5: jöle ahtapot kavanoz ağzından çıkar; %0 takılır, %75 son kolu kalır, %100 çıkar.
 - E5: jöle ayı salyangoz kabuğu biçimli kaydıraktan iner; dar kıvrımda sertler sıkışır.
-- Akışkanlık: gözlü pankek kulesine dökülen bal, %0 taş gibi durur, %100 bütün katları kaplar.
+- Akışkanlık: gözlü pankek kulesine dökülen bal, %0 taş gibi durur, %100 bütün katları kaplar. ✅ 3d-37.
 - Kim dışarıda kalır: 6 ördek, 5 kişilik kayık; son ördek kürek olur.
 
 ## Format avı: 28 Ara 2026 akşam (KULLANICI KARARI, önceki deney ve önceliklerin yerine geçer)
@@ -924,7 +924,7 @@ Kullanıcı: "Patlayan formatı bulana kadar sadece nişteki diğer kanalların 
 |---|---|---|
 | **F1** | Şekil merdiveni: "kaç kenar/diş olunca olur?" (Kinetic Turnip 284 bin, Loop Forge 41 bin) | **ADAY:** Kaç Köşe 44 saatte 11.085 (28 Ara 23:13 TSİ). Doğrulama: 3d-35 (kuyrukta), 3d-36 (kuyrukta) |
 | **F2** | Yumuşaklık %0 → %100 (Bouncelegant 45–298 bin) | 3d-34: 2,4 saatte 856 (48 saat dolmadı) |
-| **F3** | Akışkanlık %0 → %100, yiyecek (BlendRealm 3D medyan ~86 bin) | 3d-37 üretimde (bal/pankek, fizik önizlemesi inandırıcı) |
+| **F3** | Akışkanlık %0 → %100, yiyecek (BlendRealm 3D medyan ~86 bin) | 3d-37 kuyrukta (bal/pankek, fizik önizlemesi inandırıcı) |
 | **F4** | "Kim dışarıda kalır?" N karakter, N-1 yer (KidoPop 2,8 M) | denenmedi |
 | **F5** | Zincirleme / dolma (Breaking Point 3D ~1 M, Simulation Kaka 269 bin) | Köprü 20 saatte 962; 3d-30, 31, 32 sırada |
 | **F6** | Yumuşak kule çöküşü, 15 sn (Bounce Theory 444 bin) | denenmedi |
