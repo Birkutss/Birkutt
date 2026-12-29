@@ -36,7 +36,7 @@ def metal(ad, boya, pas=0.5, puruz=0.45, metalik=0.0):
         L(koor.outputs["Position"], n.inputs["Vector"])
     # Kenar aşınması: yuvarlatılmış normal ile gerçek normalin farkı
     bev = node(nt, "ShaderNodeBevel", Radius=0.018)
-    bev.samples = 4
+    bev.samples = 2
     nokta = nt.nodes.new("ShaderNodeVectorMath")
     nokta.operation = "DOT_PRODUCT"
     L(bev.outputs[0], nokta.inputs[0])
@@ -70,7 +70,7 @@ def metal(ad, boya, pas=0.5, puruz=0.45, metalik=0.0):
     pasr = karis((0.045, 0.016, 0.008), (0.23, 0.075, 0.022), n2.outputs[0])
     r = karis(karis(ton, pasr, pasm.outputs[0]), (0.42, 0.41, 0.39), carp.outputs[0])
     ao = node(nt, "ShaderNodeAmbientOcclusion", Distance=0.12)
-    ao.samples = 4
+    ao.samples = 1
     kir = nt.nodes.new("ShaderNodeMapRange")
     kir.inputs[1].default_value, kir.inputs[2].default_value = 0.25, 0.8
     L(ao.outputs["AO"], kir.inputs[0])
@@ -201,14 +201,24 @@ def robot():
         for k in range(3):
             kutu(Matrix.Translation((s * (0.98 + 0.05 * k), -0.02, 2.42 - 0.13 * k)) @ Matrix.Rotation(s * (0.35 + 0.22 * k), 4, "Y"),
                  (0.52, 0.62 - 0.05 * k, 0.09), T if (k == 0 and s < 0) else B, 0.03, 0.9)
-        # El: avuç ve dizden sarkan parmaklar
-        kutu(Matrix.Translation((w[0], w[1] - 0.03, w[2] - 0.02)) @ Matrix.Rotation(-0.4, 4, "X"), (0.2, 0.2, 0.09), C, 0.02)
+        # El: dizin üstünden kavrayan, boğumlu ve plakalı parmaklar
+        av = eksen(w, (s * 0.6, -1.06, 1.38), 0.55, (0, -0.35, 1))
+        kutu(av, (0.25, 0.1, 0.2), C, 0.025, 1.08)
+        kutu(av @ Matrix.Translation((0, -0.06, 0)), (0.2, 0.05, 0.15), B, 0.018, 0.85)
+        silindir(w, av.translation, 0.07, K)
         for k in range(4):
-            x = w[0] + (k - 1.5) * 0.055
-            p = [Vector((x, w[1] - 0.11, w[2] - 0.03)), Vector((x, w[1] - 0.22, w[2] - 0.08)), Vector((x, w[1] - 0.25, w[2] - 0.2)), Vector((x, w[1] - 0.22, w[2] - 0.29))]
-            for a1, b1 in zip(p, p[1:]):
-                silindir(a1, b1, 0.024, C, 12, 0.004)
-                silindir(b1 - Vector((0.028, 0, 0)), b1 + Vector((0.028, 0, 0)), 0.026, K, 12, 0.003)
+            x = s * 0.6 + (k - 1.5) * 0.066
+            z = -0.012 * abs(k - 1.3)
+            p = [Vector((x, -1.05, 1.375)), Vector((x * 1.01, -1.135, 1.29 + z)), Vector((x * 1.01, -1.14, 1.18 + z)), Vector((x, -1.09, 1.095 + z))]
+            for i, (a1, b1) in enumerate(zip(p, p[1:])):
+                M1 = eksen(a1, b1, 0.5, (0, -1, 0.4))
+                kutu(M1, (0.05 - 0.004 * i, 0.055 - 0.005 * i, (b1 - a1).length * 0.8), C, 0.009, 0.9)
+                kutu(M1 @ Matrix.Translation((0, -0.028, 0)), (0.036, 0.014, (b1 - a1).length * 0.55), B, 0.005, 0.8)
+                silindir(a1 - Vector((0.03, 0, 0)), a1 + Vector((0.03, 0, 0)), 0.024, K, 14, 0.003)
+        p = [Vector((s * 0.46, -0.98, 1.37)), Vector((s * 0.405, -1.06, 1.29)), Vector((s * 0.42, -1.1, 1.19))]
+        for a1, b1 in zip(p, p[1:]):   # başparmak
+            kutu(eksen(a1, b1, 0.5, (-s, -0.5, 0)), (0.055, 0.055, (b1 - a1).length * 0.85), C, 0.01, 0.88)
+            silindir(a1 - Vector((0.02, 0.02, 0)), a1 + Vector((0.02, 0.02, 0)), 0.03, K, 14, 0.003)
         kablo([(s * 0.3, 0.32, 1.35), (s * 0.62, 0.42, 1.6), (s * 0.55, 0.36, 2.0), (s * 0.4, 0.2, 2.25)], 0.032, G)
         kablo([(s * 0.12, -0.42, 2.38), (s * 0.3, -0.62, 2.2), (s * 0.34, -0.5, 1.8), (s * 0.2, -0.12, 1.5)], 0.02, G)
     # Gövde
@@ -222,7 +232,7 @@ def robot():
         kutu(M @ Matrix.Translation((s * 0.29, -0.38, u * 0.86)) @ Matrix.Rotation(-0.14, 4, "X") @ Matrix.Rotation(s * 0.16, 4, "Z"), (0.5, 0.13, 0.5), B, 0.035, 0.84)
         for k in range(5):   # hava ızgarası
             kutu(M @ Matrix.Translation((s * 0.3, -0.36, u * 0.52 + 0.035 * k)), (0.3, 0.05, 0.016), C, 0.004)
-        silindir(M @ Vector((s * 0.3, 0.42, u * 0.7)), M @ Vector((s * 0.3, 0.42, u * 1.35)), 0.09, C)
+        silindir(M @ Vector((s * 0.3, 0.42, u * 0.7)), M @ Vector((s * 0.3, 0.42, u * (1.02 if s > 0 else 1.2))), 0.09, C)
     kutu(M @ Matrix.Translation((0, -0.43, u * 0.8)), (0.14, 0.1, 0.42), C, 0.02)
     # Göğüs ayrıntıları: numara, paneller, mermi izleri, kopuk kablo
     yaz = bpy.data.curves.new("no", "FONT")
@@ -243,6 +253,7 @@ def robot():
     # Baş: öne eğik, tek göz
     bas = Matrix.Translation((0, -0.42, 2.66)) @ Matrix.Rotation(0.42, 4, "X")
     silindir((0, -0.15, 2.4), bas.translation, 0.12, C)
+    onceki = set(bpy.data.objects)
     kutu(bas, (0.36, 0.44, 0.34), B, 0.05, 0.82)
     kutu(bas @ Matrix.Translation((0, -0.15, 0.13)), (0.42, 0.3, 0.09), B, 0.025, 0.9)
     kutu(bas @ Matrix.Translation((0, -0.2, -0.13)), (0.24, 0.12, 0.12), C, 0.02)
@@ -251,12 +262,24 @@ def robot():
     silindir(bas @ Vector((0.19, 0.1, 0.1)), bas @ Vector((0.24, 0.16, 0.62)), 0.008, K, 8, 0.001)
     kutu(bas @ Matrix.Translation((0, -0.225, 0.01)), (0.32, 0.05, 0.12), G, 0.015)
     silindir(bas @ Vector((0.05, -0.24, 0.01)), bas @ Vector((0.05, -0.275, 0.01)), 0.055, K)
-    silindir(bas @ Vector((0.05, -0.27, 0.01)), bas @ Vector((0.05, -0.285, 0.01)), 0.036, duz("goz", (1.0, 0.42, 0.08), isik=26))
+    goz_mat = duz("goz", (1.0, 0.42, 0.08), isik=26)
+    silindir(bas @ Vector((0.05, -0.27, 0.01)), bas @ Vector((0.05, -0.285, 0.01)), 0.036, goz_mat)
     g = bpy.data.lights.new("goz", "POINT")
     g.energy, g.color, g.shadow_soft_size = 7, (1, 0.45, 0.12), 0.04
     go = bpy.data.objects.new("goz", g)
     go.location = bas @ Vector((0.05, -0.4, -0.02))
     bpy.context.collection.objects.link(go)
+    for r1, y1 in ((0.041, -0.288), (0.026, -0.287), (0.013, -0.287)):   # mercek halkaları
+        bpy.ops.mesh.primitive_torus_add(major_radius=r1, minor_radius=0.0026, major_segments=40, minor_segments=8)
+        o = bpy.context.object
+        o.matrix_world = bas @ Matrix.Translation((0.05, y1, 0.01)) @ Matrix.Rotation(math.pi / 2, 4, "X")
+        o.data.materials.append(G)
+    for x, z in ((-0.13, 0.13), (0.13, 0.13), (-0.06, 0.13), (-0.12, -0.02), (-0.12, 0.035)):   # cıvata ve çentikler
+        q = bas @ Vector((x, -0.278 if z > 0.1 else -0.24, z))
+        silindir(q, q + (bas.to_3x3() @ Vector((0, -0.016, 0))), 0.012, K, 6, 0.002)
+    for k in range(5):
+        kutu(bas @ Matrix.Translation((-0.055 + 0.027 * k, -0.262, -0.135)), (0.011, 0.012, 0.07), G, 0.002)
+    bas_nesneler = [o for o in bpy.data.objects if o not in onceki]
     # Oturduğu mühimmat sandığı
     for x, z, a in ((-0.36, 0.23, 0.05), (0.42, 0.23, -0.06), (0.02, 0.69, 0.02)):
         S = Matrix.Translation((x, 0.42, z)) @ Matrix.Rotation(a, 4, "Z")
@@ -266,15 +289,41 @@ def robot():
     # Yere dayalı makineli tüfek
     n0, n1 = Vector((-1.52, -0.62, 0.05)), Vector((-1.02, 0.05, 2.0))
     T1 = eksen(n0, n1, 0.0, (-0.6, -1, 0))
-    kutu(T1 @ Matrix.Translation((0, 0, 0.62)), (0.17, 0.26, 0.75), C, 0.02)
-    kutu(T1 @ Matrix.Translation((0, 0.02, 0.13)), (0.1, 0.22, 0.34), B, 0.02, 0.8)
-    kutu(T1 @ Matrix.Translation((0, -0.24, 0.72)), (0.13, 0.28, 0.2), B, 0.02, 0.9)
-    for k in range(6):
-        a = k * math.pi / 3
-        q = Vector((0.045 * math.cos(a), 0.045 * math.sin(a), 0))
-        silindir(T1 @ (q + Vector((0, 0, 0.95))), T1 @ (q + Vector((0, 0, 2.05))), 0.02, C, 12, 0.003)
-    for z in (1.15, 1.6, 2.0):
-        silindir(T1 @ Vector((0, 0, z)), T1 @ Vector((0, 0, z + 0.05)), 0.085, K, 24, 0.006)
+    def tk(x, y, z, olcu, mat, pah=0.012, daral=1.0, egim=0.0):
+        return kutu(T1 @ Matrix.Translation((x, y, z)) @ Matrix.Rotation(egim, 4, "X"), olcu, mat, pah, daral)
+
+    def ts(a1, b1, r, mat, kose=24, pah=0.004, r2=None):
+        return silindir(T1 @ Vector(a1), T1 @ Vector(b1), r, mat, kose, pah, r2)
+    tk(0, 0, 0.66, (0.13, 0.2, 0.66), C)                         # gövde
+    tk(0, 0.115, 0.7, (0.1, 0.05, 0.5), B, 0.015, 0.92)          # üst kapak
+    tk(0, 0.0, 0.17, (0.07, 0.19, 0.3), B, 0.02, 0.72)           # dipçik
+    tk(0, 0.0, 0.012, (0.085, 0.24, 0.03), G, 0.01)
+    ts((0, 0.03, 0.2), (0, 0.03, 0.36), 0.035, C)
+    tk(0, -0.16, 0.4, (0.055, 0.17, 0.08), G, 0.015, 1, 0.35)    # kabza
+    tk(0, -0.125, 0.53, (0.02, 0.012, 0.16), C, 0.004)           # tetik korkuluğu
+    ts((-0.11, -0.25, 0.74), (0.11, -0.25, 0.74), 0.165, B, 40, 0.012)   # tambur şarjör
+    for x in (-0.115, 0.115):
+        ts((x, -0.25, 0.74), (x * 1.08, -0.25, 0.74), 0.11, C, 40)
+        ts((x, -0.25, 0.74), (x * 1.2, -0.25, 0.74), 0.03, K, 12)
+        for k in range(6):
+            c = k * math.pi / 3
+            ts((x, -0.25 + 0.135 * math.cos(c), 0.74 + 0.135 * math.sin(c)), (x * 1.1, -0.25 + 0.135 * math.cos(c), 0.74 + 0.135 * math.sin(c)), 0.011, K, 6, 0.002)
+    ts((0, 0, 0.95), (0, 0, 2.16), 0.03, C)                      # namlu ve delikli kılıf
+    for k in range(8):
+        ts((0, 0, 1.0 + 0.095 * k), (0, 0, 1.055 + 0.095 * k), 0.066, C, 28, 0.006)
+    for k in range(4):
+        c = k * math.pi / 2 + 0.78
+        ts((0.055 * math.cos(c), 0.055 * math.sin(c), 0.98), (0.055 * math.cos(c), 0.055 * math.sin(c), 1.74), 0.012, K, 10)
+    ts((0, 0, 2.08), (0, 0, 2.27), 0.05, K, 24, 0.006, 0.043)
+    for k in range(3):
+        ts((-0.056, 0, 2.12 + 0.05 * k), (0.056, 0, 2.12 + 0.05 * k), 0.012, G, 10, 0.001)
+    ts((0, 0.1, 0.98), (0, 0.1, 1.6), 0.017, C, 14)              # gaz borusu, taşıma kolu, çatal ayak
+    ts((0.0, 0.2, 0.98), (0.0, 0.2, 1.2), 0.022, G, 16)
+    for z in (0.98, 1.2):
+        ts((0, 0.05, z), (0, 0.2, z), 0.01, K, 10)
+    for x in (-1, 1):
+        ts((x * 0.05, -0.07, 1.72), (x * 0.085, -0.12, 1.12), 0.013, K, 10)
+    return bas_nesneler, goz_mat, g
 
 
 def kovanlar():
@@ -308,7 +357,7 @@ def kovanlar():
         bpy.context.collection.objects.link(o)
 
 
-def mekan():
+def mekan(cizim=True):
     D = metal("kapi", (0.075, 0.09, 0.095), 0.4, 0.5)
     C = metal("kapic", (0.04, 0.042, 0.045), 0.5, 0.45, 0.6)
     y = 3.6
@@ -332,6 +381,8 @@ def mekan():
         if abs(x) < 1.5 and yy > -2.6:
             continue
         kutu(Matrix.Translation((x, yy, b * 0.3)) @ Matrix.Rotation(R.uniform(0, 6), 4, (R.random(), R.random(), 1)), (b * 1.5, b, b * 0.7), D, 0.02)
+    if not cizim:
+        return
     # Çocuğun tebeşir çizimi: robot, el ele çocuk, güneş
     T = duz("tebesir", (0.85, 0.82, 0.74), 0.95)
     ox, oz, e = 2.72, 1.0, 0.92
@@ -366,6 +417,7 @@ def isik(tur, yer, hedef, guc, renk, boy=0.3, aci=None):
     o.location = yer
     o.rotation_euler = (Vector(hedef) - Vector(yer)).to_track_quat("-Z", "Y").to_euler()
     bpy.context.collection.objects.link(o)
+    return l
 
 
 def main():
