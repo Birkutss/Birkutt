@@ -141,3 +141,24 @@ Not: numba yeni kapsayıcıda kurulu olmayabilir (`pip install numba`).
 1. Basamaklarda nesnenin şekli veya özelliği değişsin (köşe, diş, eğrilik, yelken boyu); yalnızca daha çok bilye/top ekleyen sahne son tercih.
    Dayanak zayıf (24 videoluk arama + kendi tek örneğimiz Kaç Köşe); E4'ün 4 videosu olgunlaşınca yeniden bakılır.
 2. Deney durumu: D9 ret, E2 ölçülemedi (kapalı), T2 etki yok. Yeni hipnotik üretilmez; §10'daki haftalık karışım yerine KANAL_3D.md'deki en son "Format önceliği" geçerlidir.
+
+## 14. Işık ve sade ekran (30 Ara 2026, 30 videomuz + 12 rakip videonun kareleri ölçüldü)
+
+Orta bölge (yüksekliğin %18-80'i) ortalama parlaklığı, 0-1:
+
+| | Medyan parlaklık | 10 bini geçen |
+|---|---|---|
+| Rakiplerin patlayanları (0,15-2,9 M) | 0,53 | |
+| Bizim aydınlık videolar (≥ 0,45) | | 5/8, medyan izlenme ~19 bin |
+| Bizim koyu videolar (< 0,45) | | 1/22, medyan izlenme ~1,4 bin |
+
+Kesin kanıt değil: aydınlık videoların çoğu ilk haftada çıktı, format ve dönem de değişti (tırtıl aydınlık ama 1,1 bin; Kaç Köşe koyu ama 11,4 bin). Yine de rakiplerle aynı yönü gösteren en ucuz düzeltme.
+
+1. **Parlaklık ≥ 0,45, hedef 0,52.** `montaj.py` bunu otomatik yapar (`isik.py`, `--isik`). Sahne yine de aydınlık kurulur: en fazla 1,6 gama kurtarır, simsiyah zemin kurtulmaz. Yeni sahnede koyu lacivert/siyah zemin YOK; açık, düz, az desenli zemin.
+2. **Beyaz gerçekten beyaz görünür** (AgX Punchy beyazı 0,75-0,80'de grileştirir; montaj beyaz noktasını açar).
+3. **Ekran yazısı en fazla 1 kısa satır**, hareketli nesnenin üstüne binmez. İlk hitlerin üçünde (40,8 / 34,1 / 26,8 bin) hiç yazı yoktu, rakiplerin çoğunda da soru yazısı yok; yalnız sayaç/ölçü var. **Deney T3:** 3d-40'tan itibaren iki videodan biri soru yazısız (sayaç veya ölçü kalabilir), `deney` alanına T3 yazılır.
+4. **Arka plan sade:** kahraman nesne tek bakışta seçilir; petek/kapitone/desenli duvar kullanılmaz.
+5. **Yükleme öncesi zorunlu:** `python3 blender3d/goruntu_kontrol.py videolar/x.mp4` GEÇTİ vermeli (bir kez `bash blender3d/araclar_kur.sh`: Netflix VMAF'ın bantlaşma ölçümü). UYARI satırı gözle bakılıp gerekçelenir (3d-39'daki kararma kameranın göze dalışı, bilinçli).
+
+**GitHub taraması (30 Ara):** kuruldu ve kullanılıyor: Netflix/vmaf (CAMBI bantlaşma). Bakıldı, gerekmedi: EatTheFuture/camera_shakify (el kamerası sarsıntısı kusursuz döngüyü bozar), PySceneDetect (videolarımız tek plan), pyloudnorm / pedalboard / librosa (ffmpeg aynı işi yapıyor). Hazır "Shorts üretici" depoları (ShortGPT, autoshorts vb.) kullanılmaz: şablon içerik para kazanma kuralına takılır.
+

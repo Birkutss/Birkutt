@@ -966,7 +966,7 @@ Kanal 178.120 izlenme, 51 abone. Domino 18,8 saatte 33.860: tüm zamanların 3. 
 - **Ortalama izlenme yüzdesi dağıtımı tek başına açıklamıyor:** Bardaklar %221 ile 1,5 bin, Kaç Köşe %115 ile 11 bin. Formatlar yalnız bu sayıyla seçilmez.
 - Domino'nun izlenme eğrisi 31 Ara–1 Oca'da gelir; gelince buraya yazılır.
 
-### Format önceliği (29 Ara 21:40 TSİ, EN GÜNCEL)
+### Format önceliği (29 Ara 21:40 TSİ, EN GÜNCEL; görüntü için KALITE §14 ZORUNLU)
 1. **F5a, sıradaki 2 üretim (3d-38, 3d-39):** küçücük bir şey adım adım büyüyen bir zincir başlatır, sonda dev olur. Ortak yapı: ilk 0,5 sn'de hareket; her halka öncekinden belirgin büyük (~1,5 kat); kamera uzaklaşır, tanıdık nesneler ölçek verir; dev an son ~%5'te, sonra kusursuz döngü; 14–16 sn. **Yeni bir domino dizisi yapılmaz**, sahne ve mekanizma farklı olur (şablon içerik kuralı).
    - 3d-38: "Bir damla havuzu doldurur mu?" Damla yüksüğü devirir, yüksük fincanı, fincan kovayı, kova fıçıyı... sonda dev kazan dökülür. Akışkan inandırıcı olmazsa su yerine renkli boncuk. ✅ 3d-38: 14 kap, ×1,6, su gerçek benzetim.
    - 3d-39: "Bezelye kadar bilye gülleyi oynatır mı?" Her bilye kendinden 1,5 kat büyüğünü yuvasından iter, sonda dev bilye oyuncak kaleyi yıkar. ✅ 3d-39: bilye yerine 12 meyve/sebze, bezelyeden 1,4 tonluk kabağa.
@@ -1008,3 +1008,11 @@ Series: 🏁 Which one wins? · 🎵 Name the song · 🎯 Will it fit? · 🌀 
 New loops every day. Pick your answer in the comments, then subscribe and drop in. 🎯
 ```
 Eski anahtar kelimeler: "oddly satisfying" satisfying "3d animation" blender "marble race" "which one wins" "name the song" "guess the song" "perfect loop" "satisfying loops" relaxing physics shorts
+
+## Kanal incelemesi: 30 Ara 2026 14:00 TSİ
+- 207.572 izlenme, 50 abone. Domino 34.025'te durdu. F1 doğrulamaları zayıf: civciv 21 saatte 1.059, tırtıl 11 saatte 1.133 (48 saat dolmadı).
+- **Küçükten deve domino nişte şu an çok sıcak** (15 Kas sonrası arama, 24 video): Thoresq 636 bin + 299 bin, SimOrbit 3D 576 bin, Jan3dCav 147 bin; en düşüğü 12,8 bin. Bizimki 34 bin ile ortalarda. Rakiplerin ortak yanı: gerçek tanıdık nesne, açık sade zemin, yazısız ekran, 11-23 sn, küçük nesneler kameraya yakın başlar.
+- Marka uyarısı: rakipler iPhone/Apple logosu kullanıyor; biz kullanmayız. Tanıdık ama markasız nesne: kitap, kapı, buzdolabı, kurabiye, bavul.
+- **Yeni F5a fikirleri (3d-38/39'dan sonra):** kitaplar (cep sözlüğü -> bina boyu ansiklopedi); kurabiye -> değirmen taşı; bavul -> konteyner. Mekanizma ve kamera her videoda değişir.
+- 3d-37 ve 3d-31 aydınlatıldı (0,43 -> 0,52; 0,33 -> 0,50).
+

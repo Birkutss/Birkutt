@@ -12,9 +12,13 @@ import argparse
 import json
 import os
 import subprocess
+import sys
 import wave
 
 import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import isik  # noqa: E402
 
 SR = 48000
 # PIXELDROP_FONT ile değiştirilebilir (Windows: göreli yol ver, ör. cikti/font/InterDisplay-Bold.otf;
@@ -301,6 +305,8 @@ def main():
     p.add_argument("--yazi", help="videonun üstünde sürekli duran soru yazısı (döngü kesintisiz kalır)")
     p.add_argument("--yazi-y", type=float, default=0.13,
                    help="yazının dikey konumu (kadraj yüksekliğinin oranı); hareketi kapatmayacak boş alana koy")
+    p.add_argument("--isik", type=float, default=isik.HEDEF,
+                   help="orta bölgenin hedef parlaklığı (KALITE §14); 0 = düzeltme yok")
     p.add_argument("--imza-yok", action="store_true", help="@pixeldrop.3d kanal imzasını koyma")
     a = p.parse_args()
 
@@ -315,6 +321,12 @@ def main():
             f.write(f"file '{yol}'\nduration {1 / fps}\n")
     os.makedirs(os.path.dirname(a.video) or ".", exist_ok=True)
     vf = f"fps={fps},scale=1080:1920:flags=lanczos,unsharp=5:5:0.6"
+    if a.isik:
+        ornek = isik.kareler(["-f", "concat", "-safe", "0", "-i", liste])
+        g, wp, doy = isik.coz(ornek, a.isik)
+        s = isik.suzgec(g, wp, doy)
+        vf += "," + s if s else ""
+        print(f"ışık: {(ornek @ isik.LUMA).mean():.3f} -> {(isik.uygula(ornek, g, wp) @ isik.LUMA).mean():.3f} (gama {g:.2f})")
     if a.yazi:
         yazi_dosya = os.path.join(a.klasor, "yazi.txt").replace("\\", "/")
         with open(yazi_dosya, "w", newline="\n") as f:  # Windows CRLF yazmasın: drawtext \r'yi satır sayar
@@ -333,7 +345,9 @@ def main():
         "-stream_loop", str(a.tur - 1), "-i", wav,
         "-vf", vf,
         "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
+        # AAC sıkıştırması tepeyi yükseltir: sınırlayıcı payı bırakır (tepe ≤ -1 dBFS)
+        "-af", "alimiter=limit=0.66:level=0:attack=2:release=40,volume=0.2dB",
+        "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
         a.video,
     ]
     subprocess.run(cmd, check=True)
