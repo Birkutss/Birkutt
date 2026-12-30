@@ -1240,6 +1240,45 @@
    }
   },
   {
+   "dosya": "videolar/3d-38-damla-havuz.mp4",
+   "format": "karsilastirma",
+   "baslik": "Can one drop fill a pool? 💧🦆 #satisfying #shorts",
+   "aciklama": "One drop tips a thimble. The thimble tips a cup. The cup tips something bigger... 👀 14 containers, each 1.6x bigger than the last.\n\nThe water is a real fluid simulation. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #water #chainreaction #3danimation #blender #oddlysatisfying #shorts",
+   "etiketler": [
+    "chain reaction",
+    "water",
+    "fluid simulation",
+    "small to big",
+    "one drop",
+    "pool",
+    "satisfying",
+    "3d animation",
+    "blender",
+    "shorts"
+   ],
+   "kanal_yorumu": "One more container after the pool: what should it fill? 🌊",
+   "durum": "bekliyor",
+   "deney": "F5a (küçükten deve zincirleme, doğrulama 1)",
+   "lokalizasyon": {
+    "id": {
+     "title": "Bisakah satu tetes mengisi kolam? 💧🦆 #satisfying #shorts",
+     "description": "Satu tetes menjatuhkan bidal, bidal menjatuhkan cangkir, lalu makin besar... 👀 14 wadah, masing-masing 1,6x lebih besar.\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "Uma gota consegue encher a piscina? 💧🦆 #satisfying #shorts",
+     "description": "Uma gota derruba um dedal, o dedal derruba uma xícara, e vai crescendo... 👀 14 recipientes, cada um 1,6x maior.\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Puede una gota llenar la piscina? 💧🦆 #satisfying #shorts",
+     "description": "Una gota vuelca un dedal, el dedal vuelca una taza, y cada vez más grande... 👀 14 recipientes, cada uno 1,6x mayor.\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Một giọt nước có làm đầy hồ bơi? 💧🦆 #satisfying #shorts",
+     "description": "Một giọt làm đổ chiếc đê, chiếc đê làm đổ chiếc cốc, rồi cứ thế to dần... 👀 14 vật chứa, mỗi cái lớn hơn 1,6 lần.\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
+  },
+  {
    "dosya": "videolar/3d-37-bal-pankek.mp4",
    "format": "tirmanan_karsilastirma",
    "baslik": "How runny does honey need to be? 🍯🥞 #satisfying #shorts",
