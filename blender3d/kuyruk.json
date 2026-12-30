@@ -1218,8 +1218,8 @@
     "shorts"
    ],
    "kanal_yorumu": "What number did you guess? 👀 Can you catch the exact last candy?",
-   "durum": "bekliyor",
-   "deney": "F5 dolma · tempo kesimi (16,4 -> 12,6 sn: ilk 4 sn ve son dolma 2x)",
+   "durum": "zamanlandi",
+   "deney": "F5 dolma · tempo kesimi (16,4 -> 12,6 sn: ilk 4 sn ve son dolma 2x) · E1: 20:47",
    "lokalizasyon": {
     "id": {
      "title": "Berapa permen untuk mengisi hati ini? 💖 #satisfying #shorts",
@@ -1237,7 +1237,9 @@
      "title": "Bao nhiêu viên kẹo thì đầy trái tim? 💖 #satisfying #shorts",
      "description": "Đỏ, cam, vàng, xanh... Trái tim đầy dần từng viên kẹo. Hãy đoán con số trước khi viên cuối rơi xuống. 👀\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "Agd6HlptrTw",
+   "slot": "2026-12-30T17:47:00Z"
   },
   {
    "dosya": "videolar/3d-38-damla-havuz.mp4",
@@ -1257,7 +1259,7 @@
     "shorts"
    ],
    "kanal_yorumu": "One more container after the pool: what should it fill? 🌊",
-   "durum": "bekliyor",
+   "durum": "zamanlandi",
    "deney": "F5a (küçükten deve zincirleme, doğrulama 1)",
    "lokalizasyon": {
     "id": {
@@ -1276,7 +1278,9 @@
      "title": "Một giọt nước có làm đầy hồ bơi? 💧🦆 #satisfying #shorts",
      "description": "Một giọt làm đổ chiếc đê, chiếc đê làm đổ chiếc cốc, rồi cứ thế to dần... 👀 14 vật chứa, mỗi cái lớn hơn 1,6 lần.\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
-   }
+   },
+   "video_id": "nfVypdFIxns",
+   "slot": "2026-12-30T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-37-bal-pankek.mp4",
