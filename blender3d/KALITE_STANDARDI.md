@@ -170,3 +170,12 @@ Kesin kanıt değil: aydınlık videoların çoğu ilk haftada çıktı, format 
 - **Yorum:** döngüyü ya da rengi soran tek kısa cümle. **Yerel dil:** id, pt, es, vi başlık + açıklama. Kategori 1, çocuklara özel değil.
 
 **Not (30 Ara, denendi):** `defaultAudioLanguage: "zxx"` içeren snippet güncellemesi 400 `invalidVideoMetadata` döndü. Aynı metinler `part=localizations` ile tek başına 200 aldı. zxx'i API ile göndermeyin; yerelleştirmeyi yalnız `part=localizations` ile yazın.
+
+## 16. Tam render'dan ÖNCE dikiş denetimi (31 Ara, zorunlu)
+
+3d-41'in ilk render'ı (360 kare, ~4 saat) boşa gitti: koddaki döngü `assert`i konum ve ölçeğe baktı, dönmeye bakmadı;
+çiçekler başa dönünce 30° atladı. Bundan sonra her döngülü sahnede tam render'dan önce:
+
+1. `--onizleme --kareler 1,2,KARE+1` ile üç küçük kare al.
+2. (KARE+1) ile 1 arasındaki ortalama piksel farkı, 1 ile 2 arasındaki farkın %20'sinden KÜÇÜK olmalı. Değilse render başlatma.
+3. Koddaki döngü `assert`i konum, ölçek, DÖNME ve RENGİ birlikte karşılaştırmalı.

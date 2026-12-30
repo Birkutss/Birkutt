@@ -5,8 +5,8 @@
 Döngü: 3 renk, renk başına SURE/3. Katman n'in büyümesi b(t*3/SURE - gecikme(hücre) - n); t = SURE'de katmanlar tam 3
 kayar ve sahne 3*DZ yükselir, kamera da onunla yükselir: ilk kare = son kare.
 
-    PIXELDROP_CPU=1 python3 blender3d/cicek_katman.py --cikti cikti/cicek --carpan 0.75 --ornek 20
-    python3 blender3d/montaj.py cikti/cicek --video videolar/3d-41-cicek-katman.mp4 --imza-yok
+    PIXELDROP_CPU=1 python3 blender3d/cicek_katman.py --cikti cikti/cicek2 --carpan 0.75 --ornek 20
+    python3 blender3d/montaj.py cikti/cicek2 --video videolar/3d-41-cicek-katman.mp4 --imza-yok
 """
 import argparse
 import json
@@ -88,7 +88,7 @@ def durum(x, y, n, t):
     q = max(0.0, min(1.0, (s - 0.24) / 0.76))
     tepe = (n - 1) * DZ + RZ - 0.10          # göbek eski çiçeğin tepesine oturur
     z = tepe + (n * DZ - tepe) * q
-    return z - t * KAT / SURE * DZ, s, math.radians(60) * (1 - q) + math.radians(30) * (n % 2)
+    return z - t * KAT / SURE * DZ, s, math.radians(60) * (1 - q) + math.radians(60 / KAT) * n   # KAT katmanda 60 derece = 6 yapraklı çiçekte aynı görüntü
 
 
 def sahne_kur(carpan, ornek):
@@ -173,6 +173,8 @@ def main():
     for x, y in HUCRE[::37]:                       # döngü: t = SURE, KAT katman ötesi t = 0 ile aynı
         u, v = durum(x, y, 0, 0.0), durum(x, y, KAT, SURE)
         assert abs(u[0] - v[0]) < 1e-9 and abs(u[1] - v[1]) < 1e-9
+        fark = math.degrees(v[2] - u[2]) % 60
+        assert min(fark, 60 - fark) < 1e-6
     os.makedirs(a.cikti, exist_ok=True)
     with open(os.path.join(a.cikti, "darbeler.json"), "w") as f:
         json.dump({"fps": FPS, "kare": KARE, "olaylar": olaylar()}, f)
