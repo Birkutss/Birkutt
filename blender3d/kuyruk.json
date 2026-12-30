@@ -1466,8 +1466,8 @@
     "loop video"
    ],
    "kanal_yorumu": "Where does the loop restart? 👀⌨️",
-   "durum": "zamanlandi",
-   "deney": "F8 sek-sek-TIK · T3 (yazısız)",
+   "durum": "yayinda",
+   "deney": "F8 sek-sek-TIK · T3 (yazısız) · E1: 20:47",
    "lokalizasyon": {
     "id": {
      "title": "80 tombol mini, satu KLIK terakhir ⌨️🔊",
@@ -1487,7 +1487,8 @@
     }
    },
    "video_id": "W9hM28HZgtY",
-   "slot": "2026-12-30T17:47:00Z"
+   "slot": "2026-12-30T17:47:00Z",
+   "tarih": "2026-12-30T17:47:08Z"
   },
   {
    "dosya": "videolar/3d-42-kitap-sarmal.mp4",

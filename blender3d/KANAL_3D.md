@@ -512,6 +512,7 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-29 02:47 TSİ | Can a 5 mm domino take down a giant? 💥 | https://www.youtube.com/shorts/eM7cTQM7fnM | Herkese açık (zamanlama, F5) |
 | 2026-12-29 16:47 TSİ | How many corners until the chick stays on? 🐥 | https://www.youtube.com/shorts/imUWxZpEQSI | Herkese açık (zamanlama, E1 16:47, F1) |
 | 2026-12-30 02:47 TSİ | How many legs to climb the cheese? 🐛🧀 | https://www.youtube.com/shorts/xZIo8fAhz94 | Herkese açık (zamanlama, F1) |
+| 2026-12-30 20:47 TSİ | 80 tiny keys, one last CLICK ⌨️🔊 | https://www.youtube.com/shorts/W9hM28HZgtY | Herkese açık (zamanlama, E1 20:47, F8) |
 
 ### Ölçümler
 
