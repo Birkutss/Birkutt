@@ -513,6 +513,7 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-29 16:47 TSİ | How many corners until the chick stays on? 🐥 | https://www.youtube.com/shorts/imUWxZpEQSI | Herkese açık (zamanlama, E1 16:47, F1) |
 | 2026-12-30 02:47 TSİ | How many legs to climb the cheese? 🐛🧀 | https://www.youtube.com/shorts/xZIo8fAhz94 | Herkese açık (zamanlama, F1) |
 | 2026-12-30 20:47 TSİ | 80 tiny keys, one last CLICK ⌨️🔊 | https://www.youtube.com/shorts/W9hM28HZgtY | Herkese açık (zamanlama, E1 20:47, F8) |
+| 2026-12-31 02:47 TSİ | This book spiral never stops falling 📚🌀 | https://www.youtube.com/shorts/x3H_f9PBE3Q | Herkese açık (zamanlama, F10) |
 
 ### Ölçümler
 

@@ -1517,7 +1517,7 @@
     "loop video"
    ],
    "kanal_yorumu": "How many loops did you watch? 📚🌀",
-   "durum": "zamanlandi",
+   "durum": "yayinda",
    "deney": "F10 sonsuz sarmal · T3 (yazısız)",
    "lokalizasyon": {
     "id": {
@@ -1538,7 +1538,8 @@
     }
    },
    "video_id": "x3H_f9PBE3Q",
-   "slot": "2026-12-30T23:47:00Z"
+   "slot": "2026-12-30T23:47:00Z",
+   "tarih": "2026-12-30T23:47:29Z"
   },
   {
    "dosya": "videolar/3d-41-cicek-katman.mp4",
