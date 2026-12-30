@@ -1049,9 +1049,10 @@ Eski anahtar kelimeler: "oddly satisfying" satisfying "3d animation" blender "ma
 **Üretilecek ve yayınlanacak TEK format ailesi** (hepsinin nişte ≥1 M örnekleri var):
 | Kod | kuyruk "format" | Nişteki kanıt | Bizde yapılan | Sıradaki nesneler (sırayla) |
 |---|---|---|---|---|
-| F8 sek-sek-TIK + sonsuz dalış, 9 sn | `sek_tik` | SimOrbit 55,3 M; Glass Drop 6,3 M; 4 kanalda daha ≥1 M | 3d-40 klavye | yumurta kolisi, kurabiye kalıbı, çikolata kutusu |
+| F8 sek-sek-TIK + sonsuz dalış, 9 sn | `sek_tik` | SimOrbit 55,3 M; Glass Drop 6,3 M; 4 kanalda daha ≥1 M | 3d-40 klavye; ✅ 3d-43 yumurta kolisi (`yumurta_koli.py`, kuyrukta) | kurabiye kalıbı, çikolata kutusu |
 | F10 sonsuz büyüyen domino sarmalı, 6-9 sn | `sonsuz_sarmal` | SimOrbit 29,5 M; Xreder 13,8 M ve 10,6 M | 3d-42 kitap | tost dilimi, kapı, çikolata tablet |
 | F9 sonsuz katman, 12 sn | `sonsuz_katman` | Snugloop 1,1-1,8 M (4 video) | 3d-41 çiçek | mantar, şemsiye, makaron |
+- **Kazanan kontrolü (30 Ara 23:12 TSİ):** yeni formatlardan yayında yalnız 3d-40 klavye var (2,4 saatlik, sayaç henüz 1; değerlendirme 1 Oca 20:47). 3d-42 kitap 31 Ara 02:47'de. Eskiler: domino 34.000 (44 sa), civciv 1.073 (30 sa), tırtıl 1.288 (20 sa).
 - Sıra: F8 → F10 → F9 → F8 ... Her gece bu sıradaki 2 video. Numaralar 3d-40, 41, 42 DOLU; yeni üretim 3d-43'ten başlar. Şablon kod: `klavye_tik.py`, `kitap_sarmal.py`, `cicek_katman.py` (nesne, kamera ve hareket değişir; yalnız renk değiştirmek YASAK).
 - **DURDU, üretilmez ve kuyruğa konmaz:** kaç köşe/kaç tane, %0-100 (yumuşaklık, akışkanlık), sığacak mı, hangisi kazanır, şarkıyı bil, dolma, F5a zinciri, sorulu eski hipnotikler. Bitmiş olanlar "yedek"; stok bitse de yayınlanmaz.
 - "hipnotik en fazla 4 videoda 1" kuralı ESKİ sorulu hipnotik videolar içindi; bu üç yeni format etiketi ona girmez. "hipnotik" etiketi artık kullanılmaz.
