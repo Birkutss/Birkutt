@@ -1032,7 +1032,7 @@ Eski anahtar kelimeler: "oddly satisfying" satisfying "3d animation" blender "ma
 
 **Bizde eksik olan:** sonsuz iç içe döngü + 7-12 sn + yazısız + açık zemin + tanıdık nesne + her temasta eşzamanlı ses. Soru yazılı "hangisi/kaç" kurgusu bu dalgada yok.
 
-### Format önceliği (30 Ara 15:00 TSİ, EN GÜNCEL; öncekilerin yerine geçer, görüntü için KALITE §14 ZORUNLU)
+### Format önceliği (30 Ara 15:00 TSİ; yerini aşağıdaki 15:30 bölümü aldı)
 1. **F8 sek-sek-TIK, sonsuz dalış (7-10 sn):** ✅ 3d-40 klavye tuşları (`klavye_tik.py`). Sıradaki farklı nesneler: kurabiye kalıbına oturan kurabiyeler; bavula oturan eşyalar; yumurta kolisine yumurtalar. Stoklu oyuncak tuğla YAPILMAZ (herkes onu yapıyor).
 2. **F9 sonsuz katman (12 sn):** ✅ 3d-41 çiçekler (`cicek_katman.py`). Sıradaki: mantarlar, şemsiyeler, makaron/krema. Yalnız renk değiştirip yayınlamak yasak (şablon içerik kuralı): nesne, büyüme biçimi ve kamera değişir.
 3. **F10 sonsuz sarmal (6-9 sn):** kendine benzer domino sarmalı, tanıdık markasız nesneyle (kitap, dilim ekmek, kapı). Dev son parça yeni küçük sarmalı başlatır.
@@ -1042,4 +1042,20 @@ Eski anahtar kelimeler: "oddly satisfying" satisfying "3d animation" blender "ma
 - Ölçüt: F8 veya F9'da bir video 48 saatte ≥10.000 → aday; sonraki ikiden biri ≥5.000 → tuttu, üretim o formata döner. İkisi de <2.000 → elenir.
 - **Her pazartesi** `python3 blender3d/nis_tara.py --gun 7`: "kat" ≥5 ve ≥2 kanalda görülen yeni format tabloya eklenir. Dalga ~10 gün sürüyor, geç kalan format atlanır.
 - **Yayın sırası:** 30 Ara 20:47 klavye · 31 Ara 02:47 damla · 31 Ara 20:47 çiçek · 1 Oca 02:47 bezelye · 1 Oca 20:47 şeker kalp.
+
+### Format önceliği (30 Ara 15:30 TSİ, EN GÜNCEL; kullanıcı talimatı, öncekilerin YERİNE geçer)
+**Kullanıcı:** "Eski izlenmeyen konseptlerin üretimini durdur, sadece nişte tutan, milyonlar görüntülenmiş içerikleri üret ve paylaş."
+**Üretilecek ve yayınlanacak TEK format ailesi** (hepsinin nişte ≥1 M örnekleri var):
+| Kod | kuyruk "format" | Nişteki kanıt | Bizde yapılan | Sıradaki nesneler (sırayla) |
+|---|---|---|---|---|
+| F8 sek-sek-TIK + sonsuz dalış, 9 sn | `sek_tik` | SimOrbit 55,3 M; Glass Drop 6,3 M; 4 kanalda daha ≥1 M | 3d-40 klavye | yumurta kolisi, kurabiye kalıbı, çikolata kutusu |
+| F10 sonsuz büyüyen domino sarmalı, 6-9 sn | `sonsuz_sarmal` | SimOrbit 29,5 M; Xreder 13,8 M ve 10,6 M | 3d-42 kitap | tost dilimi, kapı, çikolata tablet |
+| F9 sonsuz katman, 12 sn | `sonsuz_katman` | Snugloop 1,1-1,8 M (4 video) | 3d-41 çiçek | mantar, şemsiye, makaron |
+- Sıra: F8 → F10 → F9 → F8 ... Her gece bu sıradaki 2 video. Numaralar 3d-40, 41, 42 DOLU; yeni üretim 3d-43'ten başlar. Şablon kod: `klavye_tik.py`, `kitap_sarmal.py`, `cicek_katman.py` (nesne, kamera ve hareket değişir; yalnız renk değiştirmek YASAK).
+- **DURDU, üretilmez ve kuyruğa konmaz:** kaç köşe/kaç tane, %0-100 (yumuşaklık, akışkanlık), sığacak mı, hangisi kazanır, şarkıyı bil, dolma, F5a zinciri, sorulu eski hipnotikler. Bitmiş olanlar "yedek"; stok bitse de yayınlanmaz.
+- "hipnotik en fazla 4 videoda 1" kuralı ESKİ sorulu hipnotik videolar içindi; bu üç yeni format etiketi ona girmez. "hipnotik" etiketi artık kullanılmaz.
+- Ortak zorunluluklar 15:00 bölümündeki gibi: yazı YOK, `--imza-yok`, ilk karede hareket, kodda döngü assert'i, parlaklık ≥0,50, her temasa eşzamanlı ses. Paketleme: KALITE §15.
+- Eleme: bir formatın 2 videosu da 48 saatte <2.000 → o format durur, `nis_tara.py` ile ≥1 M alan yeni bir formatla değiştirilir. Tutan: 48 saatte ≥10.000 → üretimin yarısı o format.
+- Kuyrukta "hazirlaniyor" = render sürüyor; dosya push edilince "bekliyor" ya da "zamanlandi" olur.
+- Kanal açıklaması ve anahtar kelimeleri 30 Ara'da "sonsuz 3D döngü" kimliğine çevrildi.
 
