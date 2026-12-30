@@ -169,3 +169,4 @@ Kesin kanıt değil: aydınlık videoların çoğu ilk haftada çıktı, format 
 - **Etiketler (toplam ≤480 karakter):** 4-5 sahneye özel + ortak 14 (kuyruktaki 3d-40 kaydından kopyala). YouTube otomatik tamamlamada aranan ifadeler: satisfying 3d loops, oddly satisfying 3d animation, satisfying loop, satisfying domino spiral, keyboard satisfying sound. Marka adı ve videoda olmayan şey etiketlenmez.
 - **Yorum:** döngüyü ya da rengi soran tek kısa cümle. **Yerel dil:** id, pt, es, vi başlık + açıklama. Kategori 1, çocuklara özel değil.
 
+**Not (30 Ara, denendi):** `defaultAudioLanguage: "zxx"` içeren snippet güncellemesi 400 `invalidVideoMetadata` döndü. Aynı metinler `part=localizations` ile tek başına 200 aldı. zxx'i API ile göndermeyin; yerelleştirmeyi yalnız `part=localizations` ile yazın.
