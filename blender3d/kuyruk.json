@@ -1261,7 +1261,7 @@
     "shorts"
    ],
    "kanal_yorumu": "One more container after the pool: what should it fill? 🌊",
-   "durum": "zamanlandi",
+   "durum": "yedek",
    "deney": "F5a (küçükten deve zincirleme, doğrulama 1)",
    "lokalizasyon": {
     "id": {
@@ -1281,8 +1281,7 @@
      "description": "Một giọt làm đổ chiếc đê, chiếc đê làm đổ chiếc cốc, rồi cứ thế to dần... 👀 14 vật chứa, mỗi cái lớn hơn 1,6 lần.\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
     }
    },
-   "video_id": "nfVypdFIxns",
-   "slot": "2026-12-30T23:47:00Z"
+   "video_id": "nfVypdFIxns"
   },
   {
    "dosya": "videolar/3d-39-bezelye-kabak.mp4",
@@ -1517,7 +1516,7 @@
     "loop video"
    ],
    "kanal_yorumu": "How many loops did you watch? 📚🌀",
-   "durum": "hazirlaniyor",
+   "durum": "zamanlandi",
    "deney": "F10 sonsuz sarmal · T3 (yazısız)",
    "lokalizasyon": {
     "id": {
@@ -1536,7 +1535,9 @@
      "title": "Vòng xoắn sách này đổ mãi không dừng 📚🌀",
      "description": "Cuốn sau luôn to hơn cuốn trước, và vòng xoắn domino không bao giờ kết thúc. ♾️\n\n#satisfying #domino #shorts"
     }
-   }
+   },
+   "video_id": "x3H_f9PBE3Q",
+   "slot": "2026-12-30T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-41-cicek-katman.mp4",
