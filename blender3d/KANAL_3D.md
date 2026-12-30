@@ -928,7 +928,7 @@ Kullanıcı: "Patlayan formatı bulana kadar sadece nişteki diğer kanalların 
 | **F2** | Yumuşaklık %0 → %100 (Bouncelegant 45–298 bin) | 3d-34: 26 saatte 1.431 (48 saat 30 Ara 20:47'de dolar) |
 | **F3** | Akışkanlık %0 → %100, yiyecek (BlendRealm 3D medyan ~86 bin) | 3d-37 kuyrukta (bal/pankek, fizik önizlemesi inandırıcı) |
 | **F4** | "Kim dışarıda kalır?" N karakter, N-1 yer (KidoPop 2,8 M) | denenmedi |
-| **F5a** | Küçükten deve zincirleme (Breaking Point 3D ~1 M) | **ADAY, EN GÜÇLÜ:** 3d-30 domino 20,4 saatte **33.852** (29 Ara 23:12 TSİ). Doğrulama: 3d-38 kuyrukta, 3d-39 |
+| **F5a** | Küçükten deve zincirleme (Breaking Point 3D ~1 M) | **ADAY, EN GÜÇLÜ:** 3d-30 domino 20,4 saatte **33.852** (29 Ara 23:12 TSİ). Doğrulama: 3d-38 ve 3d-39 kuyrukta |
 | **F5b** | Dolma / yük bindirme (Simulation Kaka 269 bin) | Köprü 44 saatte 1.151 (zayıf); 3d-31, 32 sırada |
 | **F6** | Yumuşak kule çöküşü, 15 sn (Bounce Theory 444 bin) | denenmedi |
 | **F7** | Uzun renk yarışı, 60–85 sn, tur tur elenme (Square Derby 109–165 bin) | denenmedi (kısa yarışlarımız bu format değil) |
@@ -969,7 +969,7 @@ Kanal 178.120 izlenme, 51 abone. Domino 18,8 saatte 33.860: tüm zamanların 3. 
 ### Format önceliği (29 Ara 21:40 TSİ, EN GÜNCEL)
 1. **F5a, sıradaki 2 üretim (3d-38, 3d-39):** küçücük bir şey adım adım büyüyen bir zincir başlatır, sonda dev olur. Ortak yapı: ilk 0,5 sn'de hareket; her halka öncekinden belirgin büyük (~1,5 kat); kamera uzaklaşır, tanıdık nesneler ölçek verir; dev an son ~%5'te, sonra kusursuz döngü; 14–16 sn. **Yeni bir domino dizisi yapılmaz**, sahne ve mekanizma farklı olur (şablon içerik kuralı).
    - 3d-38: "Bir damla havuzu doldurur mu?" Damla yüksüğü devirir, yüksük fincanı, fincan kovayı, kova fıçıyı... sonda dev kazan dökülür. Akışkan inandırıcı olmazsa su yerine renkli boncuk. ✅ 3d-38: 14 kap, ×1,6, su gerçek benzetim.
-   - 3d-39: "Bezelye kadar bilye gülleyi oynatır mı?" Her bilye kendinden 1,5 kat büyüğünü yuvasından iter, sonda dev bilye oyuncak kaleyi yıkar.
+   - 3d-39: "Bezelye kadar bilye gülleyi oynatır mı?" Her bilye kendinden 1,5 kat büyüğünü yuvasından iter, sonda dev bilye oyuncak kaleyi yıkar. ✅ 3d-39: bilye yerine 12 meyve/sebze, bezelyeden 1,4 tonluk kabağa.
    - Yedek fikirler: balık balığı yutar (küçükten balinaya); fındık kadar kartopu yamaçta büyür.
 2. F1: 3d-36 sonucu beklenir, yeni F1 üretilmez. 3. Sonra F4, F2 (jöle ahtapot), F6, F7.
 - **F5a tuttu** sayılır: 3d-38 veya 3d-39 48 saatte ≥ 5.000. O zaman bütün üretim F5a.

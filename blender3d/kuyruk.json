@@ -1318,6 +1318,45 @@
    }
   },
   {
+   "dosya": "videolar/3d-39-bezelye-kabak.mp4",
+   "format": "karsilastirma",
+   "baslik": "Can a pea move a 1-ton pumpkin? 🟢🎃 #satisfying #shorts",
+   "aciklama": "A 0.3 gram pea against a 1.4 ton pumpkin. 👀 It only has to push the next one: 12 fruits and veggies, each 1.6x bigger than the last.\n\nThe chain is calculated with real physics. Coded in Python, animated and rendered in Blender. Sound generated from code.\n\n#satisfying #pumpkin #chainreaction #3danimation #blender #oddlysatisfying #shorts",
+   "etiketler": [
+    "chain reaction",
+    "pumpkin",
+    "pea",
+    "small to big",
+    "physics",
+    "fruit",
+    "satisfying",
+    "3d animation",
+    "blender",
+    "shorts"
+   ],
+   "kanal_yorumu": "What should the pumpkin knock over next? 🎃",
+   "durum": "bekliyor",
+   "deney": "F5a (küçükten deve zincirleme, doğrulama 2)",
+   "lokalizasyon": {
+    "id": {
+     "title": "Bisakah kacang polong mendorong labu 1 ton? 🟢🎃 #satisfying #shorts",
+     "description": "Kacang polong 0,3 gram melawan labu 1,4 ton. 👀 12 buah dan sayur, masing-masing 1,6x lebih besar.\n\nDibuat dengan Python, dianimasikan dan dirender di Blender. Suara dibuat dari kode.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "pt": {
+     "title": "Uma ervilha move uma abóbora de 1 tonelada? 🟢🎃 #satisfying #shorts",
+     "description": "Uma ervilha de 0,3 grama contra uma abóbora de 1,4 tonelada. 👀 12 frutas e legumes, cada um 1,6x maior.\n\nFeito em Python, animado e renderizado no Blender. Som gerado por código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "es": {
+     "title": "¿Puede un guisante mover una calabaza de 1 tonelada? 🟢🎃 #satisfying #shorts",
+     "description": "Un guisante de 0,3 gramos contra una calabaza de 1,4 toneladas. 👀 12 frutas y verduras, cada una 1,6x mayor.\n\nHecho en Python, animado y renderizado en Blender. Sonido generado con código.\n\n#satisfying #3danimation #blender #shorts"
+    },
+    "vi": {
+     "title": "Hạt đậu có đẩy được bí ngô 1 tấn? 🟢🎃 #satisfying #shorts",
+     "description": "Hạt đậu 0,3 gram đấu với bí ngô 1,4 tấn. 👀 12 loại rau quả, mỗi loại lớn hơn 1,6 lần.\n\nLàm bằng Python, dựng và render trong Blender. Âm thanh tạo từ code.\n\n#satisfying #3danimation #blender #shorts"
+    }
+   }
+  },
+  {
    "dosya": "videolar/3d-32-balon-fil.mp4",
    "format": "karsilastirma",
    "baslik": "How many balloons lift an elephant? 🎈🐘 #satisfying #shorts",
