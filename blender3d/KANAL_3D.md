@@ -1023,8 +1023,8 @@ Eski anahtar kelimeler: "oddly satisfying" satisfying "3d animation" blender "ma
 
 **Ölçülen:**
 1. **Format, kanaldan daha belirleyici.** SimOrbit 3D: aynı kanalda 55,3 M ile 27 bin. En iyi/medyan oranı kanalların hepsinde 5-126 kat.
-2. **En temiz kanıt Snugloop** (5 Ara'da açıldı, 79 video, 14,5 M): kabarcık katmanı 10/10 video 295 bin - 1,76 M; büyüyen küp 37-423 bin; tuğla 45-176 bin (iki kez seken sürümü 1,38 M); ahşap masa 5-86 bin.
-3. **Sonsuz kendine benzer döngü en güçlü yapı:** son 4 günün en çok izlenen 10 videosunun 9'u (Xreder sarmal 10,6 M, SimOrbit tuğla 55 M / 9,4 M). İzleyici bitişi fark etmez, tekrar izler.
+2. **En temiz kanıt Snugloop** (5 Ara'da açıldı, 79 video, 14,5 M): incelenen son 50 videoda kabarcık katmanı 10/10 295 bin - 1,76 M; büyüyen küp 37-423 bin; tuğla 45-176 bin (iki kez seken sürümü 1,38 M); ahşap masa 5-86 bin.
+3. **Sonsuz kendine benzer döngü en güçlü yapı:** takip edilen kanallarda son 4 günün en çok izlenen 10 videosunun en az 8'i (Xreder sarmal 10,6 M); 21-22 Ara'da SimOrbit tuğla 55 M ve 9,4 M. İzleyici bitişi fark etmez, tekrar izler.
 4. **"İki kez sek, sonra TIK" dalgası (21 Ara'dan beri):** 6 ayrı kanalda ≥1 M (SimOrbit, Glass Drop 3D 6,3 M, Thoresq, WOODEN 3D LOOPS, For Some Reason Satisfying, Snugloop). 53 aboneli, 6 videolu BounceClick'te bile 7-48 bin. Tutmayanlar da var (0,8-10 bin): dalga garanti değil, taban daha yüksek.
 5. **Süre:** ≤10 sn örneklerde medyan 83 bin ve 9/28 ≥1 M; 10 sn üstünde medyan 33-39 bin ve 5/73 ≥1 M. (Örnek kanalların en iyi ve en kötüleri; ipucu.) Bizim son videolar 12-17 sn.
 6. **Tanıdık gerçek nesne:** Thoresq'te aynı domino zinciri telefonla 299 bin - 7,1 M, gökkuşağı/altın/düz blokla 8-36 bin.
