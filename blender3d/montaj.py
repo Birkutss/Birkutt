@@ -147,6 +147,22 @@ def cam_tik(frek, sure=0.35):
     return (s + g) * np.minimum(t / 0.0007, 1.0)
 
 
+def tus_sesi(frek, tik=False, sure=0.22):
+    """Mekanik klavye tuşu: boğuk gövde ("thock"); tik=True ise yuvaya oturma tıkı da var."""
+    n = int(SR * sure)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(int(frek))
+    g = np.convolve(rng.standard_normal(n), np.ones(5) / 5, mode="same") * np.exp(-t / 0.006)
+    s = (0.8 * g + np.sin(2 * np.pi * frek * t) * np.exp(-t / 0.028)
+         + 0.5 * np.sin(2 * np.pi * frek * 0.47 * t) * np.exp(-t / 0.04)
+         + 0.3 * np.sin(2 * np.pi * frek * 2.7 * t) * np.exp(-t / 0.012))
+    if tik:
+        k = int(SR * 0.012)
+        x = t[:n - k]
+        s[k:] += 0.75 * np.sin(2 * np.pi * 3150 * x) * np.exp(-x / 0.006) + 0.5 * rng.standard_normal(n - k) * np.exp(-x / 0.0018)
+    return s * np.minimum(t / 0.0007, 1.0)
+
+
 def damla_sesi(frek, sure=0.35):
     """Suya düşen damla: hızla tizleşen kabarcık sesi."""
     n = int(SR * sure)
@@ -217,6 +233,8 @@ def ses_uret(darbe_yolu, cikti_wav, baslangic=0):
                 ekle(ahsap_sesi(o["nota"]), o["kare"], 0.5 * o.get("guc", 1.0))
             elif o["tur"] == "cam_tik":
                 ekle(cam_tik(o["nota"]), o["kare"], 0.12 * o.get("guc", 1.0))
+            elif o["tur"] in ("tus", "tus_tik"):
+                ekle(tus_sesi(o["nota"], o["tur"] == "tus_tik"), o["kare"], 0.4 * o.get("guc", 1.0))
             elif o["tur"] == "bonk":
                 ekle(bonk(), o["kare"], 0.6)
             elif o["tur"] == "jole":
@@ -346,7 +364,7 @@ def main():
         "-vf", vf,
         "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high", "-pix_fmt", "yuv420p",
         # AAC sıkıştırması tepeyi yükseltir: sınırlayıcı payı bırakır (tepe ≤ -1 dBFS)
-        "-af", "alimiter=limit=0.66:level=0:attack=2:release=40,volume=0.2dB",
+        "-af", "lowpass=f=14000,volume=2dB,alimiter=limit=0.60:level=0:attack=1:release=25",
         "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
         a.video,
     ]

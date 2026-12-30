@@ -966,7 +966,7 @@ Kanal 178.120 izlenme, 51 abone. Domino 18,8 saatte 33.860: tüm zamanların 3. 
 - **Ortalama izlenme yüzdesi dağıtımı tek başına açıklamıyor:** Bardaklar %221 ile 1,5 bin, Kaç Köşe %115 ile 11 bin. Formatlar yalnız bu sayıyla seçilmez.
 - Domino'nun izlenme eğrisi 31 Ara–1 Oca'da gelir; gelince buraya yazılır.
 
-### Format önceliği (29 Ara 21:40 TSİ, EN GÜNCEL; görüntü için KALITE §14 ZORUNLU)
+### Format önceliği (29 Ara 21:40 TSİ; yerini 30 Ara 15:00 bölümü aldı)
 1. **F5a, sıradaki 2 üretim (3d-38, 3d-39):** küçücük bir şey adım adım büyüyen bir zincir başlatır, sonda dev olur. Ortak yapı: ilk 0,5 sn'de hareket; her halka öncekinden belirgin büyük (~1,5 kat); kamera uzaklaşır, tanıdık nesneler ölçek verir; dev an son ~%5'te, sonra kusursuz döngü; 14–16 sn. **Yeni bir domino dizisi yapılmaz**, sahne ve mekanizma farklı olur (şablon içerik kuralı).
    - 3d-38: "Bir damla havuzu doldurur mu?" Damla yüksüğü devirir, yüksük fincanı, fincan kovayı, kova fıçıyı... sonda dev kazan dökülür. Akışkan inandırıcı olmazsa su yerine renkli boncuk. ✅ 3d-38: 14 kap, ×1,6, su gerçek benzetim.
    - 3d-39: "Bezelye kadar bilye gülleyi oynatır mı?" Her bilye kendinden 1,5 kat büyüğünü yuvasından iter, sonda dev bilye oyuncak kaleyi yıkar. ✅ 3d-39: bilye yerine 12 meyve/sebze, bezelyeden 1,4 tonluk kabağa.
@@ -1015,4 +1015,31 @@ Eski anahtar kelimeler: "oddly satisfying" satisfying "3d animation" blender "ma
 - Marka uyarısı: rakipler iPhone/Apple logosu kullanıyor; biz kullanmayız. Tanıdık ama markasız nesne: kitap, kapı, buzdolabı, kurabiye, bavul.
 - **Yeni F5a fikirleri (3d-38/39'dan sonra):** kitaplar (cep sözlüğü -> bina boyu ansiklopedi); kurabiye -> değirmen taşı; bavul -> konteyner. Mekanizma ve kamera her videoda değişir.
 - 3d-37 ve 3d-31 aydınlatıldı (0,43 -> 0,52; 0,33 -> 0,50).
+
+## YouTube bu videoları neden dağıtıyor: 30 Ara 2026 15:00 TSİ (kullanıcı isteği)
+**Yöntem:** 16 rakip kanal, 374 Short (son 15 + en popüler 15), sonra dalga aramaları. Kanal içi kıyas yapıldı: kanal, kitle ve saat aynıyken farkı ne yaratıyor? Kaynak: YouTube API + RSS (`nis_tara.py`), resmi yardım sayfaları.
+
+**Resmi olarak bilinen (YouTube Yardım 11914225, 16533387, 16559651):** sıralama sinyalleri izlemeyi seçme / geçme, ortalama izlenme süresi ve yüzdesi, beğeni ve anket. Her video kendi taze verisiyle değerlendirilir, tek zayıf video kanalı cezalandırmaz. Yayın saatinin uzun vadeli etkisi bilinmiyor. Rakip video daha iyiyse gösterim ona gider. Eşik değer açıklanmıyor.
+
+**Ölçülen:**
+1. **Format, kanaldan daha belirleyici.** SimOrbit 3D: aynı kanalda 55,3 M ile 27 bin. En iyi/medyan oranı kanalların hepsinde 5-126 kat.
+2. **En temiz kanıt Snugloop** (5 Ara'da açıldı, 79 video, 14,5 M): kabarcık katmanı 10/10 video 295 bin - 1,76 M; büyüyen küp 37-423 bin; tuğla 45-176 bin (iki kez seken sürümü 1,38 M); ahşap masa 5-86 bin.
+3. **Sonsuz kendine benzer döngü en güçlü yapı:** son 4 günün en çok izlenen 10 videosunun 9'u (Xreder sarmal 10,6 M, SimOrbit tuğla 55 M / 9,4 M). İzleyici bitişi fark etmez, tekrar izler.
+4. **"İki kez sek, sonra TIK" dalgası (21 Ara'dan beri):** 6 ayrı kanalda ≥1 M (SimOrbit, Glass Drop 3D 6,3 M, Thoresq, WOODEN 3D LOOPS, For Some Reason Satisfying, Snugloop). 53 aboneli, 6 videolu BounceClick'te bile 7-48 bin. Tutmayanlar da var (0,8-10 bin): dalga garanti değil, taban daha yüksek.
+5. **Süre:** ≤10 sn örneklerde medyan 83 bin ve 9/28 ≥1 M; 10 sn üstünde medyan 33-39 bin ve 5/73 ≥1 M. (Örnek kanalların en iyi ve en kötüleri; ipucu.) Bizim son videolar 12-17 sn.
+6. **Tanıdık gerçek nesne:** Thoresq'te aynı domino zinciri telefonla 299 bin - 7,1 M, gökkuşağı/altın/düz blokla 8-36 bin.
+7. **Şans payı büyük:** Marble3d'nin neredeyse aynı videoları 28-698 bin.
+
+**Bizde eksik olan:** sonsuz iç içe döngü + 7-12 sn + yazısız + açık zemin + tanıdık nesne + her temasta eşzamanlı ses. Soru yazılı "hangisi/kaç" kurgusu bu dalgada yok.
+
+### Format önceliği (30 Ara 15:00 TSİ, EN GÜNCEL; öncekilerin yerine geçer, görüntü için KALITE §14 ZORUNLU)
+1. **F8 sek-sek-TIK, sonsuz dalış (7-10 sn):** ✅ 3d-40 klavye tuşları (`klavye_tik.py`). Sıradaki farklı nesneler: kurabiye kalıbına oturan kurabiyeler; bavula oturan eşyalar; yumurta kolisine yumurtalar. Stoklu oyuncak tuğla YAPILMAZ (herkes onu yapıyor).
+2. **F9 sonsuz katman (12 sn):** ✅ 3d-41 çiçekler (`cicek_katman.py`). Sıradaki: mantarlar, şemsiyeler, makaron/krema. Yalnız renk değiştirip yayınlamak yasak (şablon içerik kuralı): nesne, büyüme biçimi ve kamera değişir.
+3. **F10 sonsuz sarmal (6-9 sn):** kendine benzer domino sarmalı, tanıdık markasız nesneyle (kitap, dilim ekmek, kapı). Dev son parça yeni küçük sarmalı başlatır.
+4. **F5a** doğrulaması sürer (3d-38, 3d-39). Kural aynı: 48 saatte ≥5.000 ise tuttu.
+- Üretim turu her gece F8/F9/F10'dan sıradaki 2'yi yapar; F1-F4, F6, F7 üretimi durdu.
+- **Ortak zorunluluk:** soru yazısı YOK, `--imza-yok`; ilk karede hareket; döngü matematiksel olarak birebir (kodda assert); parlaklık ≥0,50; her temasın sesi görüntüyle aynı karede.
+- Ölçüt: F8 veya F9'da bir video 48 saatte ≥10.000 → aday; sonraki ikiden biri ≥5.000 → tuttu, üretim o formata döner. İkisi de <2.000 → elenir.
+- **Her pazartesi** `python3 blender3d/nis_tara.py --gun 7`: "kat" ≥5 ve ≥2 kanalda görülen yeni format tabloya eklenir. Dalga ~10 gün sürüyor, geç kalan format atlanır.
+- **Yayın sırası:** 30 Ara 20:47 klavye · 31 Ara 02:47 damla · 31 Ara 20:47 çiçek · 1 Oca 02:47 bezelye · 1 Oca 20:47 şeker kalp.
 
