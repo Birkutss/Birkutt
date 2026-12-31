@@ -164,7 +164,7 @@ Kesin kanıt değil: aydınlık videoların çoğu ilk haftada çıktı, format 
 
 ## 15. Paketleme v5 (30 Ara 2026; nişte ≥1 M alan 15 videonun üst verisinden)
 **Ölçüm:** 15 videonun kategorisi 24 (6), 1 (5), 22 (3), 28 (1); etiketi olmayan 5 video da 1,6-10,6 M aldı; başlıkta hashtag 10'unda yok. Yani üst veri tek başına patlatmıyor; görevi videoyu doğru sınıflandırmak. Asıl kaldıraç ilk kare, döngü ve ses. Bizim arama trafiğimiz ihmal edilebilir (ifade başına ≤15 izlenme).
-- **Başlık:** ne olduğunu anlatan kısa cümle, ≤70 karakter, 1-2 emoji, başlıkta hashtag YOK, soru zorunlu değil. Rakibin başlığı birebir alınmaz.
+- **Başlık:** ne olduğunu anlatan kısa cümle, ≤70 karakter, 1-2 emoji, sonda ` #satisfying #shorts` (31 Ara'dan beri; bkz. KANAL_3D 31 Ara 13:55 notu; ≤70 sınırı hashtag hariç), soru zorunlu değil. Rakibin başlığı birebir alınmaz.
 - **Açıklama:** 1) videoda olan biten, anahtar kelimeler doğal cümlede (nesne, bounce/click/spiral/layers, loop); 2) "Sound on 🔊" + sesin eşleştiği; 3) döngüyü arat ("Can you spot where the loop restarts?"); 4) "Original scene: coded in Python, animated in Blender."; 5) en fazla 5 hashtag: #satisfying #oddlysatisfying #asmr #3danimation #shorts.
 - **Etiketler (toplam ≤480 karakter):** 4-5 sahneye özel + ortak 14 (kuyruktaki 3d-40 kaydından kopyala). YouTube otomatik tamamlamada aranan ifadeler: satisfying 3d loops, oddly satisfying 3d animation, satisfying loop, satisfying domino spiral, keyboard satisfying sound. Marka adı ve videoda olmayan şey etiketlenmez.
 - **Yorum:** döngüyü ya da rengi soran tek kısa cümle. **Yerel dil:** id, pt, es, vi başlık + açıklama. Kategori 1, çocuklara özel değil.
