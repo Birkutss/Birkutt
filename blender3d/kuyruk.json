@@ -1567,7 +1567,7 @@
     "loop video"
    ],
    "kanal_yorumu": "Pink, white or gold? 🌸 Which layer is the best?",
-   "durum": "zamanlandi",
+   "durum": "yayinda",
    "deney": "F9 sonsuz katman · T3 (yazısız)",
    "lokalizasyon": {
     "id": {
@@ -1588,7 +1588,8 @@
     }
    },
    "video_id": "ZekBQwd9gT0",
-   "slot": "2026-12-31T17:47:00Z"
+   "slot": "2026-12-31T17:47:00Z",
+   "tarih": "2026-12-31T17:47:39Z"
   },
   {
    "dosya": "videolar/3d-43-yumurta-koli.mp4",
