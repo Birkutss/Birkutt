@@ -1618,7 +1618,7 @@
     "loop video"
    ],
    "kanal_yorumu": "What is inside the empty spot? Look closely 👀🥚",
-   "durum": "zamanlandi",
+   "durum": "yayinda",
    "deney": "F8 sek-sek-TIK (2. video) · T3 (yazısız)",
    "lokalizasyon": {
     "id": {
@@ -1639,7 +1639,8 @@
     }
    },
    "video_id": "1lqFSq-UqYY",
-   "slot": "2026-12-31T23:47:00Z"
+   "slot": "2026-12-31T23:47:00Z",
+   "tarih": "2026-12-31T23:47:00Z"
   },
   {
    "dosya": "videolar/3d-44-tost-sarmal.mp4",
