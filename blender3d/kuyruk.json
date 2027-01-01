@@ -1719,7 +1719,7 @@
     "loop video"
    ],
    "kanal_yorumu": "Red, teal or purple? 🍄 Which layer wins?",
-   "durum": "zamanlandi",
+   "durum": "yayinda",
    "deney": "F9 sonsuz katman (2. video) · T3 (yazısız)",
    "lokalizasyon": {
     "id": {
@@ -1740,7 +1740,8 @@
     }
    },
    "video_id": "m8YXOBz_H-8",
-   "slot": "2027-01-01T23:47:00Z"
+   "slot": "2027-01-01T23:47:00Z",
+   "tarih": "2027-01-01T23:47:27Z"
   },
   {
    "dosya": "videolar/3d-47-semsiye-katman.mp4",
