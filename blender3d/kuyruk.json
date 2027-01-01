@@ -1669,7 +1669,7 @@
     "loop video"
    ],
    "kanal_yorumu": "Red, yellow, green or purple: which slice falls first? 🍞👀",
-   "durum": "zamanlandi",
+   "durum": "yayinda",
    "deney": "F10 sonsuz sarmal (2. video) · T3 (yazısız)",
    "lokalizasyon": {
     "id": {
@@ -1690,7 +1690,8 @@
     }
    },
    "video_id": "7XzxfaF2I8U",
-   "slot": "2027-01-01T17:47:00Z"
+   "slot": "2027-01-01T17:47:00Z",
+   "tarih": "2027-01-01T17:47:09Z"
   },
   {
    "dosya": "videolar/3d-45-mantar-katman.mp4",

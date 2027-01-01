@@ -516,6 +516,7 @@ uygulaması > video > yorumlar > kanal yorumunun ⋮ menüsü > **Sabitle**.
 | 2026-12-31 02:47 TSİ | This book spiral never stops falling 📚🌀 | https://www.youtube.com/shorts/x3H_f9PBE3Q | Herkese açık (zamanlama, F10) |
 | 2026-12-31 20:47 TSİ | Infinite pink, white & gold flower layers 🌸♾️ | https://www.youtube.com/shorts/ZekBQwd9gT0 | Herkese açık (zamanlama, F9, başlıkta hashtag var) |
 | 2027-01-01 02:47 TSİ | 48 tiny eggs bounce into place, one spot stays empty 🥚🔊 | https://www.youtube.com/shorts/1lqFSq-UqYY | Herkese açık (zamanlama, F8, başlıkta hashtag var) |
+| 2027-01-01 20:47 TSİ | This toast spiral never runs out of jam 🍞🌀 | https://www.youtube.com/shorts/7XzxfaF2I8U | Herkese açık (zamanlama, F10, başlıkta hashtag var) |
 
 ### Ölçümler
 
